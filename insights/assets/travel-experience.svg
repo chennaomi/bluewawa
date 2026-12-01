@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">A tile-painting afternoon</title>
+  <desc id="desc">A blue ceramic flower tile and three practical questions about a workshop.</desc>
+  <rect width="1200" height="630" fill="#faf6ee"/>
+  <rect width="510" height="630" fill="#182e66"/>
+  <g transform="translate(255 315) rotate(-8)">
+    <rect x="-190" y="-190" width="380" height="380" rx="6" fill="#faf6ee"/>
+    <rect x="-171" y="-171" width="342" height="342" fill="none" stroke="#4391d4" stroke-width="5"/>
+    <g fill="#182e66">
+      <path id="petal" d="M0 -7 Q-72 -44 -51 -95 Q-22 -146 0 -157 Q22 -146 51 -95 Q72 -44 0 -7Z"/>
+      <use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(270)"/>
+    </g>
+    <g fill="#4391d4">
+      <circle cx="-117" cy="-117" r="19"/><circle cx="117" cy="-117" r="19"/>
+      <circle cx="-117" cy="117" r="19"/><circle cx="117" cy="117" r="19"/>
+    </g>
+    <circle r="24" fill="#ffce06"/>
+  </g>
+  <g fill="#182e66">
+    <text x="576" y="122" font-family="Arial,sans-serif" font-size="25" letter-spacing="2">TILE-PAINTING WORKSHOP</text>
+    <g font-family="Georgia,serif" font-size="48">
+      <text x="576" y="255">How long is the class?</text>
+      <text x="576" y="370">What does it cost?</text>
+      <text x="576" y="485">When can I collect it?</text>
+    </g>
+    <path d="M576 166H1112 M576 297H1112 M576 412H1112" stroke="#182e66" stroke-opacity=".3"/>
+  </g>
+</svg>
