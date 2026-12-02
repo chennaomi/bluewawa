@@ -6,7 +6,7 @@
   "category": "WeChat",
   "categoryId": "wechat",
   "datePublished": "2026-12-01",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-02",
   "summary": "Find out which account your company can open, which documents need a signature and when Tencent’s review period starts.",
   "takeaway": "A company registered outside mainland China can apply in its own name for a WeChat Service Account if its place of registration appears on the Weixin Official Accounts Platform. Register the company, submit its verification documents and pay USD 99 per review application. Tencent gives a typical review time of 7–15 working days once it has both payment and a complete file.",
   "cover": "wechat-verification",
@@ -35,6 +35,8 @@ Tencent uses *Official Accounts* as a family name for publishing and service acc
 | Service Account | Follow the hotel, read its Chinese arrival guide and find the reservations desk. | Choose this option when registering an eligible overseas company. |
 | Subscription Account | Follow a publisher’s regular destination stories. | This publishing option is available to eligible domestic applicants. The overseas route offers the Service Account. |
 | Mini Program | Choose a workshop date, see available places and submit a reservation. | Scope this separately when the hotel needs a booking tool inside WeChat. |
+
+If your team is budgeting for bookings, event check-in or a membership service, compare the work each option requires. [WeChat Service Account or Mini Program: which does your business need?](/insights/wechat-service-account-vs-mini-program/)
 
 ## Which documents does Tencent require for verification?
 
