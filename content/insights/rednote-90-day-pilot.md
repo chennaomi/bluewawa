@@ -2,15 +2,15 @@
 {
   "slug": "rednote-90-day-pilot",
   "title": "What Should a 90-Day Rednote Pilot Include?",
-  "description": "Scope a 90-day Rednote pilot with 30-, 60- and 90-day deliverables, a content test plan, measurement definitions and clear continue, adjust or stop decisions.",
+  "description": "Scope a 90-day Rednote (Xiaohongshu) pilot with 30-, 60- and 90-day deliverables, a content test plan, measurement definitions and clear review decisions.",
   "category": "Rednote",
   "categoryId": "rednote",
   "datePublished": "2026-09-14",
-  "dateModified": "2026-09-14",
+  "dateModified": "2026-12-09",
   "summary": "Give a first Rednote programme a clear question, bounded scope and review points. See what to prepare, deliver and evaluate across three practical phases.",
-  "takeaway": "A 90-day pilot should define one audience, a useful customer action, a limited content scope and a way to observe outcomes. Use the first phase to establish the foundations, the second to test and refine, and the third to decide whether to continue, adjust or stop. Ninety days is a planning window, not a guarantee of results.",
+  "takeaway": "Structure a 90-day Rednote pilot around one audience, one measurable customer action and three 30-day review gates: build foundations and publish a baseline in Days 1–30, refine from real reader questions in Days 31–60, and complete handover with a clear continue, adjust or stop decision in Days 61–90.",
   "cover": "pilot-roadmap",
-  "coverAlt": "A 90-day pilot roadmap with foundation, focused testing and a decision at three review points.",
+  "coverAlt": "A compass and a curved route illustrate a 90-day pilot.",
   "ctaTitle": "Make the first engagement a defined pilot.",
   "ctaText": "Bring an audience, an offer and a practical constraint. We can discuss a first scope with clear deliverables, reporting and a decision at the end.",
   "service": "/rednote-marketing/",
@@ -28,84 +28,66 @@
 }
 ---
 
-A first Rednote engagement should answer more than “Can we publish regularly?” It should help the brand learn whether a particular audience understands the offer, which questions matter and whether the team can support the next step.
+A first Rednote (Xiaohongshu) engagement should answer a business question, not just prove that your team can post on schedule. Structure the first 90 days to learn whether a defined audience understands your offer, which practical questions drive interest, and whether your team can handle the follow-up.
 
-This guide sets out Bluewawa's proposed 90-day planning framework. The time window is a project choice, not a platform rule or a promise that demand will appear within three months. A delayed account setup, seasonal offer or long buying cycle may require a different schedule.
+Ninety days is a practical planning window rather than a fixed platform rule—long sales cycles, seasonal offers or account verification lead times may call for a different horizon.
 
-## Write the decision before writing the calendar
+## What must be decided before starting the pilot?
 
-State the question the pilot should help resolve. For a fictional coastal guesthouse, it might be: “Can useful Chinese content about a short coastal stay generate relevant availability enquiries that our team can answer?”
+Define the single business question the pilot needs to resolve and write a one-page brief before building a content calendar. For a concept coastal guesthouse, that question might be: “Can practical Chinese content about a two-day coastal stay generate relevant availability enquiries our team can answer?”
 
-That question requires more than publishing. The property must provide accurate information, the contact route must work for the actual account and someone must respond. If the brand only wants to test whether readers understand the offer, set that narrower objective explicitly.
+Your one-page brief should lock six items: target audience, intended customer action, core offer, operating constraints, budget ceiling and the evidence required at Day 90. If you are still choosing channels, start with [Rednote (Xiaohongshu) vs WeChat](/insights/rednote-vs-wechat/).
 
-Create a one-page pilot brief with the audience, customer action, offer, operating constraints, budget ceiling and evidence needed at the end. Use the [platform comparison](/insights/rednote-vs-wechat/) if the decision to start with Rednote is still unresolved.
+## What needs to be ready before the editorial clock starts?
 
-## Agree what is included and what must be ready
+Confirm account ownership, verification status, approved brand assets and response ownership before counting Week 1 of publishing. Treat setup as a separate milestone if the account is not yet verified—check overseas registration and verification requirements in our [Rednote account setup guide](/insights/rednote-account-setup/).
 
-Identify the legal account operator, administrator, factual reviewer and response owner. Confirm the setup and permissions needed for the intended activity before scheduling it. Do not assume the first week can include publishing if the account pathway is still being resolved.
+Assign four named roles up front: legal account operator, administrator, factual reviewer and enquiry responder. For a focused content baseline, a bounded scope might cover one audience, two editorial angles and six owned-account photo notes with reviews after each pair, keeping creator collaborations and paid media as separately priced lines. Map those boundaries using our [Rednote (Xiaohongshu) marketing costs guide](/insights/rednote-marketing-costs/).
 
-The editorial clock can start once access, approved assets, the customer route and basic reporting are ready. If setup is part of the contract, show it as a separate milestone and explain how delays affect the test period.
+## Days 1–30: How do you build the foundation and baseline?
 
-A bounded content pilot could include one audience, two editorial angles and six owned-account photo notes, with a review after each pair. This is an illustrative scope, not a recommended minimum for every brand or enough data to establish statistical significance. Creator collaborations and paid distribution can be separately priced options.
+Spend the first 30 days validating Chinese search questions, locking two focused content angles and testing your enquiry workflow on live baseline posts. Use our [Rednote keyword research guide](/insights/rednote-keyword-research/) to map real reader questions into briefs.
 
-Keep the costs visible using the [Rednote budget worksheet](/insights/rednote-marketing-costs/). If the scope changes, revise both the budget and the question the pilot can answer.
+For the guesthouse concept, Angle 1 might explain a two-day itinerary while Angle 2 answers room-selection questions—both backed by verified facts and an approved contact route.
 
-## Days 1–30: establish the foundations and publish a baseline
-
-Research the audience's questions and prepare a small content map. The [keyword research guide](/insights/rednote-keyword-research/) provides a worksheet for distinguishing observed phrases from ideas that still need testing.
-
-Choose two angles tied to the same business objective. For the guesthouse concept, one could explain the rhythm of a two-day trip while the other answers room-selection questions. Prepare factual references and an approved next step for both.
-
-| First-phase deliverable | What the brand should be able to review |
+| Phase 1 deliverable | What your team should review |
 | --- | --- |
-| Pilot brief and responsibility map | Audience, objective, scope and named owners |
-| Research and angle sheet | Source observations, proposed questions and missing facts |
-| First content pair | Chinese copy, approved assets and an English explanation |
-| Tested response route | A completed test enquiry and confirmation the owner received it |
-| Baseline record | Publication dates, available metrics and the agreed review method |
+| Pilot brief and owner map | Audience, objective, scope and named decision-makers |
+| Research and angle sheet | Observed Chinese phrases, prioritized questions and open fact gaps |
+| First content pair | Chinese copy, cover design, approved assets and English review notes |
+| Tested enquiry route | A live test message confirming the right person receives and can reply to it |
+| Baseline record | Publication dates, initial platform metrics and reporting template |
 
-The end-of-phase review asks whether the test is ready to operate. If enquiries cannot reach the team or the offer remains unclear, fix those issues before adding more distribution.
+The Day 30 gate checks operational readiness. If enquiries are not reaching the team or buyers misunderstand the core offer, fix those gaps before adding reach or spend.
 
-## Days 31–60: test the next pair and investigate the response
+## Days 31–60: How do you test and refine from real responses?
 
-Review the available results and the substance of reader questions. Did people misunderstand the location? Did they ask about a room feature missing from the note? Use that evidence to improve the next pair of posts.
+Use the second 30 days to inspect reader comments and questions from Phase 1, then refine one clear variable—such as headline framing, missing practical details or cover clarity—in the next pair of notes.
 
-Record what changed and why. If you alter the title, imagery, offer and distribution together, you cannot confidently attribute a difference to any single change. In a small pilot, describe observations as directional evidence rather than presenting an uncontrolled comparison as a formal experiment.
+Record every change so you know what you are testing rather than overhauling title, visuals, offer and distribution all at once. If creator seeding or paid media is in scope, keep both budget and reporting separate from owned content, brief creators with our [Rednote creator brief template](/insights/rednote-creator-brief/), and verify current workflows in Rednote’s [advertising help centre](https://ad.xiaohongshu.com/next_help/home) and [Pugongying creator platform](https://pgy.xiaohongshu.com/microapp/distribution/home).
 
-If creator or paid activity is included, keep its scope and reporting distinct. Rednote's [advertising help centre](https://ad.xiaohongshu.com/next_help/home) and [creator collaboration platform](https://pgy.xiaohongshu.com/microapp/distribution/home) are the operational starting points for checking the current tools and workflows. Record the actual spend and distribution context alongside the content data.
+By Day 60, review an updated question map, the second content pair, a spend record and a clear editorial hypothesis for Phase 3.
 
-By day 60, deliver an updated question map, the second content pair, a spending record and a short explanation of what the next phase will test. A list of impressions without an editorial decision is an incomplete review.
+## Days 61–90: What should the final review and handover include?
 
-## Days 61–90: complete the scope and make the decision
+Publish the final content pair to address the highest-priority remaining buyer question—avoid introducing brand-new formats right before wrap-up when there is no time to evaluate them—and assemble a complete handover archive.
 
-Use the final content pair to address the most useful remaining question. Avoid introducing several new formats just before the final review; that creates work without enough time to observe it.
+A decision-ready handover includes published note links, approved Chinese and English copy, editable design files, reporting exports, spend reconciliation and any open enquiries so another authorized operator can take over smoothly.
 
-Complete the agreed handover: published content links, approved copy, deliverable files, available reporting exports, spend reconciliation and outstanding enquiries. Give the brand a record another authorized operator can understand.
+Close Day 90 with an explicit **continue, adjust or stop** recommendation stating what was delivered, what the evidence showed, what remains uncertain and what scope makes sense next.
 
-The final report should state what was delivered, what was observed, what remains uncertain and what scope is proposed next. If a longer observation period is needed because customers decide slowly, explain what will be monitored and when the decision will be revisited.
+## Which metrics matter in a 90-day pilot?
 
-## Define success measures that match the objective
+Agree metric definitions before the first post goes live so delivery activity is never confused with commercial demand:
 
-Agree definitions before publishing. The following are suggested operational definitions for a lead-oriented pilot, to be adapted to the business.
-
-| Observation | Working definition | Limitation to preserve |
+| Metric | Working definition | What it tells you (and does not) |
 | --- | --- | --- |
-| Delivery completion | Agreed pieces and checks completed | Delivery is not evidence of demand |
-| Useful reader question | A question relevant to evaluating the actual offer | Comment activity can also reveal missing information |
-| Relevant enquiry | A request fitting the agreed audience, service and next step | A relevant enquiry is not necessarily a sale |
-| Response completion | The enquiry owner has answered or recorded a follow-up | A sent reply does not establish customer satisfaction |
-| Confirmed commercial outcome | A completed outcome verified in the brand's records | Attribute it to Rednote only when the evidence supports that link |
+| Delivery completion | Agreed notes, checks and reviews completed on schedule | Confirms execution, not market demand |
+| Useful reader questions | Comments asking specific questions about the offer | Reveals buying intent and missing information |
+| Relevant enquiries | Requests matching your target audience and offer | Shows qualified interest, separate from closed sales |
+| Response completion | Enquiries answered and logged by the assigned owner | Confirms operational follow-through |
+| Confirmed commercial outcomes | Bookings or orders verified in your own records | Attributes revenue only where the source is documented |
 
-If reporting a cost per relevant enquiry, state the spending basis and count. Keep media-only cost distinct from total pilot cost. With zero relevant enquiries, report the spend and zero count; do not manufacture a meaningful cost-per-enquiry ratio.
+If you calculate cost per relevant enquiry, keep media-only cost separate from total pilot cost, and report zero-enquiry phases transparently as raw spend rather than inventing proxy ratios.
 
-Set decision thresholds using the brand's economics and capacity before launch. There is no universal follower, enquiry or sales target supplied by this framework.
-
-## Choose continue, adjust or stop with reasons
-
-**Continue with a defined next scope** when the team can operate the process, useful audience signals recur and the available outcome evidence supports further investment within the agreed constraints. Continue does not automatically mean increasing every budget line.
-
-**Adjust and retest** when there is a specific, correctable issue: the content reaches an unsuitable audience, essential information is missing or follow-up is too slow. Name the change, owner, cost and review date.
-
-**Pause or stop** when the brand cannot provide the required information or service, the operating route is not viable, or a fairly executed test fails the thresholds agreed in advance. First check delivery and measurement quality so that a broken process is not mistaken for a clean demand test.
-
-For an agency-led pilot, use the [supplier evaluation guide](/insights/evaluate-china-social-media-agency/) to check that the proposal includes these responsibilities and review points. The deliverable at day 90 is a supported decision about the next investment, alongside the content and operating work already completed.
+When you are ready to compare partners to run the pilot, use our [China social media agency evaluation guide](/insights/evaluate-china-social-media-agency/) to verify delivery ownership and handover terms.

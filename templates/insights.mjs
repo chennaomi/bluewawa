@@ -12,7 +12,6 @@ export function redirectPage(article) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escape(article.title)} | Bluewawa</title>
   <meta name="description" content="${escape(article.description)}">
-  <meta name="robots" content="noindex, follow">
   <link rel="canonical" href="${origin}${target}">
   <script>location.replace(${JSON.stringify(target)} + location.search + location.hash);</script>
   <meta http-equiv="refresh" content="0; url=${target}">
@@ -26,7 +25,7 @@ export function redirectPage(article) {
 }
 const schemaScript = schema => `<script type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}</script>`;
 
-function head({title, description, path, schema, worksheet = false}) {
+function head({title, description, path, schema, worksheet = false, image = `${origin}/og-image.png`, imageAlt = 'Bluewawa Media — Turn Blue into Wow'}) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -44,14 +43,14 @@ function head({title, description, path, schema, worksheet = false}) {
   <meta property="og:title" content="${escape(title)}">
   <meta property="og:description" content="${escape(description)}">
   <meta property="og:url" content="${origin}${path}">
-  <meta property="og:image" content="${origin}/og-image.png">
+  <meta property="og:image" content="${escape(image)}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Bluewawa Media — Turn Blue into Wow">
+  <meta property="og:image:alt" content="${escape(imageAlt)}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escape(title)}">
   <meta name="twitter:description" content="${escape(description)}">
-  <meta name="twitter:image" content="${origin}/og-image.png">
+  <meta name="twitter:image" content="${escape(image)}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
@@ -84,7 +83,7 @@ function footer(article) {
 
 function card(article, featured = false) {
   return `<article class="guide-card${featured ? ' featured-guide' : ''}" id="guide-${escape(article.slug)}">
-    <a class="guide-image" href="${articleUrl(article)}" tabindex="-1" aria-hidden="true"><img src="/insights/assets/${article.cover}.svg" alt="" width="1200" height="630" ${featured ? 'fetchpriority="high"' : 'loading="lazy"'}></a>
+    <a class="guide-image" href="${articleUrl(article)}" tabindex="-1" aria-hidden="true"><img src="${article.coverSrc}" alt="" width="1200" height="630" ${featured ? 'fetchpriority="high"' : 'loading="lazy"'}></a>
     <div class="guide-copy"><p class="eyebrow">${escape(article.category)} <span> / ${article.readingTime} min read</span></p><h${featured ? '2' : '3'}><a href="${articleUrl(article)}">${escape(article.title)}</a></h${featured ? '2' : '3'}><p>${escape(article.summary)}</p><a class="text-link" href="${articleUrl(article)}" aria-label="Read ${escape(article.title)}">Read the guide <span aria-hidden="true">↗</span></a></div>
   </article>`;
 }
@@ -103,13 +102,14 @@ export function indexPage(articles) {
 
 export function articlePage(article, articles) {
   const path = articleUrl(article);
+  const ogImage = `${origin}/insights/assets/og/${article.cover}.png`;
   const schema = {'@context':'https://schema.org','@graph':[
-    {'@type':'BlogPosting','@id':`${origin}${path}#article`,headline:article.title,description:article.description,url:origin+path,mainEntityOfPage:origin+path,inLanguage:'en',articleSection:article.category,image:[`${origin}/og-image.png`],datePublished:`${article.datePublished}T09:00:00+08:00`,dateModified:`${article.dateModified}T09:00:00+08:00`,author:{'@type':'Organization',name:'Bluewawa Media',url:`${origin}/#about`},publisher:{'@type':'Organization',name:'Bluewawa Media',url:origin+'/',logo:{'@type':'ImageObject',url:origin+'/favicon.png'}}},
+    {'@type':'BlogPosting','@id':`${origin}${path}#article`,headline:article.title,description:article.description,url:origin+path,mainEntityOfPage:origin+path,inLanguage:'en',articleSection:article.category,image:[ogImage],datePublished:`${article.datePublished}T09:00:00+08:00`,dateModified:`${article.dateModified}T09:00:00+08:00`,author:{'@type':'Organization',name:'Bluewawa Media',url:`${origin}/#about`},publisher:{'@type':'Organization',name:'Bluewawa Media',url:origin+'/',logo:{'@type':'ImageObject',url:`${origin}/logo.png`,width:600,height:180}}},
     {'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:origin+'/'},{'@type':'ListItem',position:2,name:'Insights',item:origin+'/insights/'},{'@type':'ListItem',position:3,name:article.title,item:origin+path}]}
   ]};
   const toc = `<ol>${article.headings.filter(heading=>heading.depth===2).map(heading=>`<li><a href="#${heading.id}">${escape(heading.text)}</a></li>`).join('')}${article.worksheet ? '<li><a href="#worksheet">Use the blank worksheet</a></li>' : ''}</ol>`;
   const related = article.relatedGuides.map(item => ({...item, article: articles.find(other => other.slug === item.slug)}));
-  return head({title:article.title,description:article.description,path,schema,worksheet:!!article.worksheet}) + header(article) + `
+  return head({title:article.title,description:article.description,path,schema,worksheet:!!article.worksheet,image:ogImage,imageAlt:article.coverAlt}) + header(article) + `
   <main id="main-content">
     <div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/insights/">Insights</a><span aria-hidden="true">/</span><span>${escape(article.category)}</span></nav></div>
     <article>
@@ -120,7 +120,7 @@ export function articlePage(article, articles) {
           <aside class="short-answer" aria-label="In brief"><span class="eyebrow">The short answer</span><p>${escape(article.takeaway)}</p></aside>
 ${article.worksheet ? '<a class="worksheet-jump" href="#worksheet">Use the blank worksheet ↓ <span>Copy, download or print · No signup</span></a>' : ''}
           <details class="mobile-toc"><summary>In this guide</summary><nav aria-label="Article contents">${toc}</nav></details>
-          <figure class="article-cover"><img src="/insights/assets/${article.cover}.svg" alt="${escape(article.coverAlt)}" width="1200" height="630"><figcaption>Bluewawa planning illustration${article.categoryId === 'rednote' ? ' · Concept example' : ''}</figcaption></figure>
+          <figure class="article-cover"><img src="${article.coverSrc}" alt="${escape(article.coverAlt)}" width="1200" height="630"></figure>
           <div class="prose">${article.html}</div>
 ${worksheetPanel(article)}
           <aside class="author-note" aria-label="About the author"><span class="author-monogram" aria-hidden="true">B.</span><div><h2>Bluewawa Media</h2><p>China-based social media localization for global brands. These guides explain our planning approach; concept examples are labelled where used.</p><a href="/#about">About our work ↗</a></div></aside>

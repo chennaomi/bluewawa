@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 600 315" role="img" aria-labelledby="title desc">
+  <title id="title">Creator seeding</title>
+  <desc id="desc">A dandelion sheds windborne seeds beside the words “Creator seeding.”</desc>
+  <style>
+    svg { --paper: #DCE7D4; --ink: #1B3F39; --accent: #E69565; --mint: #8EAE92; }
+  </style>
+  <rect width="600" height="315" fill="var(--paper)"/>
+  <g fill="var(--ink)" font-family="Georgia, 'Times New Roman', serif" font-size="52" letter-spacing="-1.5">
+    <text x="33" y="148">Creator</text>
+    <text x="33" y="201" font-style="italic">seeding</text>
+  </g>
+  <g transform="translate(296 -17) scale(1.1)" stroke="var(--ink)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M55 281q31-64 58-129" fill="none" stroke-width="6"/>
+    <path d="M77 230q-34-11-35-49 37 7 42 34m7-17q3-36 41-43-8 31-41 43" fill="var(--mint)"/>
+    <g fill="none">
+      <g transform="translate(115 137) rotate(170)"><path d="M0 0v-53m0 2-12-12m12 12 11-12m-11 12v-17"/></g>
+      <g transform="translate(115 137) rotate(195)"><path d="M0 0v-59m0 2-12-12m12 12 11-12m-11 12v-17"/></g>
+      <g transform="translate(115 137) rotate(220)"><path d="M0 0v-59m0 2-12-12m12 12 11-12m-11 12v-17"/></g>
+      <g transform="translate(115 137) rotate(245)"><path d="M0 0v-53m0 2-12-12m12 12 11-12m-11 12v-17"/></g>
+      <g transform="translate(115 137) rotate(270)"><path d="M0 0v-59m0 2-12-12m12 12 11-12m-11 12v-17"/></g>
+      <g transform="translate(115 137) rotate(295)"><path d="M0 0v-59m0 2-12-12m12 12 11-12m-11 12v-17"/></g>
+      <g transform="translate(115 137) rotate(320)"><path d="M0 0v-53m0 2-12-12m12 12 11-12m-11 12v-17"/></g>
+      <g transform="translate(115 137) rotate(345)"><path d="M0 0v-59m0 2-12-12m12 12 11-12m-11 12v-17"/></g>
+      <g transform="translate(115 137) rotate(15)"><path d="M0 0v-59m0 2-12-12m12 12 11-12m-11 12v-17"/></g>
+      <g transform="translate(115 137) rotate(45)"><path d="M0 0v-53m0 2-12-12m12 12 11-12m-11 12v-17"/></g>
+      <g transform="translate(115 137) rotate(75)"><path d="M0 0v-59m0 2-12-12m12 12 11-12m-11 12v-17"/></g>
+      <g transform="translate(115 137) rotate(105)"><path d="M0 0v-59m0 2-12-12m12 12 11-12m-11 12v-17"/></g>
+      <g transform="translate(115 137) rotate(135)"><path d="M0 0v-53m0 2-12-12m12 12 11-12m-11 12v-17"/></g>
+    </g><circle cx="115" cy="137" r="13" fill="var(--accent)"/>
+    <g fill="none">
+      <path d="m192 109 15-28m0 0-16-7m16 7 12-14m-12 14 1-21m-1 21 16-3"/>
+      <path d="m215 147 19-13m0 0-3-14m3 14 13-10m-13 10 16 1"/>
+      <path d="m223 62 15-11m0 0-4-12m4 12 8-13m-8 13 15-2"/>
+    </g>
+  </g>
+</svg>

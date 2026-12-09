@@ -1,23 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
-<title id="title">Ninety days. A clearer decision.</title><desc id="desc">A pilot establishes foundations, runs focused tests and ends with a decision to continue, adjust or stop.</desc>
-<rect width="1200" height="630" fill="#e6dfd0"/>
-<text x="60" y="65" font-family="Arial,sans-serif" font-size="17" fill="#182e66" letter-spacing="4">BLUEWAWA FIELD GUIDE / 08</text>
-<path d="M60 90H1140" stroke="#182e66" stroke-opacity=".2"/>
-<text x="60" y="177" font-family="Georgia,serif" font-size="51" fill="#182e66">Ninety days. A clearer decision.</text>
-<rect x="60" y="240" width="350" height="280" rx="3" fill="#faf6ee"/>
-<text x="83" y="283" font-family="Arial,sans-serif" font-size="16" letter-spacing="2" fill="#9b4530">DAYS 01–30</text>
-<text x="83" y="354" font-family="Georgia,serif" font-size="36" fill="#182e66"><tspan x="83">Build the</tspan><tspan x="83" dy="46">foundations.</tspan></text>
-<path d="M83 439H387" stroke="#182e66" stroke-opacity=".25"/>
-<text x="83" y="482" font-family="Arial,sans-serif" font-size="16" fill="#596171">Brief + baseline + route</text>
-<rect x="425" y="240" width="350" height="280" rx="3" fill="#faf6ee"/>
-<text x="448" y="283" font-family="Arial,sans-serif" font-size="16" letter-spacing="2" fill="#9b4530">DAYS 31–60</text>
-<text x="448" y="354" font-family="Georgia,serif" font-size="36" fill="#182e66"><tspan x="448">Test, read</tspan><tspan x="448" dy="46">and refine.</tspan></text>
-<path d="M448 439H752" stroke="#182e66" stroke-opacity=".25"/>
-<text x="448" y="482" font-family="Arial,sans-serif" font-size="16" fill="#596171">Content + questions + spend</text>
-<rect x="790" y="240" width="350" height="280" rx="3" fill="#182e66"/>
-<text x="813" y="283" font-family="Arial,sans-serif" font-size="16" letter-spacing="2" fill="#ffce06">DAYS 61–90</text>
-<text x="813" y="354" font-family="Georgia,serif" font-size="36" fill="#faf6ee"><tspan x="813">Decide what</tspan><tspan x="813" dy="46">comes next.</tspan></text>
-<path d="M813 439H1117" stroke="#faf6ee" stroke-opacity=".25"/>
-<text x="813" y="482" font-family="Arial,sans-serif" font-size="16" fill="#faf6ee">Continue / adjust / stop</text>
-<text x="60" y="583" font-family="Arial,sans-serif" font-size="17" fill="#596171">A Bluewawa planning framework. Adapt to your audience and operating scope.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 600 315" role="img" aria-labelledby="title desc">
+  <title id="title">A 90-day pilot</title>
+  <desc id="desc">A compass and a curved route illustrate a 90-day pilot.</desc>
+  <style>
+    svg { --paper: #233C52; --ink: #FEF0D9; --accent: #F3A56D; --mint: #8FB9B5; }
+  </style>
+  <rect width="600" height="315" fill="var(--paper)"/>
+  <g fill="var(--ink)" font-family="Georgia, 'Times New Roman', serif" font-size="52" letter-spacing="-1.5">
+    <text x="33" y="148">A 90-day</text>
+    <text x="33" y="201" font-style="italic">pilot</text>
+  </g>
+  <g transform="translate(296 -17) scale(1.1)" stroke="var(--ink)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M23 227q9-51 51-38c47 16 21 53 64 57 35 3 69-28 97-17" fill="none" stroke="var(--mint)" stroke-dasharray="5 8"/>
+    <g transform="rotate(13 160 138)">
+      <circle cx="160" cy="58" r="12" fill="none"/>
+      <circle cx="160" cy="145" r="76" fill="var(--mint)"/>
+      <circle cx="156" cy="137" r="72" fill="#F2E9D5" stroke="#233C52"/>
+      <circle cx="156" cy="137" r="62" fill="none" stroke="#233C52"/>
+      <g stroke="#233C52"><path d="M156 76v9m60 52h-9m-51 60v-9m-60-51h9" fill="none"/>
+      <path d="m185 94-18 55-40 32 18-55z" fill="#F3A56D"/><path d="m127 181 18-55 22 23z" fill="#233C52"/>
+      <circle cx="156" cy="137" r="5" fill="#F2E9D5"/></g>
+    </g>
+  </g>
 </svg>

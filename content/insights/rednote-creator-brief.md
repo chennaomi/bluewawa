@@ -2,15 +2,15 @@
 {
   "slug": "rednote-creator-brief",
   "title": "A Rednote Creator Brief Template for Overseas Brands",
-  "description": "Prepare a Rednote creator campaign brief covering audience fit, deliverables, product facts, review, usage permissions and reporting, with a concept example.",
+  "description": "Prepare a Rednote (Xiaohongshu) creator campaign brief covering audience fit, deliverables, product facts, review, usage permissions and reporting.",
   "category": "Rednote",
   "categoryId": "rednote",
   "datePublished": "2026-09-14",
-  "dateModified": "2026-10-06",
+  "dateModified": "2026-12-09",
   "summary": "Brief creators with a clear reader question, verified facts and room for their own voice. Includes a reusable brief structure and a fictional hospitality example.",
-  "takeaway": "A useful creator brief defines the audience, content job, deliverables, verified facts and review process. Agree commercial scope, usage permissions and reporting separately and explicitly. Let the creator contribute their perspective without requiring claims they cannot support.",
+  "takeaway": "A strong Rednote creator brief locks five things before outreach: the target reader question, verified product facts, exact deliverables, commercial and content-reuse terms, and a clear review process—while giving the creator room to speak in their own voice.",
   "cover": "creator-brief",
-  "coverAlt": "A creator brief divided into brand facts, creator perspective and agreed delivery.",
+  "coverAlt": "A pencil marks an open notebook beside the words “A creator brief.”",
   "ctaTitle": "Make the creator scope clear before outreach.",
   "ctaText": "We can help connect audience research, creator selection and bilingual briefing with practical content review and reporting.",
   "service": "/rednote-marketing/",
@@ -32,86 +32,73 @@
 }
 ---
 
-A creator receives a brand deck, a product link and a request to “make it feel local.” The brand expects a detailed recommendation; the creator expects a short introduction. Both can complete their own interpretation and still end up with an unusable draft.
+Sending a creator an English brand deck and asking them to “make it feel local” almost always produces an unusable draft. A written brief aligns the brand, agency and creator before production starts so you protect product accuracy without flattening the creator’s voice.
 
-A written brief should resolve that gap before production. This is Bluewawa's proposed planning template for overseas brands arranging Rednote creator content. It is not a platform contract or a promise of campaign results.
+This planning template is built for overseas brands commissioning Rednote (Xiaohongshu) creator content. Always pair it with the current collaboration workflow and terms on Rednote’s official platform.
 
-## Choose the reader and content job before the creator list
+## How should you shortlist creators before writing the brief?
 
-Define who should find the content useful and which decision it should support. A product demonstration, a destination guide and an account introduction ask different things of a creator.
+Define the reader and the specific buying decision first, then shortlist creators who already answer similar questions credibly. A product demonstration, a travel itinerary and a brand introduction require different strengths—follower count alone will not tell you whether a creator can explain your category well.
 
-Assess a shortlist against that job. Review relevant recent content, the questions readers ask, the creator's ability to explain the category and the practical requirements of producing the piece. A follower count alone cannot show whether someone can answer your customer's question.
+Inspect each candidate’s recent posts, comment quality, category familiarity and practical production requirements—for a full breakdown of creator tiers and collaboration modes, see our [Rednote KOL and KOC seeding guide](/insights/rednote-kol-koc-seeding/). Check official collaboration routes and reporting tools on Rednote’s [Pugongying creator collaboration platform](https://pgy.xiaohongshu.com/microapp/distribution/home) and [Pugongying help centre](https://pgy.xiaohongshu.com/help/list?id=806&userType=1).
 
-Rednote's [official Pugongying creator collaboration platform](https://pgy.xiaohongshu.com/microapp/distribution/home) describes creator data, collaboration workflows and campaign reporting among its capabilities. Use the official platform and its [help centre](https://pgy.xiaohongshu.com/help/list?id=806&userType=1) to check the available collaboration route and current requirements for your setup. The brief below is an editorial framework for that conversation.
+## What fields belong in a Rednote creator brief?
 
-## Put the working brief in one shared document
-
-Give the creator and brand reviewers the same current version. Add Chinese copy or a Chinese explanation where needed, with English notes that explain intent rather than forcing a word-for-word match.
+Put the entire brief in one shared document with Chinese copy for execution and concise English notes explaining intent for global reviewers:
 
 | Brief field | What the brand should supply |
 | --- | --- |
-| Audience and use case | Who the content serves and the situation they are considering |
-| Primary question | The one thing a reader should understand after viewing |
-| Brand and product facts | Approved names, specifications, availability and supporting references |
-| Creator contribution | The experience, demonstration or perspective being requested |
-| Deliverables | Format, number of pieces, required versions and source-file expectations |
-| Essential information | Details that must be accurate, with a source for each claim |
-| Creative freedom | Which choices the creator can make about structure, voice and visuals |
-| Review and dates | Draft stages, named reviewers and the planned publishing window |
-| Contact route | An approved, tested next step appropriate to the actual account |
-| Reporting | Available metrics, reporting date and how the brand will review relevant enquiries |
+| Audience and use case | Who the post serves and the situation they are weighing |
+| Primary reader question | The single takeaway a viewer should leave with |
+| Verified brand and product facts | Approved names, specifications, pricing and references |
+| Creator contribution | The personal perspective, demo or visit being commissioned |
+| Deliverables | Format, piece count, draft stages and any raw-file expectations |
+| Mandatory facts | Details that must be accurate, backed by a source |
+| Creative freedom | Choices the creator controls (hook, narrative order, visual style) |
+| Timeline and reviewers | Draft deadlines, named approvers and target publish window |
+| Approved next step | Tested contact or conversion route allowed for your account |
+| Reporting | Metrics to capture, review date and enquiry tracking method |
 
-Attach a short fact sheet rather than a folder of conflicting presentations. Mark missing information as unresolved and assign an owner. If a feature or result cannot be verified, it should not become a required talking point.
+Attach one concise fact sheet rather than a folder of conflicting slide decks. If a feature or claim cannot be verified, leave it out of the brief.
 
-## Separate factual approval from creative direction
+## How do you balance factual control with creative freedom?
 
-The brand should confirm product accuracy, approved assets and the agreed scope. The creator should contribute a credible way to explain or demonstrate the offer for their audience.
+Lock product accuracy, approved claims and deliverables—then let the creator frame the story in the language their audience trusts.
 
-For an experience-based piece, allow the actual experience to inform the content. Do not supply a fictional customer story or require a positive personal verdict before someone has tried the product or service. If the assignment is an introduction based on supplied materials, describe it that way in the brief.
+For experience-based collaborations, let the creator’s genuine experience inform the post rather than scripting a fictional endorsement. When reviewing drafts, sort feedback into three buckets so revisions stay fast and constructive:
 
-Organize feedback into three groups: factual correction, a missed deliverable, and an optional creative preference. This makes it easier to resolve necessary changes without rewriting every creator into the brand's corporate voice.
+1. **Factual correction** (must fix before publishing)
+2. **Missed deliverable** (must align with agreed scope)
+3. **Optional creative preference** (leave to the creator unless it conflicts with brand positioning)
 
-Our [Rednote localization guide](/insights/rednote-content-localization/) includes an example of explaining Chinese creative choices to an English-speaking reviewer. Use the same approach when a creator's natural phrasing differs from a literal translation.
+Our [Rednote content localization guide](/insights/rednote-content-localization/) shows how to document Chinese creative intent for English-speaking reviewers without forcing literal translations.
 
-## Agree the commercial scope before production starts
+## What commercial and usage terms should you settle up front?
 
-Keep production expectations and the commercial agreement aligned. Confirm what the proposed fee includes, who supplies the product or experience, and what happens if dates or deliverables change. Record whether revisions, reshoots, travel or additional versions are included or require a new agreement.
+Confirm fee inclusions, revision caps, product supply, shipping, travel and cancellation terms before production begins. Separate **paid content reuse** explicitly: if you want to boost the note with Juguang ads, repost on owned channels, cut video edits or receive raw files, specify channels, duration and licensing fees in the agreement rather than assuming publication grants reuse rights.
 
-Treat content reuse as an explicit scoping question. If the brand wants to repost a note, edit a video, use footage in advertising or receive raw files, ask about each use before production. Specify the intended channels, period and formats in the agreement rather than assuming publication gives the brand every future use.
+Assign one person to verify current Pugongying ordering and promotional disclosure requirements for your entity. Before signing off on total spend, separate creator fees, platform service fees, coordination and paid media using our [Rednote (Xiaohongshu) marketing costs guide](/insights/rednote-marketing-costs/).
 
-Assign someone to verify the current platform workflow and promotional labelling requirements for the actual collaboration. Keep those checks with the project record. This article does not replace the applicable platform terms or a campaign-specific agreement.
+## What does a completed brief look like?
 
-## Work through a small hospitality concept
+Here is a compact concept example for a fictional coastal guesthouse showing how facts and creative freedom divide cleanly:
 
-The following is a **self-initiated example for a fictional coastal guesthouse**. No creator has been engaged, no stay has taken place and no campaign performance is claimed.
-
-| Brief item | Proposed entry |
+| Brief item | Example entry |
 | --- | --- |
-| Audience | Chinese-speaking travellers considering a short coastal break |
-| Reader question | What would a slower two-day stay actually involve? |
-| Content idea | Walk through a plausible weekend rhythm, with practical details |
-| Creator contribution | Propose the narrative and identify questions to check during a real visit |
-| Illustrative deliverable | One photo note, with the final image count and copy scope agreed before work |
-| Required facts | Actual location, room type, access, availability enquiry route and relevant conditions |
-| Open facts | All property-specific details remain unverified because this business is fictional |
-| Review process | One consolidated factual review and an agreed final check before publication |
+| Audience | Chinese-speaking travellers planning a short coastal break |
+| Reader question | What does a slower two-day weekend stay actually look like? |
+| Content angle | Walk through a realistic weekend rhythm with practical details |
+| Creator contribution | Shape the narrative and highlight the details guests actually ask about |
+| Deliverable | One photo note (image count and copy scope agreed before shooting) |
+| Mandatory facts | Confirmed location, room type, transport access and approved enquiry route |
+| Review process | One consolidated factual review plus a final pre-publish check |
 
-A suitable concept line might be “A slower weekend by the sea.” It should not become “the quietest guesthouse on the coast” without evidence. Similarly, the brief cannot promise an uninterrupted sea view if the room assigned for the visit has not been confirmed.
+Notice the factual guardrail: “A slower weekend by the sea” is an approved positioning line; “the quietest guesthouse on the coast” or “uninterrupted sea view” requires proof before it enters copy. Once real product facts are confirmed, refine the angle with our [Rednote keyword research guide](/insights/rednote-keyword-research/) so the brief reflects live buyer phrasing.
 
-Once the real facts exist, use the [keyword research worksheet](/insights/rednote-keyword-research/) to check which practical questions could improve the piece. Search terms should inform the brief without forcing the creator to repeat a list of phrases.
+## How should you review and hand over creator results?
 
-## Plan a review that can distinguish delivery from outcome
+Build one campaign record combining the final brief, live post link, publish date, agreed asset files and post-publish observations at a consistent review date.
 
-Create a delivery record first: the approved content, publication link, publication date and any agreed follow-up files. Then capture the available performance information at the agreed review point, using consistent metric definitions.
+Evaluate **comment substance** alongside headline metrics: did readers understand the offer, what practical questions recurred, and how many tracked enquiries came through? Keep paid amplification separate from organic performance, and use the findings to sharpen the next creator brief rather than over-extrapolating from one post.
 
-Review relevant reader questions separately from headline engagement totals. Did people understand the offer? Were basic facts missing? Could the team identify enquiries associated with the piece? Report unknown attribution honestly, and keep paid distribution separate where the available data allows it.
-
-For a small collaboration, the most useful conclusion may be a better product explanation or a clearer response process. A single note cannot establish a reliable sales forecast for future creators.
-
-## Hand over the decisions needed for the next collaboration
-
-Keep the final brief, agreed scope, factual references, approval record, content links and reporting notes together. Record which questions remain unanswered and what you would change next time.
-
-That record makes the next brief more specific. It also helps the global team assess what it received without treating every creative decision as a translation issue. If you still need to decide which platform should do the initial discovery work, start with [Rednote vs WeChat](/insights/rednote-vs-wechat/).
-
-Before approving the collaboration, use the [Rednote marketing budget guide](/insights/rednote-marketing-costs/) to separate creator fees, coordination, production and paid distribution.
+If you are still choosing between channels, revisit [Rednote (Xiaohongshu) vs WeChat](/insights/rednote-vs-wechat/), or fit creator seeding into a structured [90-day Rednote pilot](/insights/rednote-90-day-pilot/).

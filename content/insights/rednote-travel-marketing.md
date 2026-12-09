@@ -2,15 +2,15 @@
 {
   "slug": "rednote-travel-marketing",
   "title": "Rednote Travel Marketing for Hotels and Local Experiences",
-  "description": "How can overseas hotels reach Chinese travelers on Rednote? Use a real guest question, a pottery-class example and a simple way to track booking enquiries.",
+  "description": "How can overseas hotels reach Chinese travelers on Rednote (Xiaohongshu)? Use a real guest question, a pottery-class example and simple enquiry tracking.",
   "category": "Rednote",
   "categoryId": "rednote",
   "datePublished": "2026-12-01",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-09",
   "summary": "A guest has one afternoon and a flight tomorrow. Show them what they can make, what it costs and whether they can take it home.",
   "takeaway": "To market a hotel experience on Rednote, answer one question a traveler needs to settle before booking. Show the activity, give the local price and time commitment, and explain how to reserve it. A pottery class, for example, needs a clear answer about whether the finished piece can travel home.",
   "cover": "travel-experience",
-  "coverAlt": "A painted ceramic tile beside three questions for a workshop host about duration, price and collection.",
+  "coverAlt": "A painter’s brush rests across a blue Portuguese-style ceramic tile.",
   "ctaTitle": "Which guest question could fill your next workshop?",
   "ctaText": "Bring us a real activity, its booking details and a question your front desk hears often. We can help shape them into a Chinese-language Rednote post.",
   "service": "/rednote-marketing/",
@@ -24,7 +24,7 @@
 
 ## Why write about local experiences on Rednote now?
 
-During China’s 2026 National Day holiday, searches on Rednote for experience-based travel, including crafts, heritage visits and outdoor activities, rose **48% over the preceding period**, according to a November 19 report in *People’s Daily Overseas Edition*. That figure measures searches on the platform. Hotels abroad still need local evidence to decide which activities their own guests want to book. [Read the November 19 report (Chinese, PDF)](https://paper.people.com.cn/rmrbhwb/pc/attachement/202611/19/1f8c5854-f31f-4c8e-b263-94aedae24ae3.pdf)
+During China’s 2026 National Day holiday, searches on Rednote (Xiaohongshu) for experience-based travel, including crafts, heritage visits and outdoor activities, rose **48% over the preceding period**, according to a November 19 report in *People’s Daily Overseas Edition*. That figure measures searches on the platform. Hotels abroad still need local evidence to decide which activities their own guests want to book. [Read the November 19 report (Chinese, PDF)](https://paper.people.com.cn/rmrbhwb/pc/attachement/202611/19/1f8c5854-f31f-4c8e-b263-94aedae24ae3.pdf)
 
 One place to find that evidence is the front desk. Ask the person who booked last weekend’s excursions which question held up a reservation. “Can we get back before the airport transfer?” gives a hotel a much better first post than a list of ten attractions. The answer helps someone make a decision the hotel already knows guests face.
 
@@ -32,7 +32,7 @@ One place to find that evidence is the front desk. Ask the person who booked las
 
 Put the activity, location and deciding detail in the title. In the first image, show what a visitor will actually do. In the caption, give the duration, price per person in local currency, meeting point and reservation method. Ask the person who runs the activity to verify those details before publishing.
 
-Consider a **fictional Lisbon hotel** whose neighborhood studio offers tile painting. A possible Chinese title is <span lang="zh-CN">里斯本瓷砖彩绘，第二天赶飞机能带走吗？</span> (“Painting a tile in Lisbon: can I take it home if I fly tomorrow?”). This is a proposed headline. To check whether guests use similar wording, look at their enquiries and work through the [Rednote keyword research guide](/insights/rednote-keyword-research/).
+Consider a **fictional Lisbon hotel** whose neighborhood studio offers tile painting. A possible Chinese title is <span lang="zh-CN">里斯本瓷砖彩绘，第二天赶飞机能带走吗？</span> (“Painting a tile in Lisbon: can I take it home if I fly tomorrow?”). This is a proposed headline. To check whether guests use similar wording, work through our [Rednote keyword research guide](/insights/rednote-keyword-research/), and see our [Rednote content localization guide](/insights/rednote-content-localization/) for structuring the cover and Chinese copy.
 
 | What the traveler needs to decide | What the hotel should show |
 | --- | --- |
@@ -53,4 +53,4 @@ Give the studio’s name in its local spelling alongside the Chinese explanation
 
 Record saves, enquiries about a specific date or group size, and confirmed reservations as three separate counts. Have the reservations team ask which post or activity the guest saw, then record the answer against the booking. Decide in advance how to count a guest who sends several messages about the same visit.
 
-For a first review, compare two notes about the same activity over equal periods. If one attracts saves but readers repeatedly ask whether the class runs on Sundays, move the available days up to the opening lines. If the other produces enquiries for dates the studio cannot offer, check availability with the host before putting more effort into promotion. Keep bookings with an unknown source in their own count so the post receives credit only where the guest’s answer supports it.
+For a first review, compare two notes about the same activity over equal periods. If one attracts saves but readers repeatedly ask whether the class runs on Sundays, move the available days up to the opening lines. If the other produces enquiries for dates the studio cannot offer, check availability with the host before putting more effort into promotion. Keep bookings with an unknown source in their own count so the post receives credit only where the guest’s answer supports it. If your hotel still needs to verify its brand profile or organize a structured test, start with our [Rednote account setup guide](/insights/rednote-account-setup/) and [90-day Rednote pilot guide](/insights/rednote-90-day-pilot/).

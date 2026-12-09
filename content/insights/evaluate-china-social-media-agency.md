@@ -6,11 +6,11 @@
   "category": "China market planning",
   "categoryId": "china-market-planning",
   "datePublished": "2026-09-14",
-  "dateModified": "2026-10-06",
+  "dateModified": "2026-12-09",
   "summary": "Assess what an agency can demonstrate, what its proposal includes and how your team will retain control. Use a practical worksheet for Rednote and WeChat projects.",
-  "takeaway": "Evaluate an agency through relevant work, a specific delivery plan, clear reporting and explicit account and handover responsibilities. Ask each supplier the same questions and compare the evidence behind its answers. A polished pitch or a large follower count is not enough to establish fit.",
+  "takeaway": "Evaluate a China social media agency on five verifiable criteria: relevant explained work samples, named delivery roles, itemized deliverables and pass-through costs, decision-ready reporting, and explicit account ownership and exit handover terms.",
   "cover": "agency-evaluation",
-  "coverAlt": "Three parts of agency evaluation: evidence of work, delivery scope and client control.",
+  "coverAlt": "A loupe examines the work samples in an agency portfolio.",
   "ctaTitle": "Use the same questions when you talk to us.",
   "ctaText": "Bring your objectives and evaluation criteria. We can explain our proposed scope, show labelled work samples and clarify responsibilities before an engagement.",
   "service": "/rednote-marketing/",
@@ -34,88 +34,72 @@
 }
 ---
 
-An overseas brand evaluating a China social media agency has two linked questions: can this team do useful work for our audience, and can we manage the engagement with enough clarity to make good decisions?
+Choosing a China social media agency comes down to two practical tests: **can this team produce work that resonates with Chinese buyers, and can your overseas team verify scope, spend and account ownership throughout the engagement?**
 
-This guide is Bluewawa's proposed buyer checklist for Rednote and WeChat projects. Bluewawa also provides these services, so apply the same questions to us. It is not an independent agency ranking, and it does not assume that a large team or a long client list automatically fits your project.
+This buyer checklist covers Rednote (Xiaohongshu) and WeChat projects. Because Bluewawa provides these services too, apply the exact same questions to us when comparing partners.
 
-## Define the job before comparing the agencies
+## What should you send agencies before asking for proposals?
 
-Give each candidate a short version of the same brief: audience, offer, intended customer action, existing accounts, available assets, internal review capacity and budget constraints. Ask what they would include first and what they would defer.
+Give every shortlisted supplier the same short brief—audience, offer, target customer action, existing accounts, approved assets, internal review capacity and budget ceiling—so proposals can be compared apples to apples.
 
-A proposal for content localization cannot be compared directly with one that also includes creator payments, advertising and customer-response operations. Use our [Rednote budget guide](/insights/rednote-marketing-costs/) to separate those costs before assessing the total.
+A content-localization retainer cannot be compared with a proposal bundling creator fees, Juguang ads and daily community management. Separate agency work from third-party pass-through costs using our [Rednote (Xiaohongshu) marketing costs guide](/insights/rednote-marketing-costs/).
 
-For WeChat, be precise about the product and journey under discussion. Tencent lists Official Accounts, Channels and Mini Programs as distinct parts of the [Weixin and WeChat ecosystem](https://www.tencent.com/products/weixin-wechat/). An agency saying it “does WeChat” has not yet explained which of those it would use, what it would build or who would maintain it.
+For WeChat, require specificity on which part of Tencent’s [Weixin and WeChat ecosystem](https://www.tencent.com/products/weixin-wechat/)—Official Accounts, Channels or Mini Programs—the agency proposes to build and maintain.
 
-## Ask what the work sample actually proves
+## What should you ask about an agency’s work samples?
 
-Request a relevant example and ask the agency to explain the brief, its own contribution, the constraints and the delivered work. For Chinese content, ask for an English explanation of the creative decisions so your team can review more than the appearance.
+Ask the agency to walk through the brief, its exact role, constraints and delivered files—including an English explanation of the Chinese creative decisions—rather than judging a slide deck on visual polish alone.
 
-| Evidence presented | Useful follow-up question |
+| Evidence shown | Follow-up question to ask |
 | --- | --- |
 | A published post | Which parts did your team research, write, design or manage? |
-| A campaign chart | What dates, spend and metric definitions are represented? |
-| A client logo | What was the actual engagement and what may you share about it? |
-| A reporting sample | Which decisions did this report help the client make? |
-| A concept project | Which skills does it demonstrate, and which outcomes remain untested? |
+| A campaign chart | What dates, media spend and metric definitions sit behind these numbers? |
+| A client logo | What was the actual scope, and what work are you permitted to share? |
+| A reporting sample | Which concrete budget or creative decision did this report drive? |
+| A concept project | Which skills does it show clearly, and what still needs live market testing? |
 
-Respect client confidentiality. A redacted report or an anonymized explanation may be appropriate. If outcomes cannot be substantiated, treat the sample as evidence of the visible work rather than inventing confidence in results you cannot assess.
+Respect client confidentiality—redacted reports and labelled concept pieces (like our own [homepage samples](/#sample-work)) are completely valid evidence of craft, as long as the agency clearly distinguishes demonstrated execution from verified campaign outcomes.
 
-A small project can still demonstrate careful research, useful copy and reliable delivery. Our [homepage samples](/#sample-work) are explicitly labelled concepts; they illustrate a process and creative output, not client results. Ask any supplier to make the same distinction clear.
+## Who will actually do, review and approve the work?
 
-## Identify the people who will do and approve the work
+Confirm who handles Chinese research, copywriting, fact checks, creator coordination and comment replies—and whether those people are staff, freelancers or subcontractors.
 
-Ask who researches the audience, writes Chinese copy, reviews facts, manages creators and responds to customers. Clarify which responsibilities sit with the brand and which sit with the agency. Find out whether specialists are employees, freelancers or separate suppliers and who coordinates their work.
+Request a sample bilingual review workflow. A workable process gives your global team the Chinese draft, an English explanation of meaning and angle, factual references and a single round of consolidated feedback with clear turnaround rules. Our [Rednote content localization guide](/insights/rednote-content-localization/) and [WeChat launch checklist](/insights/wechat-launch-checklist/) show what inspectable creative and operational handovers look like.
 
-Request a sample bilingual review process. A useful review includes the Chinese draft, its intended meaning, key factual references and a single place for consolidated feedback. It should explain who can approve publication and what happens when feedback is late.
+## How do you turn a vague proposal into inspectable deliverables?
 
-For a content-led engagement, our [localization walkthrough](/insights/rednote-content-localization/) provides one example of the material a reviewer can inspect. For operations, the [WeChat launch checklist](/insights/wechat-launch-checklist/) shows why access, destinations and response ownership need named owners as well.
+Replace open-ended labels like “monthly strategy” or “community growth” with itemized piece counts, formats, milestones, revision limits, response hours and acceptance criteria.
 
-## Turn the proposal into inspectable deliverables
+Separate **controllable deliverables** (completed notes, verified setups, timely reports) from **market outcomes** (demand and revenue), and confirm which third-party costs sit outside the retainer, who signs off on extra spend, and what happens if brand assets or approvals are delayed.
 
-Ask the supplier to describe quantities, formats, inputs, milestones and acceptance criteria. “Monthly strategy” or “community growth” is not sufficient on its own to show what your team will receive.
+## What makes a sample report trustworthy?
 
-For each line, distinguish a deliverable from an intended outcome. An agreed content set can be checked for completion. Increased demand depends on more than whether the files were delivered, and should be evaluated with the available evidence.
+Inspect a redacted or sample report before signing. A decision-ready report ties activity directly back to your brief: work delivered, money spent, organic vs paid performance, qualified enquiries, metric limitations and one clear next-step change.
 
-Check revision limits, production dependencies, response coverage and the process for additional work. Identify which third-party costs are included and who must approve new spending. A workable proposal should also say what happens if the brand cannot supply the facts or assets needed for publication.
+Ask one sharp test question: **“What result would make you recommend pausing or changing this channel?”** If every scenario leads to “spend more,” the reporting process is not serving your business.
 
-## Read a sample report before agreeing the reporting scope
+## How do you protect account ownership and exit handover?
 
-Ask for a redacted report or a clearly labelled demonstration using sample data. Look for the connection between the original objective, work delivered, spend, available platform activity, relevant enquiries and the next decision.
+Document who is the legal account operator, administrator and recovery contact before work starts. Verify platform-specific ownership and transfer rules in advance—see our [Rednote account setup guide](/insights/rednote-account-setup/) and [WeChat Official Account registration guide](/insights/wechat-official-account-registration/)—instead of assuming every account can be handed over freely later.
 
-A useful report explains metric definitions and limitations. It separates paid and organic activity where the data permits, distinguishes enquiries from sales, and avoids claiming full attribution when the customer journey cannot be traced.
+Keep a named brand representative on account administration and recovery, define role-based access rather than sharing one login, and put exit deliverables in the contract: editable design files, approved copy, creator usage terms, analytics exports, enquiry logs and unused media balances.
 
-Ask the presenter to explain one result that would cause them to change the plan. If every possible outcome leads to the same recommendation to spend more, the report is not giving the buyer a useful decision process.
+## How should you score shortlisted agencies?
 
-## Confirm account control and the handover route
+Instead of awarding arbitrary point totals that hide deal-breakers, mark each essential requirement **supported**, **partly supported** or **unresolved** with written evidence:
 
-Write down the account operator, administrator, recovery route and access responsibilities before work begins. Verify what the actual platform setup permits rather than assuming that every account or asset can be transferred freely at the end.
-
-Keep the appropriate brand representatives involved in administration and recovery. Agree how access will be granted to the working team, how it will be reviewed and how it will be removed when the engagement ends. Avoid making a shared password the whole access plan.
-
-Clarify the handling of editable files, approved copy, creator usage permissions, analytics exports, enquiry records and remaining media balances. An account handover does not automatically settle the right to reuse every creator asset; record the agreed scope for each item.
-
-Ask the agency to describe the handover process in the proposal, including what can be delivered, who receives it and any dependencies. This is an operational checklist; account terms and the specific agreement still govern what is possible.
-
-## Use an evidence worksheet instead of scoring the pitch
-
-For each candidate, mark each row **supported**, **partly supported** or **unresolved**, and attach a reference or follow-up question. Agree which requirements are essential before reviewing the pitches. An attractive total score should not conceal an unresolved requirement your business cannot operate without.
-
-| Evaluation area | Evidence to collect | What a useful answer contains |
+| Evaluation area | Evidence to collect | What a strong answer includes |
 | --- | --- | --- |
-| Audience and platform fit | Response to your common brief | A specific audience, customer task and reason for the proposed scope |
-| Relevant work | Explained sample and contribution | A clear distinction between delivery evidence, concepts and verified results |
-| Delivery team | Responsibility map | Named roles, review owner and backup arrangements |
-| Commercial scope | Itemized proposal | Quantities, exclusions, third-party costs and change approvals |
-| Reporting | Sample report and definitions | Available evidence, limitations and decisions it supports |
-| Account control | Access and recovery plan | Agreed operator, administrator and ongoing brand involvement |
-| Exit and continuity | Handover checklist | Files, permissions, records, balances and outstanding work |
+| Audience and platform fit | Response to your common brief | Clear target buyer, customer action and scoped starting channel |
+| Relevant work | Explained sample and role | Honest separation of craft, concepts and verified client outcomes |
+| Delivery team | Responsibility map | Named roles, bilingual review workflow and backup coverage |
+| Commercial scope | Itemized proposal | Exact counts, exclusions, pass-through lines and change approval |
+| Reporting | Sample report and definitions | Transparent metrics, limitations and actionable next steps |
+| Account control | Access and recovery plan | Legal ownership, brand admin access and recovery contact |
+| Exit continuity | Handover checklist | Editable files, creator rights, data exports and media reconciliation |
 
-Use the worksheet to request missing evidence consistently. Keep notes on why an answer matters to your project rather than rewarding the supplier who uses the most terminology.
+## When should you start with a bounded pilot?
 
-## Start with a bounded engagement when uncertainty remains
+Whenever uncertainty remains about channel fit or working chemistry, commission a paid, time-boxed first scope with fixed deliverables and a Day 90 decision gate rather than an open-ended retainer or unpaid pitch strategy.
 
-A paid, defined first scope can give both sides better information about collaboration than an open-ended retainer. Agree what it will test, the deliverables, responsibilities and final decision. Do not ask for a complete unpaid strategy as a substitute for evaluating existing evidence.
-
-The [90-day Rednote pilot framework](/insights/rednote-90-day-pilot/) shows how to structure such an engagement with review points. A shorter content assignment may be more appropriate if the immediate uncertainty is writing and production quality.
-
-Select the partner whose evidence and operating approach fit the job you have defined. Keep the evaluation sheet with the agreed scope so the first review can compare the actual engagement with the reasons you chose it.
+Use our [90-day Rednote pilot guide](/insights/rednote-90-day-pilot/) to structure milestones, and keep your completed evaluation worksheet beside the signed scope so your first review checks delivery against every promise made during selection.

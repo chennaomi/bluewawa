@@ -39,7 +39,7 @@ for (const page of pages) {
   if (redirect) {
     const target = new URL(redirect,expected).href;
     if (canonical!==target || target===expected || !sitemapUrls.includes(target)) errors.push(`${page}: invalid redirect target or canonical`);
-    if (!/<meta name="robots" content="noindex, follow"/.test(html)) errors.push(`${page}: redirect must be noindex`);
+    if (/<meta name="robots"[^>]*noindex/i.test(html)) errors.push(`${page}: redirect should not combine noindex with canonical`);
     if (sitemapUrls.includes(expected)) errors.push(`${page}: redirect should not appear in sitemap`);
   } else {
     if (canonical!==expected) errors.push(`${page}: incorrect canonical ${canonical}`);
@@ -48,6 +48,13 @@ for (const page of pages) {
   }
   for (const match of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
     try { JSON.parse(match[1]); } catch { errors.push(`${page}: invalid JSON-LD`); }
+  }
+  for (const match of html.matchAll(/<meta\b[^>]*?\b(?:property="og:image"|name="twitter:image")[^>]*?\bcontent="([^"]+)"/g)) {
+    const target = new URL(match[1].replace(/&amp;/g,'&'),expected);
+    if (target.origin!==origin) continue;
+    linkCount++;
+    const file = path.join(root,decodeURIComponent(target.pathname));
+    if (!fs.existsSync(file)) errors.push(`${page}: missing social image ${target.pathname}`);
   }
   for (const match of html.matchAll(/<(?:a|link|script|img)\b[^>]*?\b(?:href|src)="([^"]+)"/g)) {
     const target = new URL(match[1].replace(/&amp;/g,'&'),expected);

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 600 315" role="img" aria-labelledby="title desc">
+  <title id="title">Juguang ads</title>
+  <desc id="desc">A stage spotlight casts a golden beam beside the words “Juguang ads.”</desc>
+  <style>
+    svg { --paper: #172F50; --ink: #FCF1D8; --accent: #F6AC5D; --mint: #8EB9D2; }
+  </style>
+  <rect width="600" height="315" fill="var(--paper)"/>
+  <g fill="var(--ink)" font-family="Georgia, 'Times New Roman', serif" font-size="54" letter-spacing="-1.5">
+    <text x="33" y="148">Juguang</text>
+    <text x="33" y="203" font-style="italic">ads</text>
+  </g>
+  <g transform="translate(296 -17) scale(1.1)" stroke="var(--ink)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m146 123 151-82v157l-151-42z" fill="var(--accent)" stroke="none"/>
+    <g stroke="#172F50"><ellipse cx="270" cy="123" rx="21" ry="63" fill="#F7D59B" stroke="none"/>
+    <path d="m188 117 59-27m-57 44 57-5m-54 17 52 11" fill="none" stroke="#CF813E"/></g>
+    <path d="M95 192v48l-41 29m41-29 38 29m-38-29v30" fill="none" stroke-width="6"/>
+    <g transform="rotate(-14 108 154)">
+      <rect x="49" y="108" width="102" height="73" rx="13" fill="var(--mint)"/>
+      <path d="m148 115 24-13v83l-24-12z" fill="var(--paper)"/>
+      <path d="M58 125v35m9-37v37m9-37v37" fill="none" stroke="#172F50"/>
+      <path d="M83 151v34q0 16 17 16h23q15 0 15-16v-27" fill="none" stroke-width="6"/>
+      <circle cx="83" cy="151" r="7" fill="#F5AC5A"/>
+    </g>
+  </g>
+</svg>

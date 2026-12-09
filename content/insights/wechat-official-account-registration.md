@@ -1,22 +1,22 @@
 ---
 {
   "slug": "wechat-official-account-registration",
-  "title": "How to Register and Verify a WeChat Official Account as a Foreign Company",
+  "title": "Register & Verify a Foreign WeChat Official Account",
   "description": "Can a foreign company open a WeChat Official Account? Check Service Account eligibility, required documents, the USD 99 review fee and the verification timeline.",
   "category": "WeChat",
   "categoryId": "wechat",
   "datePublished": "2026-12-01",
-  "dateModified": "2026-12-02",
+  "dateModified": "2026-12-09",
   "summary": "Find out which account your company can open, which documents need a signature and when Tencent’s review period starts.",
   "takeaway": "A company registered outside mainland China can apply in its own name for a WeChat Service Account if its place of registration appears on the Weixin Official Accounts Platform. Register the company, submit its verification documents and pay USD 99 per review application. Tencent gives a typical review time of 7–15 working days once it has both payment and a complete file.",
   "cover": "wechat-verification",
-  "coverAlt": "The overseas Service Account timeline starts with regional eligibility and company documents. Tencent’s review period starts once payment and the complete file are received.",
+  "coverAlt": "A rubber stamp and its green check mark illustrate WeChat account verification.",
   "ctaTitle": "What should customers find when they follow your account?",
   "ctaText": "Tell us where your company is registered and what your first Chinese-speaking customers will need. We can help plan the account menu, launch content and enquiry handling.",
   "service": "/wechat-marketing/",
   "serviceLabel": "Explore WeChat marketing services",
   "relatedGuides": [
-    {"slug": "wechat-launch-checklist", "reason": "Prepare the account for your first followers"},
+    {"slug": "rednote-vs-wechat", "reason": "Decide which channel to launch first"},
     {"slug": "wechat-content-calendar", "reason": "Plan your first month of publishing"}
   ]
 }
@@ -63,4 +63,4 @@ For example, a hotel might trade as “Harbour House” while its registration c
 
 Tencent charges **USD 99 per overseas verification application**, regardless of the review outcome. Allow **7–15 working days after payment and submission of all required documents**. Time spent obtaining a signed letter or trademark authorization comes before that review window. If you are preparing for a trade show, use the date your file will be complete to work back from the event. [Tencent’s fee and timing FAQ](https://kf.qq.com/faq/190723aQvMR31907233IF7FV.html)
 
-While the application is under review, give the first follower a reason to stay. For a hotel, that might be a Chinese arrival guide with the address a guest can show a driver and a reservations contact who can reply in Chinese. Once verification succeeds, test that journey from a guest’s phone before printing the QR code. [WeChat launch checklist for overseas brands](/insights/wechat-launch-checklist/)
+Use the review period to prepare the first thing a follower will need. For a hotel, that could be a Chinese arrival guide with an address to show a driver and a reservations contact who can answer in Chinese. Once verification succeeds, scan the QR code from a guest’s phone, open the guide and send a test question. Print the code after the reservations team receives and answers the message. [WeChat launch checklist](/insights/wechat-launch-checklist/)

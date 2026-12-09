@@ -1,20 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
-  <title id="title">Where to open a Rednote account</title>
-  <desc id="desc">Four goals and their application routes for an overseas brand.</desc>
-  <rect width="1200" height="630" fill="#182e66"/>
-  <g font-family="Arial, sans-serif" fill="#faf6ee">
-    <text x="64" y="95" font-family="Georgia, serif" font-size="68">Where to start on Rednote</text>
-    <path d="M65 139H1135" stroke="#ffce06" stroke-width="4"/>
-    <g font-size="26" fill="#ffce06" font-weight="bold">
-      <text x="65" y="195">YOUR GOAL</text>
-      <text x="545" y="195">APPLICATION ROUTE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 600 315" role="img" aria-labelledby="title desc">
+  <title id="title">Rednote accounts</title>
+  <desc id="desc">A profile card carries a verification seal beside the words “Rednote accounts.”</desc>
+  <style>
+    svg { --paper: #F2C9BA; --ink: #392E40; --accent: #D6786C; --mint: #97AFBE; }
+  </style>
+  <rect width="600" height="315" fill="var(--paper)"/>
+  <g fill="var(--ink)" font-family="Georgia, 'Times New Roman', serif" font-size="49" letter-spacing="-1.5">
+    <text x="33" y="148">Rednote</text>
+    <text x="33" y="198" font-style="italic">accounts</text>
+  </g>
+  <g transform="translate(296 -17) scale(1.1)" stroke="var(--ink)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-10 149 153)">
+      <path d="M51 97h188v125H51z" fill="var(--ink)"/>
+      <rect x="44" y="88" width="190" height="126" rx="10" fill="#F9EDDC"/>
+      <path d="M45 111h187" fill="none"/><circle cx="61" cy="101" r="2.5" fill="var(--ink)"/><circle cx="72" cy="101" r="2.5" fill="var(--ink)"/>
+      <circle cx="99" cy="150" r="19" fill="var(--accent)"/>
+      <path d="M69 190q1-24 30-24t31 24z" fill="var(--mint)"/>
+      <path d="M151 139h59m-59 17h40" fill="none"/>
     </g>
-    <g font-size="40">
-      <text x="65" y="273">Publish notes</text><text x="545" y="273">Rednote app</text>
-      <text x="65" y="365">Verify a brand</text><text x="545" y="365">Professional Account portal</text>
-      <text x="65" y="457">Sell products</text><text x="545" y="457">Merchant portal</text>
-      <text x="65" y="549">Run paid ads</text><text x="545" y="549">Juguang · overseas invitation</text>
-    </g>
-    <path d="M65 306H1135 M65 398H1135 M65 490H1135" stroke="#faf6ee" stroke-opacity=".35" stroke-width="2"/>
+    <path d="m191 205-9 44 20-10 14 14 6-48" fill="var(--accent)"/>
+    <path d="m209 159 8 7 10-2 5 9 10 3-1 11 6 8-7 8-1 10-10 3-7 8-10-3-9 3-7-8-10-2-2-10-7-8 5-9-1-10 10-4 5-9 10 1z" fill="var(--mint)"/>
+    <path d="m194 190 9 10 19-23" fill="none" stroke-width="4"/>
   </g>
 </svg>

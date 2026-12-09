@@ -1,20 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
-  <title id="title">Two questions about the same workshop</title>
-  <desc id="desc">Workshop times can be published through a Service Account. Reserving the last two places requires current availability and a booking confirmation.</desc>
-  <rect width="1200" height="630" fill="#e2eae1"/>
-  <text x="65" y="110" font-family="Georgia,serif" font-size="61" fill="#182e66">What does the guest need?</text>
-  <rect x="65" y="174" width="519" height="377" rx="12" fill="#faf6ee"/>
-  <rect x="615" y="174" width="519" height="377" rx="12" fill="#182e66"/>
-  <g font-family="Arial,sans-serif" font-weight="bold" font-size="26">
-    <text x="103" y="246" fill="#376346">SERVICE ACCOUNT</text>
-    <text x="653" y="246" fill="#ffce06">MINI PROGRAM</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 600 315" role="img" aria-labelledby="title desc">
+  <title id="title">Account or Mini Program?</title>
+  <desc id="desc">A chat bubble overlaps a phone displaying a booking ticket.</desc>
+  <style>
+    svg { --paper: #203F3A; --ink: #F5EFDA; --accent: #F0AA77; --mint: #A8C9AF; }
+  </style>
+  <rect width="600" height="315" fill="var(--paper)"/>
+  <g fill="var(--ink)" font-family="Georgia, 'Times New Roman', serif" font-size="43" letter-spacing="-1.5">
+    <text x="33" y="148">Account or</text>
+    <text x="33" y="192" font-style="italic">Mini Program?</text>
   </g>
-  <g font-family="Georgia,serif" font-size="45">
-    <text x="103" y="340" fill="#182e66">When does the<tspan x="103" dy="59">workshop start?</tspan></text>
-    <text x="653" y="340" fill="#faf6ee">Can I book the<tspan x="653" dy="59">last two places?</tspan></text>
-  </g>
-  <g font-family="Arial,sans-serif" font-size="26">
-    <text x="103" y="491" fill="#376346">Read the timetable</text>
-    <text x="653" y="491" fill="#faf6ee">Reserve seats and confirm</text>
+  <g transform="translate(296 -17) scale(1.1)" stroke="var(--ink)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(11 177 155)">
+      <rect x="124" y="65" width="97" height="179" rx="15" fill="var(--mint)" stroke="#152D29" stroke-width="4"/>
+      <rect x="120" y="59" width="97" height="179" rx="15" fill="#F4EDDB" stroke="#152D29"/>
+      <path d="M148 71h40m-31 156h23" stroke="#203F3A" fill="none"/>
+      <path d="M131 117h74v12q-10 4 0 10v16h-74v-16q10-5 0-10z" fill="var(--accent)" stroke="#203F3A"/>
+      <path d="M184 119v34" fill="none" stroke="#203F3A" stroke-dasharray="3 4"/>
+      <path d="m144 134 7 7 15-15" fill="none" stroke="#203F3A"/>
+    </g>
+    <g transform="rotate(-10 89 172)">
+      <path d="M57 133h62q16 0 16 17v37q0 14-16 14H91l-23 19 2-19H57q-15 0-15-15v-37q0-16 15-16z" fill="var(--mint)" stroke="#152D29"/>
+      <g fill="#203F3A" stroke="none"><circle cx="66" cy="167" r="4"/><circle cx="86" cy="167" r="4"/><circle cx="106" cy="167" r="4"/></g>
+    </g>
   </g>
 </svg>

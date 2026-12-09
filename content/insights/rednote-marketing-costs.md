@@ -1,18 +1,18 @@
 ---
 {
   "slug": "rednote-marketing-costs",
-  "title": "Rednote Marketing Costs: What Goes Into the Budget?",
-  "description": "Understand Rednote marketing costs: agency services, content production, creators and advertising. Includes a labelled budget example and quote comparison checklist.",
+  "title": "Rednote (Xiaohongshu) Marketing Costs: What to Budget",
+  "description": "How much does Rednote (Xiaohongshu) marketing cost? See the RMB 600 verification fee, shop, creator and Juguang ad costs, plus a quote comparison checklist.",
   "category": "Rednote",
   "categoryId": "rednote",
   "datePublished": "2026-09-14",
-  "dateModified": "2026-09-14",
-  "summary": "Separate agency work, production, creator fees and media spend before comparing proposals. Build a scoped budget with explicit assumptions and exclusions.",
-  "takeaway": "A Rednote budget should separate setup, ongoing services, production, creator collaborations and advertising. Compare quantities, responsibilities and exclusions before comparing totals. The worked example here demonstrates budget arithmetic; it is not a Bluewawa quote or a market price benchmark.",
+  "dateModified": "2026-12-09",
+  "summary": "Separate official platform fees, content production, creator collaborations, Juguang ad spend and agency fees before comparing proposals.",
+  "takeaway": "Rednote (Xiaohongshu) charges RMB 600 for enterprise account verification and RMB 600 per annual review. Beyond that baseline, your budget depends on five separate layers: setup, ongoing operations, content production, creator collaborations via Pugongying, and paid media via Juguang. Compare deliverables, pass-through costs and exclusions line by line before comparing totals.",
   "cover": "marketing-budget",
-  "coverAlt": "A marketing budget split into service work, production and distribution, with scope defined before spend.",
+  "coverAlt": "Stacks of coins on an itemized receipt illustrate a Rednote budget.",
   "ctaTitle": "Ask for a budget you can assess line by line.",
-  "ctaText": "Share your audience, available assets, intended scope and budget constraints. We can discuss the work required and identify what needs a separate quote.",
+  "ctaText": "Share your audience, available assets, intended scope and budget constraints. We can map what belongs in the initial scope and what needs a separate third-party quote.",
   "service": "/rednote-marketing/",
   "serviceLabel": "Explore Rednote marketing services",
   "relatedGuides": [
@@ -28,83 +28,93 @@
 }
 ---
 
-“How much does Rednote marketing cost?” becomes answerable when the scope is clear. Six localized image notes based on approved assets are a different purchase from original video production, creator visits and an advertising programme. A monthly fee can describe either a narrow service or part of a much larger budget.
+“How much does Rednote (Xiaohongshu) marketing cost?” has two parts: fixed fees paid directly to the platform, and variable costs that depend on whether you are running owned notes, creator collaborations, paid advertising or a cross-border shop. A monthly agency retainer can cover a narrow publishing scope or sit alongside much larger production and media budgets.
 
-This guide gives overseas brand teams a way to build and compare that budget. Bluewawa does not publish a verified market price range here. Actual costs require a scoped proposal and, where relevant, current third-party quotes.
+This guide separates Rednote’s published platform charges from agency, production, creator and advertising lines so overseas brand teams can build a scoped budget and compare quotes on the same basis.
 
-## Start with five cost categories
+## What official fees does Rednote (Xiaohongshu) charge?
 
-Ask suppliers to separate the work they perform from the money they administer. “Content management included” should be expanded into deliverables, responsibilities and limits.
+Rednote lists **RMB 600 for enterprise account verification** and **RMB 600 per annual review**. Other platform charges—such as shop deposits, creator collaboration service fees and advertising funding—depend on your seller entity, product category and campaign setup. Check every platform line against the current official portal before approving a proposal.
 
-| Budget category | What it can cover | What to clarify in a proposal |
+| Platform cost | Official basis and how it is billed | Where to verify |
 | --- | --- | --- |
-| Initial setup and planning | Audience research, editorial direction, account planning and a measurement baseline | One-time tasks, required inputs and whether registration support is included |
-| Ongoing service work | Editorial coordination, publishing support, response handling and reporting | Who does each task, coverage hours, review frequency and limits |
-| Content production | Chinese copy, design, photography, video and adaptations | Number and format of pieces, source assets, revision rounds and editable files |
-| Creator collaborations | Creator deliverables and coordination | Creator payments, agency coordination, product supply, travel and agreed reuse |
-| Advertising | Paid distribution and campaign management | Media paid to the platform, management fees, reporting and spend authorization |
+| Enterprise account verification | **RMB 600** per initial review and **RMB 600** per annual review for a Professional Account. | [Rednote enterprise verification fee schedule](https://ad.xiaohongshu.com/next_help/docs/195c5fe505c71b4b0335a2fe0d61d8e0) |
+| Rednote shop deposit and category fees | Set by seller registration country, store type and product category; confirmed during onboarding rather than as one flat rate. | [Merchant admission rules](https://school.xiaohongshu.com/rule/detail/26/819) · [Merchant onboarding portal](https://zhaoshang.xiaohongshu.com/merchant/login) |
+| Creator collaboration platform fee | Commercial creator orders run through Pugongying; the creator quote and applicable platform service fee are itemized on the order checkout page. | [Pugongying platform](https://pgy.xiaohongshu.com/microapp/distribution/home) · [Pugongying help centre](https://pgy.xiaohongshu.com/help/list?id=806&userType=1) |
+| Paid advertising (Juguang) | Pre-funded ad spend billed on campaign delivery. Overseas entities require invitation-based industry admission before funding and launching ads. | [Juguang advertising platform](https://ad.xiaohongshu.com/) · [Overseas advertiser eligibility rules](https://ad.xiaohongshu.com/next_help/docs/27223a333b21567c31a8c7c8a60fbddb) |
 
-Rednote provides an [official advertising platform](https://ad.xiaohongshu.com/) and the [Pugongying creator collaboration platform](https://pgy.xiaohongshu.com/microapp/distribution/home). Their separate workflows are a useful reminder to identify who is receiving each payment. Their existence does not establish a standard price or make a creator fee interchangeable with media spend.
+If a launch quote bundles verification, a shop deposit or an advertising balance into one “onboarding fee,” ask the supplier to split the official platform fee from its own service charge. For document requirements and eligibility across personal, verified brand, shop and ad accounts, see our [Rednote account setup guide](/insights/rednote-account-setup/).
 
-Use a simple working equation: **planned cost = setup + service fees + production + creator commitments + media + separately identified expenses and reserve**. If production is already included in a retainer, record that inclusion instead of counting it twice.
+## What are the five cost layers in a Rednote marketing budget?
 
-## Define the units before asking for a price
+**Total planned budget = sum of individual cost lines + agreed reserve.** Enter each charge once under the category it pays for. Use separate columns for the recipient and payment route. For example, a creator fee belongs under creator collaborations even when the agency pays the creator on your behalf.
 
-For content, define the format and required inputs. A “post” could mean writing copy for supplied images, designing a photo note, filming on location or editing several video versions. The same quantity can therefore represent very different work.
+| Budget category | What it covers | What to clarify in a proposal |
+| --- | --- | --- |
+| Initial setup and planning | Audience research, editorial direction, account setup support and measurement baseline | One-time deliverables, required brand inputs and whether the RMB 600 verification fee is pass-through |
+| Ongoing service work | Editorial coordination, publishing, comment and message handling, and reporting | Named task list, response hours, review cadence and monthly limits |
+| Content production | Chinese copy, cover design, photography, video shoots and asset adaptations | Piece count, formats, source assets expected from your team, revision rounds and editable files |
+| Creator collaborations | Creator selection, briefing, Pugongying order handling and usage rights | Creator fees, platform service fees, agency coordination charge, product seeding, travel and reuse rights |
+| Paid advertising (Juguang) | Paid distribution, campaign setup, bidding management and reporting | Media spend paid to the platform, management fee or percentage, spend caps and reconciliation |
 
-For operations, distinguish publishing from responding. Ask whether the team monitors messages, in what language, during which hours and with what escalation process. For reporting, request a sample structure and the questions it answers, not simply a promise of a monthly PDF.
+For the six owned-account photo notes in our [90-day pilot example](/insights/rednote-90-day-pilot/), the first two budget lines might look like this. This example assumes the agency quotes production per note and handles initial verification for the brand.
 
-For creators, record the deliverable and any requested usage separately. The [creator brief template](/insights/rednote-creator-brief/) helps define these items before requesting proposals. A smaller audience does not by itself tell you the production effort, audience fit or commercial scope.
+| Cost line | Amount to budget | Recipient | Payment route |
+| --- | --- | --- | --- |
+| Production of six photo notes from supplied images | 6 × quoted price per note | Agency | Brand pays the agency for production |
+| Initial enterprise verification | RMB 600 once | Rednote | Agency pays Rednote on the brand’s behalf |
 
-## Work through a hypothetical three-month budget
+If the retainer already covers all six notes, enter the retainer amount once and mark the six notes as included. Record any additional shoot or revision as its own line only if the supplier charges for it.
 
-The following example assumes a **fictional brand adapting existing assets into six owned-account image notes, with two small creator collaborations and a capped paid-distribution test over three months**. It assumes an operable account, approved product facts and a brand team available for reviews. It includes no new location shoot or video production.
+Define the delivery unit before asking for a price. A “post” could mean adapting supplied product photos into a Chinese image note, shooting original photography on location, or scripting and editing short-form video. Likewise, distinguish publishing from community operations: confirm who answers reader comments, in which language, during which hours and with what escalation path.
 
-**Every dollar amount below is invented solely to illustrate a budget worksheet. These are neither available Bluewawa rates nor verified supplier prices. The USD 6,000 subtotal is not an estimate of what this scope will cost in the market. Replace each allowance with an accepted quote before committing funds.**
+For creator campaigns, compare KOL/KOC tiers and Pugongying modes in our [Rednote KOL and KOC seeding guide](/insights/rednote-kol-koc-seeding/) and document deliverables separately in advance using the [Rednote creator brief template](/insights/rednote-creator-brief/). For paid placements, see our [Rednote Juguang ads guide](/insights/rednote-juguang-ads/).
 
-| Line item | Assumed allowance, USD | What the worksheet must track |
-| --- | ---: | --- |
-| One-time research and planning | 600 | Deliverables and completion milestone |
-| Three months of coordination and reporting | 2,400 | Included service tasks and monthly fee |
-| Six owned-account notes from existing assets | 1,200 | Production scope, formats and revisions |
-| Two creator content allowances | 600 | Separate quotes and agreed deliverables |
-| Paid media test | 900 | Platform spend cap; management included in the assumed service line |
-| Uncommitted reserve | 300 | Brand approval required before use |
-| **Illustrative working subtotal** | **6,000** | **5,700 allocated plus 300 held in reserve** |
+## What changes the budget most for an overseas brand?
 
-Taxes, currency conversion, payment charges, product shipping, creator travel, additional usage permissions and account-related charges are **not priced in this worksheet**. Confirm which apply and add them before treating the total as a funding requirement. A reserve does not silently cover every missing cost.
+Scope—not the platform itself—accounts for the widest gap between quotes. Moving from an owned-content test to creator seeding or Juguang paid media adds new production requirements, third-party fees and account approvals.
 
-The exercise exposes decisions. If the owned-content production quote is USD 1,800 instead of the assumed USD 1,200, the worksheet rises to USD 6,600 before the unpriced items. Holding a USD 6,000 ceiling requires an explicit scope change or savings elsewhere; it does not justify quietly reducing a creator's agreed deliverable or spending beyond the cap.
+| Programme tier | Typical scope | Main cost drivers | Common hidden or excluded items |
+| --- | --- | --- | --- |
+| 1. Owned-content baseline | Verified brand profile, keyword map, localized photo notes from approved brand assets and enquiry handling | Copy localization, cover design, bilingual review rounds and response coverage | Verification translation/notarization costs, new photography or video shoots |
+| 2. Owned content + creator seeding | Baseline programme plus targeted KOC/KOL collaborations coordinated through Pugongying | Creator tier and content format, Pugongying platform fee, coordination hours and usage permissions | International product shipping, customs duties, creator travel, paid ad usage rights |
+| 3. Full-funnel with Juguang ads | Owned notes and creator content amplified via Juguang search and feed campaigns | Pre-funded media budget, ad creative variations, bid optimization and conversion tracking | Overseas advertiser onboarding lead time, currency conversion, bank transfer fees and taxes |
 
-## Compare proposals on the same basis
+Before finalizing a funding ceiling, list every third-party and operational item that sits outside a retainer: taxes, foreign-exchange charges, cross-border shipping for product samples, studio or location shoots, music or font licensing, and paid usage extensions for creator notes. Keep a clearly labelled reserve only for pre-approved scope changes rather than letting unpriced items quietly consume media or creator funds.
 
-Give shortlisted suppliers the same brief and ask them to identify deviations. A lower total may be suitable, but first establish whether it buys the same work.
+If you are scoping your first quarter, start with our [Rednote content localization guide](/insights/rednote-content-localization/) to confirm what assets your team can supply, then map milestones with the [90-day Rednote pilot guide](/insights/rednote-90-day-pilot/).
+
+## How should you compare Rednote agency proposals?
+
+Send shortlisted suppliers the same written brief and ask each one to flag any assumptions or exclusions. A lower total is only a saving if it buys the same deliverables, ownership and accountability.
 
 | Comparison question | Evidence to request |
 | --- | --- |
-| What will we receive? | Deliverable quantities, formats and acceptance criteria |
-| What must our team supply? | Asset list, factual inputs and review responsibilities |
-| What is included in the monthly fee? | Task list, response coverage and revision limits |
-| Which costs pass through to others? | Separate creator, media and other third-party lines |
-| Is there a markup or management charge? | The calculation basis and where it appears |
-| How are changes approved? | Written change process and spending authority |
-| What happens to unused media funds? | Funding, reconciliation and refund or carry-forward arrangements |
-| What do we retain when the project ends? | Agreed account access, deliverable files and reporting records |
+| What will we receive each month? | Exact deliverable counts, formats and acceptance criteria |
+| What must our internal team supply? | Asset list, factual sign-off and review turnaround commitments |
+| What is included in the management fee? | Task list, comment-response coverage and revision limits |
+| Which costs pass through to third parties? | Separate lines for verification, creators, Pugongying fees and Juguang media |
+| Is there a markup or media management charge? | Exact fee basis and where it appears on invoices |
+| How are scope changes approved? | Written change process and spending authority |
+| What happens to unused media funds? | Top-up method, monthly reconciliation and refund or carry-forward terms |
+| What do we retain if the engagement ends? | Account ownership, editable design files, copy archives and reporting exports |
 
-An unanswered line is a follow-up question, not a saving. For a broader supplier review, use the [China social media agency evaluation guide](/insights/evaluate-china-social-media-agency/).
+Treat any unanswered line as an open cost risk. For a full supplier scorecard covering work samples, bilingual workflows and account handover, use the [China social media agency evaluation guide](/insights/evaluate-china-social-media-agency/).
 
-## Reduce scope without losing the purpose of the test
+## How can you keep a first Rednote budget lean without breaking the test?
 
-If the budget is constrained, reduce the number of audiences, formats or creator experiments before removing factual review and basic measurement. Existing approved assets can reduce production needs when they accurately support the proposed content.
+Cut breadth before cutting accuracy or measurement. Narrowing to one audience, one core offer and existing approved assets lowers production cost without undermining what the pilot can teach you; cutting factual review, comment handling or enquiry tracking leaves you unable to judge whether the channel works.
 
-One option is to begin with owned content and a tested enquiry process, then price creator or advertising work after reviewing the first results. This changes what the pilot can tell you: an owned-content test cannot answer every question about paid distribution or creator performance.
+A practical sequence for a constrained budget is to launch with a verified account, owned localized notes and a tested enquiry route first, then price creator seeding or Juguang advertising once you see which customer questions actually drive interest.
 
-Avoid dividing a small allowance across many unrelated ideas. The [90-day Rednote pilot guide](/insights/rednote-90-day-pilot/) shows how to connect each phase to a decision so that the budget buys a coherent test.
+To get a reliable, itemized quote—whether from [Bluewawa’s Rednote marketing team](/rednote-marketing/) or another partner—prepare seven inputs up front:
 
-## Ask for the inputs that make the final quote reliable
+- Target audience and market (mainland China, overseas Chinese-speaking buyers or outbound travellers)
+- Product or service category and legal entity registration country
+- Current account status (none, personal login, verified Professional Account, shop or Juguang)
+- Existing visual assets and whether new photography or video is required
+- Desired formats and whether creator seeding or paid ads are in scope
+- Internal review contacts and expected turnaround times
+- Budget ceiling, currency and the decision you need the first period to inform
 
-Prepare the intended audience, product or service, account status, existing assets, desired formats, review contacts and spending constraints. Identify whether the goal is useful enquiries, product consideration or another measurable action the team can actually observe.
-
-Request a proposal that states the period, currency, quantities, exclusions, payment milestones and decision points. Keep budget reporting alongside delivery reporting: what was approved, what was committed, what was actually spent and what remains available.
-
-A useful estimate makes those boundaries visible. It should help you decide what to start, what to defer and what evidence would justify the next investment.
+Actual agency retainers, production rates and creator fees require a scoped proposal and current third-party quotes, as pricing varies by category, format and campaign goals. Ask for a proposal that states currency, quantities, pass-through lines, exclusions and payment milestones so you can decide what to fund first and what to defer.

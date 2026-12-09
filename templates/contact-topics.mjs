@@ -44,6 +44,16 @@ export const contactTopics = {
     label: 'Agency fit and delivery scope',
     cta: 'Discuss your delivery requirements',
     prompt: 'Share your priorities, required deliverables and the evidence you need to assess fit.'
+  },
+  'rednote-juguang-ads': {
+    label: 'Rednote Juguang advertising',
+    cta: 'Discuss your Juguang ad scope',
+    prompt: 'Share your company registration country, product category and target market.'
+  },
+  'rednote-kol-koc-seeding': {
+    label: 'Rednote KOL & KOC seeding',
+    cta: 'Discuss your creator seeding plan',
+    prompt: 'Tell us about your category, target audience and available product samples.'
   }
 };
 

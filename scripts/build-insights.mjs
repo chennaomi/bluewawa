@@ -5,6 +5,7 @@ import { Marked, Renderer } from 'marked';
 import { articlePage, indexPage, relatedLinks, redirectPage, origin, escape } from '../templates/insights.mjs';
 import { contactTopics } from '../templates/contact-topics.mjs';
 import { updateChineseFonts } from './font-subsets.mjs';
+import { renderOgImages } from './render-og-images.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const sourceDir = path.join(root, 'content', 'insights');
@@ -24,7 +25,11 @@ const articles = fs.readdirSync(sourceDir).filter(file=>file.endsWith('.md')).ma
     if (!/^\d{4}-\d{2}-\d{2}$/.test(value) || new Date(value).toISOString().slice(0,10) !== value) throw new Error(`${file}: invalid ${key}`);
   }
   if (article.dateModified < article.datePublished) throw new Error(`${file}: modified date precedes publication`);
-  if (!/^[a-z0-9-]+$/.test(article.cover) || !fs.existsSync(path.join(root,'insights','assets',`${article.cover}.svg`))) throw new Error(`${file}: missing cover`);
+  const coverFile = `${article.cover}.svg`;
+  if (!/^[a-z0-9-]+$/.test(article.cover) || !fs.existsSync(path.join(root, 'insights', 'assets', coverFile))) {
+    throw new Error(`${file}: missing SVG cover`);
+  }
+  article.coverSrc = `/insights/assets/${coverFile}`;
   if (article.worksheet) {
     const { file: worksheetFile, title } = article.worksheet;
     if (typeof worksheetFile !== 'string' || !/^[a-z0-9-]+\.txt$/.test(worksheetFile) || typeof title !== 'string' || !title.trim()) throw new Error(`${file}: invalid worksheet`);
@@ -76,6 +81,7 @@ for (const article of articles) for (const alias of article.aliases || []) {
   routes.add(alias);
 }
 // Source Markdown is trusted repository content, never visitor-supplied input.
+renderOgImages({ covers: [...new Set(articles.map(article => article.cover))] });
 for (const article of articles) {
   const directory = path.join(root,'insights',article.slug);
   fs.mkdirSync(directory,{recursive:true});
