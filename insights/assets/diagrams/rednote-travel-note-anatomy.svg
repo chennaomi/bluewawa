@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+  <title id="title">Anatomy of a booking-ready Rednote travel note for hotels and experiences</title>
+  <desc id="desc">Left side shows a mobile 3:4 Rednote note cover with a concrete traveler question, real activity visual, and price-duration anchor; right side shows the four practical decision blocks required in the caption and enquiry tracking.</desc>
+  <rect width="960" height="460" fill="#FAF6EE"/>
+  <text x="40" y="42" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#BD5A3D">HOSPITALITY CONTENT BLUEPRINT · CONCEPT ANATOMY</text>
+  <text x="40" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#182E66">Anatomy of a Booking-Ready Rednote Travel Note</text>
+  <text x="40" y="98" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#596171">Lead with the exact logistical question holding up a guest’s decision, then verify every practical condition below.</text>
+  <line x1="40" y1="116" x2="920" y2="116" stroke="#DCDEDB" stroke-width="1"/>
+
+  <!-- Left: Mobile Cover Mockup -->
+  <rect x="40" y="138" width="268" height="292" rx="10" fill="#182E66"/>
+  <rect x="54" y="154" width="240" height="260" rx="6" fill="#FFFFFF"/>
+  <rect x="54" y="154" width="240" height="122" rx="6" fill="#DCE7EE"/>
+  <!-- Stylized ceramic tile motif -->
+  <rect x="134" y="172" width="80" height="80" rx="4" fill="#FAF6EE" stroke="#182E66" stroke-width="2"/>
+  <circle cx="174" cy="212" r="24" fill="none" stroke="#4391D4" stroke-width="3"/>
+  <circle cx="174" cy="212" r="8" fill="#BD5A3D"/>
+  <rect x="68" y="166" width="88" height="20" rx="2" fill="#FFCE06"/>
+  <text x="75" y="180" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#150D13">3:4 FEED COVER</text>
+
+  <text x="68" y="302" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1" fill="#BD5A3D">LISBON HOTEL WORKSHOP</text>
+  <text x="68" y="326" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#182E66">Paint a tile today—</text>
+  <text x="68" y="347" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#182E66">can it fly tomorrow?</text>
+  <rect x="68" y="364" width="212" height="34" rx="3" fill="#F2EDE1"/>
+  <text x="78" y="385" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D2941">2 hrs · Local fee · Kiln &amp; pickup rules</text>
+
+  <!-- Connector arrows -->
+  <line x1="308" y1="215" x2="352" y2="215" stroke="#BD5A3D" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <line x1="308" y1="340" x2="352" y2="340" stroke="#BD5A3D" stroke-width="1.8" stroke-dasharray="4 3"/>
+
+  <!-- Right: 4 Caption & Tracking Blocks -->
+  <rect x="358" y="138" width="270" height="136" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
+  <text x="376" y="164" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#BD5A3D">01 · TIMING &amp; TRANSIT FIT</text>
+  <text x="376" y="187" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#182E66">Fits Checkout &amp; Departure</text>
+  <text x="376" y="212" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">State session start/end hours, luggage</text>
+  <text x="376" y="230" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">storage at front desk, and exact walk</text>
+  <text x="376" y="248" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">or taxi minutes back to the hotel.</text>
+
+  <rect x="648" y="138" width="272" height="136" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
+  <text x="666" y="164" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#BD5A3D">02 · COLLECTION &amp; SHIPPING</text>
+  <text x="666" y="187" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#182E66">Settle the Deciding Blocker</text>
+  <text x="666" y="212" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">Explain kiln turnaround up front (e.g.,</text>
+  <text x="666" y="230" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">48-hour firing, pickup-only vs international</text>
+  <text x="666" y="248" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">shipping) before the guest picks a date.</text>
+
+  <rect x="358" y="294" width="270" height="136" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
+  <text x="376" y="320" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#BD5A3D">03 · ALL-IN PRICE &amp; LANGUAGE</text>
+  <text x="376" y="343" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#182E66">Clear Price &amp; Street Sign</text>
+  <text x="376" y="368" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">List local-currency fee, date verified,</text>
+  <text x="376" y="386" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">instructor language, and local-alphabet</text>
+  <text x="376" y="404" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">venue name matching the street sign.</text>
+
+  <rect x="648" y="294" width="272" height="136" rx="4" fill="#182E66"/>
+  <text x="666" y="320" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFCE06">04 · ENQUIRY &amp; ATTRIBUTION</text>
+  <text x="666" y="343" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#FAF6EE">Three Separate Counts</text>
+  <text x="666" y="368" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#D9DDEB">1. Note saves &amp; comment questions</text>
+  <text x="666" y="386" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#D9DDEB">2. Date/group enquiries mentioning post</text>
+  <text x="666" y="404" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#D9DDEB">3. Confirmed bookings (logged separately)</text>
+</svg>

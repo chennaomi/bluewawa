@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+  <title id="title">Decision tree for choosing a WeChat Service Account, mobile H5 page, or Mini Program</title>
+  <desc id="desc">Three-branch decision chart asking what the customer must finish inside WeChat: reading guides and messaging staff leads to a Service Account; submitting a campaign or enquiry form adds a lightweight H5 page; live inventory booking, check-in, or loyalty sync justifies a Mini Program.</desc>
+  <rect width="960" height="460" fill="#FAF6EE"/>
+  <text x="40" y="42" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#1F7A4C">WECHAT ARCHITECTURE · RIGHT-SIZING YOUR BUILD</text>
+  <text x="40" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#182E66">Service Account, Mobile H5 or Mini Program?</text>
+  <text x="40" y="98" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#596171">Fund custom software only when a live, repeatable customer transaction cannot be completed cleanly with lighter tools.</text>
+  <line x1="40" y1="116" x2="920" y2="116" stroke="#DCDEDB" stroke-width="1"/>
+
+  <!-- Root Question Pill -->
+  <rect x="230" y="132" width="500" height="44" rx="22" fill="#182E66"/>
+  <text x="480" y="159" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFCE06">What must the customer actually finish inside WeChat?</text>
+
+  <!-- Branch Lines -->
+  <path d="M480 176 V198 M178 198 H782 M178 198 V218 M480 198 V218 M782 198 V218" fill="none" stroke="#182E66" stroke-width="2"/>
+  <polygon points="173,216 178,226 183,216" fill="#182E66"/>
+  <polygon points="475,216 480,226 485,216" fill="#182E66"/>
+  <polygon points="777,216 782,226 787,216" fill="#182E66"/>
+
+  <!-- Option 1: Service Account -->
+  <rect x="40" y="228" width="276" height="202" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
+  <rect x="40" y="228" width="276" height="6" fill="#1F7A4C"/>
+  <text x="58" y="256" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#1F7A4C">OPTION A · LEANEST START</text>
+  <text x="58" y="282" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#182E66">Service Account Only</text>
+  <text x="58" y="306" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1D2941">Task: Read guides &amp; message staff</text>
+  <text x="58" y="330" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• Chinese decision guides &amp; FAQ</text>
+  <text x="58" y="350" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• 3-button custom menu navigation</text>
+  <text x="58" y="370" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• Staff reply workflow (no custom dev)</text>
+  <text x="58" y="406" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#182E66">Fit: B2B, concierge Q&amp;A, first launch</text>
+
+  <!-- Option 2: Service Account + H5 -->
+  <rect x="342" y="228" width="276" height="202" rx="4" fill="#FFFFFF" stroke="#BD5A3D" stroke-width="1.8"/>
+  <rect x="342" y="228" width="276" height="6" fill="#BD5A3D"/>
+  <text x="360" y="256" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#BD5A3D">OPTION B · PRACTICAL MIDDLE TIER</text>
+  <text x="360" y="282" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#182E66">Service Account + H5</text>
+  <text x="360" y="306" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1D2941">Task: Submit structured lead / RSVP</text>
+  <text x="360" y="330" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• Mobile web page opened from menu</text>
+  <text x="360" y="350" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• Captures dates, specs or trade leads</text>
+  <text x="360" y="370" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• Test existing booking URL here first</text>
+  <text x="360" y="406" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#BD5A3D">Fit: Trade shows, campaigns, enquiries</text>
+
+  <!-- Option 3: Service Account + Mini Program -->
+  <rect x="644" y="228" width="276" height="202" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
+  <rect x="644" y="228" width="276" height="6" fill="#182E66"/>
+  <text x="662" y="256" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#182E66">OPTION C · FULL APP INTEGRATION</text>
+  <text x="662" y="282" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#182E66">Account + Mini Program</text>
+  <text x="662" y="306" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1D2941">Task: Live self-service transaction</text>
+  <text x="662" y="330" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• Real-time seat / inventory sync</text>
+  <text x="662" y="350" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• Timed QR pass scan or loyalty points</text>
+  <text x="662" y="370" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• Requires ongoing hosting &amp; QA</text>
+  <text x="662" y="406" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#182E66">Fit: High-volume booking, retail, pay</text>
+</svg>

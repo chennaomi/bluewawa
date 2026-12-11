@@ -1,7 +1,7 @@
 ---
 {
   "slug": "rednote-keyword-research",
-  "title": "Rednote Keyword Research: From Search Terms to Content Ideas",
+  "title": "Rednote (Xiaohongshu) Keyword Research for Brands",
   "description": "Build a Rednote (Xiaohongshu) keyword map with Chinese search intent, a practical research worksheet and content briefs. Includes hospitality examples.",
   "category": "Rednote",
   "categoryId": "rednote",
@@ -30,7 +30,7 @@
 
 Translating an English product name into Chinese rarely matches how buyers actually search on Rednote (Xiaohongshu). Effective keyword research maps the real Chinese phrases people use when exploring a category, comparing options and checking practical details before they buy or book.
 
-The hospitality phrases below are concept examples illustrating the workflow; live in-app research in your own category determines which terms belong in a brief.
+The hospitality phrases below are concept examples illustrating the workflow (see our [Rednote travel marketing guide](/insights/rednote-travel-marketing/) for how hotels turn guest questions into posts); live in-app research in your own category determines which terms belong in a brief.
 
 ## What should you define before opening a keyword sheet?
 
@@ -97,4 +97,4 @@ Log each post’s target question, publication date and available metrics—save
 
 Focus the first review on concrete editorial decisions rather than attributing one post’s performance to a single keyword: which recurring questions should move into the opening lines, which comparison needs clearer photos, and which topics do not fit the business.
 
-Hand over the research sheet, prioritized briefs, open fact gaps and review date as one package. If channel selection is still open, revisit [Rednote (Xiaohongshu) vs WeChat](/insights/rednote-vs-wechat/), or place your first keyword set inside a structured [90-day Rednote pilot](/insights/rednote-90-day-pilot/).
+Hand over the research sheet, prioritized briefs, open fact gaps and review date as one package. If channel selection is still open, revisit [Rednote (Xiaohongshu) vs WeChat](/insights/rednote-vs-wechat/), place your first keyword set inside a structured [90-day Rednote pilot](/insights/rednote-90-day-pilot/), or see how our [Rednote marketing services](/rednote-marketing/) pair search research with native Chinese content.

@@ -111,4 +111,4 @@ Run a complete customer enquiry from an ordinary personal WeChat account on mobi
 
 Track a short list of metrics tied to your opening objective—useful reads, menu clicks, qualified enquiries and response completion—keeping platform engagement distinct from confirmed bookings or sales in a shared enquiry log.
 
-Schedule recurring maintenance checks for outdated info, expired menu links, user permissions and unanswered messages, and compile a one-page **launch-readiness handover** (objective, owners, setup record, approved assets, menu map and enquiry workflow) before printing QR codes or promoting the account.
+Schedule recurring maintenance checks for outdated info, expired menu links, user permissions and unanswered messages, and compile a one-page **launch-readiness handover** (objective, owners, setup record, approved assets, menu map and enquiry workflow) before printing QR codes or promoting the account—or review how our [WeChat marketing services](/wechat-marketing/) connect account setup, Chinese content and enquiry workflows.

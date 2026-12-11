@@ -13,6 +13,33 @@ header nav { position: relative; }
 }
 .contact-form select:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; }
 .contact-topic-help { margin-top: 10px; color: var(--cream-dim); font-size: 14px; line-height: 1.6; }
+.faq-list a { color: var(--yellow); text-decoration: underline; text-underline-offset: 4px; }
+.faq-list a:hover { color: var(--cream); }
+.contact-fallback[hidden] { display: none !important; }
+.contact-fallback {
+  margin-top: 24px; padding: 24px; background: var(--navy);
+  border: 1px solid var(--line); border-top: 2px solid var(--yellow);
+}
+.contact-fallback-title { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; color: var(--cream); margin-bottom: 8px; }
+.contact-fallback-note { font-size: 14px; line-height: 1.6; color: var(--cream-dim); }
+.contact-fallback-note strong { color: var(--yellow); }
+.contact-fallback-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.contact-fallback .btn-fallback-copy {
+  margin-top: 0; padding: 12px 20px; min-height: 44px; font-size: 12px;
+  background: var(--yellow); color: var(--black); font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+}
+.contact-fallback .btn-fallback-wa {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 12px 20px; min-height: 44px; border: 1px solid var(--yellow);
+  color: var(--yellow); font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+}
+.contact-fallback .btn-fallback-wa:hover { background: var(--yellow); color: var(--black); }
+.contact-fallback-status { min-height: 1.4em; margin-top: 12px; font-size: 13px; color: var(--yellow); }
+.contact-fallback-label { margin-top: 10px; }
+.contact-fallback textarea {
+  margin-top: 6px; padding: 12px; border: 1px solid var(--line);
+  background: var(--navy-deep); font: 13px/1.6 ui-monospace, monospace;
+}
 
 /* Concise service choices and delivery principles on the homepage. */
 .service-routes { display: flex; flex-wrap: wrap; gap: 16px; margin: -12px 0 36px; }

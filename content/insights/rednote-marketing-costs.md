@@ -6,7 +6,7 @@
   "category": "Rednote",
   "categoryId": "rednote",
   "datePublished": "2026-09-14",
-  "dateModified": "2026-12-09",
+  "dateModified": "2026-12-11",
   "summary": "Separate official platform fees, content production, creator collaborations, Juguang ad spend and agency fees before comparing proposals.",
   "takeaway": "Rednote (Xiaohongshu) charges RMB 600 for enterprise account verification and RMB 600 per annual review. Beyond that baseline, your budget depends on five separate layers: setup, ongoing operations, content production, creator collaborations via Pugongying, and paid media via Juguang. Compare deliverables, pass-through costs and exclusions line by line before comparing totals.",
   "cover": "marketing-budget",
@@ -15,6 +15,10 @@
   "ctaText": "Share your audience, available assets, intended scope and budget constraints. We can map what belongs in the initial scope and what needs a separate third-party quote.",
   "service": "/rednote-marketing/",
   "serviceLabel": "Explore Rednote marketing services",
+  "worksheet": {
+    "file": "rednote-marketing-budget.txt",
+    "title": "Your blank Rednote budget & quote sheet"
+  },
   "relatedGuides": [
     {
       "slug": "rednote-90-day-pilot",
@@ -48,6 +52,8 @@ If a launch quote bundles verification, a shop deposit or an advertising balance
 ## What are the five cost layers in a Rednote marketing budget?
 
 **Total planned budget = sum of individual cost lines + agreed reserve.** Enter each charge once under the category it pays for. Use separate columns for the recipient and payment route. For example, a creator fee belongs under creator collaborations even when the agency pays the creator on your behalf.
+
+<figure class="article-diagram"><img src="/insights/assets/diagrams/rednote-budget-flow.svg" alt="Diagram separating five Rednote marketing cost layers into three payment recipients: official Rednote pass-through fees, creator payouts via Pugongying, and agency service or production work, plus outside-retainer operational items." width="960" height="450" loading="lazy"><figcaption>Separate every budget line by both the work performed and who ultimately receives the funds.</figcaption></figure>
 
 | Budget category | What it covers | What to clarify in a proposal |
 | --- | --- | --- |

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">Staged Rednote KOL and KOC seeding architecture via Pugongying and Juguang</title>
+  <desc id="desc">Four-stage progression from Wave 1 KOC search seeding to Wave 2 specialist KOL reviews, a qualitative signal audit gate, and Juguang paid amplification of top-performing notes.</desc>
+  <rect width="960" height="440" fill="#FAF6EE"/>
+  <text x="40" y="42" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#BD5A3D">CREATOR SEEDING SYSTEM · PUGONGYING TO JUGUANG</text>
+  <text x="40" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#182E66">How KOC Proof, Specialist KOLs &amp; Paid Boost Fit Together</text>
+  <text x="40" y="98" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#596171">Test multiple buyer angles with micro-creators first; pay to amplify only the notes readers actually save and ask about.</text>
+  <line x1="40" y1="116" x2="920" y2="116" stroke="#DCDEDB" stroke-width="1"/>
+
+  <!-- Wave 1 -->
+  <rect x="40" y="140" width="202" height="196" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
+  <rect x="40" y="140" width="202" height="6" fill="#4391D4"/>
+  <text x="56" y="170" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#4391D4">STAGE 01 · BREADTH</text>
+  <text x="56" y="195" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#182E66">KOC Search Seeding</text>
+  <text x="56" y="224" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941">• Everyday usage scenarios</text>
+  <text x="56" y="246" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941">• Populate niche Chinese</text>
+  <text x="66" y="263" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">search queries</text>
+  <text x="56" y="286" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941">• Test 2–3 distinct hooks</text>
+  <text x="56" y="314" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#BD5A3D">Batch / Trial via Pugongying</text>
+
+  <line x1="242" y1="238" x2="262" y2="238" stroke="#182E66" stroke-width="2"/>
+  <polygon points="260,233 270,238 260,243" fill="#182E66"/>
+
+  <!-- Wave 2 -->
+  <rect x="272" y="140" width="202" height="196" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
+  <rect x="272" y="140" width="202" height="6" fill="#BD5A3D"/>
+  <text x="288" y="170" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#BD5A3D">STAGE 02 · DEPTH</text>
+  <text x="288" y="195" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#182E66">Specialist KOLs</text>
+  <text x="288" y="224" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941">• Ingredient, itinerary or</text>
+  <text x="298" y="241" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">technical comparisons</text>
+  <text x="288" y="264" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941">• Higher editorial trust</text>
+  <text x="288" y="286" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941">• Settles buyer objections</text>
+  <text x="288" y="314" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#BD5A3D">Custom order via Pugongying</text>
+
+  <line x1="474" y1="238" x2="494" y2="238" stroke="#182E66" stroke-width="2"/>
+  <polygon points="492,233 502,238 492,243" fill="#182E66"/>
+
+  <!-- Gate 3 -->
+  <rect x="504" y="140" width="194" height="196" rx="4" fill="#EEE9DC" stroke="#182E66" stroke-width="1.5"/>
+  <text x="520" y="170" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#182E66">STAGE 03 · EVIDENCE GATE</text>
+  <text x="520" y="195" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#182E66">Organic Signal Audit</text>
+  <text x="520" y="224" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941">Select notes earning:</text>
+  <text x="520" y="246" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941">✓ Above-baseline save rate</text>
+  <text x="520" y="268" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941">✓ Buying-intent comments</text>
+  <text x="520" y="290" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941">✓ Search result visibility</text>
+  <text x="520" y="314" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#596171">Pause flat angles early</text>
+
+  <line x1="698" y1="238" x2="718" y2="238" stroke="#182E66" stroke-width="2"/>
+  <polygon points="716,233 726,238 716,243" fill="#182E66"/>
+
+  <!-- Stage 4 -->
+  <rect x="728" y="140" width="192" height="196" rx="4" fill="#182E66"/>
+  <rect x="744" y="156" width="110" height="20" rx="2" fill="#FFCE06"/>
+  <text x="751" y="170" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#150D13">STAGE 04 · SCALE</text>
+  <text x="744" y="201" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#FAF6EE">Juguang Paid Ads</text>
+  <text x="744" y="228" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#D9DDEB">• Boost proven notes only</text>
+  <text x="744" y="250" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#D9DDEB">• Confirm ad-reuse window</text>
+  <text x="744" y="272" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#D9DDEB">• Hard daily spend caps</text>
+  <text x="744" y="314" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#FFCE06">Invite &amp; industry approval</text>
+
+  <!-- Foundation bar -->
+  <rect x="40" y="356" width="880" height="54" rx="4" fill="#FFFFFF" stroke="#DCDEDB"/>
+  <text x="58" y="378" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#182E66">PRE-ORDER SAFEGUARDS FOR OVERSEAS BRANDS</text>
+  <text x="58" y="397" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">1. Allow cross-border customs &amp; shipping buffer for physical samples · 2. Lock Juguang ad-authorization period before checkout · 3. Assign comment reply owner</text>
+</svg>

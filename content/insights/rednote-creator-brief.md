@@ -1,7 +1,7 @@
 ---
 {
   "slug": "rednote-creator-brief",
-  "title": "A Rednote Creator Brief Template for Overseas Brands",
+  "title": "Rednote (Xiaohongshu) Creator Brief Template",
   "description": "Prepare a Rednote (Xiaohongshu) creator campaign brief covering audience fit, deliverables, product facts, review, usage permissions and reporting.",
   "category": "Rednote",
   "categoryId": "rednote",
@@ -21,12 +21,12 @@
   },
   "relatedGuides": [
     {
-      "slug": "rednote-marketing-costs",
-      "reason": "Next: confirm the collaboration budget and exclusions"
+      "slug": "rednote-kol-koc-seeding",
+      "reason": "Choose KOL and KOC tiers and Pugongying collaboration modes"
     },
     {
-      "slug": "rednote-90-day-pilot",
-      "reason": "Plan: place the collaboration within a pilot"
+      "slug": "rednote-marketing-costs",
+      "reason": "Next: confirm the collaboration budget and exclusions"
     }
   ]
 }
@@ -101,4 +101,4 @@ Build one campaign record combining the final brief, live post link, publish dat
 
 Evaluate **comment substance** alongside headline metrics: did readers understand the offer, what practical questions recurred, and how many tracked enquiries came through? Keep paid amplification separate from organic performance, and use the findings to sharpen the next creator brief rather than over-extrapolating from one post.
 
-If you are still choosing between channels, revisit [Rednote (Xiaohongshu) vs WeChat](/insights/rednote-vs-wechat/), or fit creator seeding into a structured [90-day Rednote pilot](/insights/rednote-90-day-pilot/).
+If you are still choosing between channels, revisit [Rednote (Xiaohongshu) vs WeChat](/insights/rednote-vs-wechat/), fit creator seeding into a structured [90-day Rednote pilot](/insights/rednote-90-day-pilot/), or explore how our [Rednote marketing services](/rednote-marketing/) coordinate creator selection, bilingual briefing and reporting.

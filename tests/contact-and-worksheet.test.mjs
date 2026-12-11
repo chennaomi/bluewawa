@@ -7,21 +7,54 @@ import { contactTopics, contactHref } from '../templates/contact-topics.mjs';
 const contactScript = fs.readFileSync(new URL('../assets/contact.js', import.meta.url), 'utf8');
 const worksheetScript = fs.readFileSync(new URL('../insights/assets/worksheet.js', import.meta.url), 'utf8');
 
-function contactFixture(search) {
+function contactFixture(search, { clipboardFails = false } = {}) {
   const listeners = {};
-  const options = [{ value: '', textContent: 'General enquiry', dataset: {} }, ...Object.entries(contactTopics).map(([value, data]) => ({ value, textContent: data.label, dataset: { prompt: data.prompt } }))];
+  const options = [
+    { value: '', textContent: 'General enquiry', dataset: {} },
+    ...Object.entries(contactTopics).map(([value, data]) => ({
+      value,
+      textContent: data.label,
+      dataset: { prompt: data.prompt, path: data.path || `/insights/${value}/` }
+    }))
+  ];
   const topic = { value: '', options, get selectedOptions() { return options.filter(option => option.value === this.value); }, addEventListener: (name, fn) => { listeners[`topic:${name}`] = fn; } };
   const hint = { textContent: '' };
   const fields = { name: 'Test reader', company: 'Example & Co', email: 'test@example.com', country: 'UK', message: 'Keep my existing message & questions.' };
   const form = { addEventListener: (name, fn) => { listeners[`form:${name}`] = fn; } };
+  const copyBtn = { addEventListener: (name, fn) => { listeners[`copy:${name}`] = fn; } };
+  const fallbackDraft = { value: '', focused: false, selected: false, focus() { this.focused = true; }, select() { this.selected = true; } };
+  const fallbackWa = { href: 'https://wa.me/8618611314374' };
+  const fallbackStatus = { textContent: '' };
+  const fallback = { hidden: true, querySelector: selector => selector === '[data-copy-draft]' ? copyBtn : null };
+  const tracked = [];
   const location = { search, href: '' };
-  const document = { getElementById: id => ({ contactForm: form, 'contact-topic': topic, 'contact-topic-help': hint })[id] };
+  const document = {
+    getElementById: id => ({
+      contactForm: form,
+      'contact-topic': topic,
+      'contact-topic-help': hint,
+      'contact-fallback': fallback,
+      'contact-fallback-draft': fallbackDraft,
+      'contact-fallback-wa': fallbackWa,
+      'contact-fallback-status': fallbackStatus
+    })[id]
+  };
+  let copiedText = '';
+  const navigator = { clipboard: { async writeText(value) { if (clipboardFails) throw new Error('Clipboard denied'); copiedText = value; } } };
+  const umami = { track: (event, props) => tracked.push({ event, props }) };
   class FormData { get(key) { return key === 'topic' ? topic.value : fields[key]; } }
-  vm.runInNewContext(contactScript, { document, window: { location }, URLSearchParams, FormData, queueMicrotask });
-  return { topic, hint, fields, location, change: () => listeners['topic:change'](), submit: () => listeners['form:submit']({ preventDefault() {} }) };
+  vm.runInNewContext(contactScript, { document, window: { location, umami }, navigator, URLSearchParams, FormData, queueMicrotask });
+  return {
+    topic, hint, fields, location, fallback, fallbackDraft, fallbackWa, fallbackStatus, tracked,
+    get copiedText() { return copiedText; },
+    change: () => listeners['topic:change'](),
+    submit: () => listeners['form:submit']({ preventDefault() {} }),
+    reset: () => listeners['form:reset'](),
+    copyDraft: () => listeners['copy:click']()
+  };
 }
 
-test('each article topic survives the contact handoff and email encoding', () => {
+test('each article or service topic survives the contact handoff and email encoding', () => {
   for (const [slug, definition] of Object.entries(contactTopics)) {
     const url = new URL(contactHref({ slug }), 'https://www.bluewawa.media');
     const fixture = contactFixture(url.search);
@@ -34,8 +67,35 @@ test('each article topic survives the contact handoff and email encoding', () =>
     assert.equal(mail.pathname, 'hello@bluewawa.media');
     assert.ok(mail.searchParams.get('subject').includes(definition.label));
     assert.ok(mail.searchParams.get('body').includes(fixture.fields.message));
-    assert.ok(mail.searchParams.get('body').includes(`https://www.bluewawa.media/insights/${slug}/`));
+    const expectedUrl = `https://www.bluewawa.media${definition.path || `/insights/${slug}/`}`;
+    assert.ok(mail.searchParams.get('body').includes(expectedUrl));
   }
+});
+
+test('contact fallback exposes copyable draft, prefilled WhatsApp link and non-PII analytics', async () => {
+  const fixture = contactFixture('?topic=rednote-marketing');
+  assert.equal(fixture.fallback.hidden, true);
+  fixture.submit();
+  assert.equal(fixture.fallback.hidden, false);
+  assert.ok(fixture.fallbackDraft.value.includes('To: hello@bluewawa.media'));
+  assert.ok(fixture.fallbackDraft.value.includes('Related page: https://www.bluewawa.media/rednote-marketing/'));
+  assert.ok(fixture.fallbackWa.href.startsWith('https://wa.me/8618611314374?text='));
+  assert.equal(fixture.tracked.length, 1);
+  assert.equal(fixture.tracked[0].event, 'contact-form-submit');
+  assert.equal(fixture.tracked[0].props.topic, 'rednote-marketing');
+
+  await fixture.copyDraft();
+  assert.equal(fixture.copiedText, fixture.fallbackDraft.value);
+  assert.match(fixture.fallbackStatus.textContent, /Copied recipient/);
+
+  fixture.reset();
+  assert.equal(fixture.fallback.hidden, true);
+
+  const denied = contactFixture('?topic=wechat-marketing', { clipboardFails: true });
+  denied.submit();
+  await denied.copyDraft();
+  assert.ok(denied.fallbackDraft.focused && denied.fallbackDraft.selected);
+  assert.match(denied.fallbackStatus.textContent, /Automatic copying is unavailable/);
 });
 
 test('unknown or hostile topic values fall back to a general enquiry', () => {

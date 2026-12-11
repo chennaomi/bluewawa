@@ -7,7 +7,7 @@ import { updateChineseFonts } from './font-subsets.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const errors = [];
-const pages = ['index.html','rednote-marketing/index.html','wechat-marketing/index.html','insights/index.html'];
+const pages = ['index.html','404.html','rednote-marketing/index.html','wechat-marketing/index.html','insights/index.html'];
 for (const entry of fs.readdirSync(path.join(root,'insights'),{withFileTypes:true})) {
   if (entry.isDirectory() && fs.existsSync(path.join(root,'insights',entry.name,'index.html'))) pages.push(`insights/${entry.name}/index.html`);
 }
@@ -36,7 +36,13 @@ for (const page of pages) {
   if (!/<title>[^<]+<\/title>/.test(html)) errors.push(`${page}: missing title`);
   if (!/<meta name="description" content="[^"]+"/.test(html)) errors.push(`${page}: missing description`);
   const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
-  if (redirect) {
+  const isErrorPage = page === '404.html';
+  if (isErrorPage) {
+    if (!/<meta name="robots"[^>]*noindex/i.test(html)) errors.push(`${page}: 404 page should carry noindex`);
+    if (canonical) errors.push(`${page}: 404 page should not declare a canonical URL`);
+    if (sitemapUrls.includes(expected)) errors.push(`${page}: 404 page should not appear in sitemap`);
+    if ((html.match(/cloud\.umami\.is\/script\.js/g)||[]).length!==1) errors.push(`${page}: expected one analytics script`);
+  } else if (redirect) {
     const target = new URL(redirect,expected).href;
     if (canonical!==target || target===expected || !sitemapUrls.includes(target)) errors.push(`${page}: invalid redirect target or canonical`);
     if (/<meta name="robots"[^>]*noindex/i.test(html)) errors.push(`${page}: redirect should not combine noindex with canonical`);
@@ -80,18 +86,21 @@ for (const page of pages) {
         errors.push(`${page}: missing click attribution for ${href}`);
       }
     }
-  }
-  if (page === 'index.html') {
-    for (const topic of Object.keys(contactTopics)) if (!html.includes(`<option value="${topic}"`)) errors.push(`${page}: missing contact topic ${topic}`);
     const normalize = text => text.replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
-    const visibleFaq = [...html.matchAll(/<details class="faq-item">\s*<summary>(.*?)<\/summary>\s*<div class="answer">(.*?)<\/div>/gs)];
-    const faqSchema = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(match => {
+    const faqBlock = html.match(/<div class="faq-list">([\s\S]*?)<\/div>\s*<\/(?:div|section)>/)?.[1] || '';
+    const visibleFaq = [...faqBlock.matchAll(/<details[^>]*>\s*<summary>(.*?)<\/summary>\s*<(?:div class="answer"|p)>(.*?)<\/(?:div|p)>/gs)];
+    const parsedSchemas = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(match => {
       try { return JSON.parse(match[1]); } catch { return null; }
-    }).find(schema => schema?.['@type'] === 'FAQPage');
-    if (faqSchema?.mainEntity?.length !== visibleFaq.length || visibleFaq.some(([, question, answer], index) => {
+    });
+    const faqSchema = parsedSchemas.find(schema => schema?.['@type'] === 'FAQPage')
+      || parsedSchemas.flatMap(schema => schema?.['@graph'] || []).find(schema => schema?.['@type'] === 'FAQPage');
+    if (!visibleFaq.length || faqSchema?.mainEntity?.length !== visibleFaq.length || visibleFaq.some(([, question, answer], index) => {
       const entity = faqSchema?.mainEntity?.[index];
       return !entity || normalize(question) !== normalize(entity.name) || normalize(answer) !== normalize(entity.acceptedAnswer?.text || '');
     })) errors.push(`${page}: FAQ structured data differs from visible answers`);
+  }
+  if (page === 'index.html') {
+    for (const topic of Object.keys(contactTopics)) if (!html.includes(`<option value="${topic}"`)) errors.push(`${page}: missing contact topic ${topic}`);
   }
   if (page.startsWith('insights/') && page!=='insights/index.html' && !redirect) {
     if (!html.includes('"@type":"BlogPosting"') || !html.includes('"@type":"BreadcrumbList"')) errors.push(`${page}: missing article or breadcrumb schema`);
@@ -102,7 +111,23 @@ for (const page of pages) {
       continue;
     }
     if (!html.includes('class="short-answer"') || !html.includes('class="prose"')) errors.push(`${page}: missing article content`);
-    if (Object.hasOwn(contactTopics, slug) && !html.includes(`href="/?topic=${slug}#contact"`)) errors.push(`${page}: missing contextual contact link`);
+    const prose = html.match(/<div class="prose">([\s\S]*?)<\/div>\s*(?:<section class="worksheet"|<aside class="author-note")/)?.[1] || '';
+    for (const extMatch of prose.matchAll(/<a\b[^>]*href="(https?:\/\/[^"]+)"[^>]*>/g)) {
+      if (!extMatch[1].startsWith(origin) && (!extMatch[0].includes('target="_blank"') || !extMatch[0].includes('rel="noopener noreferrer"'))) {
+        errors.push(`${page}: external prose link missing target="_blank" or rel="noopener noreferrer": ${extMatch[1]}`);
+      }
+    }
+    for (const figMatch of prose.matchAll(/<figure class="article-diagram">([\s\S]*?)<\/figure>/g)) {
+      const inner = figMatch[1];
+      const imgTag = inner.match(/<img\b[^>]*>/)?.[0] || '';
+      const alt = imgTag.match(/\balt="([^"]*)"/)?.[1]?.trim();
+      const caption = inner.match(/<figcaption>([\s\S]*?)<\/figcaption>/)?.[1]?.replace(/<[^>]*>/g, '').trim();
+      if (!imgTag || !alt || !/\bwidth="\d+"/.test(imgTag) || !/\bheight="\d+"/.test(imgTag) || !/\bloading="lazy"/.test(imgTag) || !caption) {
+        errors.push(`${page}: article-diagram requires lazy img with alt/width/height and non-empty figcaption`);
+      }
+    }
+    if (!Object.hasOwn(contactTopics, slug)) errors.push(`${page}: missing contactTopics entry for ${slug}`);
+    else if (!html.includes(`href="/?topic=${slug}#contact"`)) errors.push(`${page}: missing contextual contact link`);
     const source = fs.readFileSync(sourcePath, 'utf8');
     const metadata = JSON.parse(source.match(/^---\n([\s\S]*?)\n---/)[1]);
     const relatedSection = html.match(/<section class="shell related-section"[\s\S]*?<\/section>/)?.[0] || '';

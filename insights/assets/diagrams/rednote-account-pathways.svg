@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="450" viewBox="0 0 960 450" role="img" aria-labelledby="title desc">
+  <title id="title">Overseas brand account pathways on Rednote (Xiaohongshu)</title>
+  <desc id="desc">Flow diagram showing an app login leading to a verified RMB 600 Professional Account, which then branches into Pugongying creator orders, a cross-border shop, or invitation-based Juguang advertising.</desc>
+  <rect width="960" height="450" fill="#FAF6EE"/>
+  <text x="40" y="44" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#BD5A3D">ACCOUNT ARCHITECTURE · OVERSEAS ENTITIES</text>
+  <text x="40" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#182E66">How Rednote (Xiaohongshu) Account Layers Connect</text>
+  <text x="40" y="100" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#596171">Verify the company profile first, then add commerce, creator or advertising permissions only as your scope requires.</text>
+  <line x1="40" y1="118" x2="920" y2="118" stroke="#DCDEDB" stroke-width="1"/>
+
+  <!-- Step 1: App Login -->
+  <rect x="40" y="172" width="210" height="170" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
+  <rect x="40" y="172" width="210" height="6" fill="#4391D4"/>
+  <text x="58" y="204" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#4391D4">STEP 01 · ENTRY</text>
+  <text x="58" y="230" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#182E66">Mobile App Login</text>
+  <text x="58" y="258" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1D2941">• Sign in via SMS code</text>
+  <text x="58" y="280" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1D2941">• Research search terms</text>
+  <text x="58" y="302" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1D2941">• Keep SIM &amp; recovery</text>
+  <text x="68" y="320" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#596171">under brand control</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="250" y1="257" x2="298" y2="257" stroke="#182E66" stroke-width="2"/>
+  <polygon points="296,251 308,257 296,263" fill="#182E66"/>
+
+  <!-- Step 2: Professional Account -->
+  <rect x="308" y="152" width="252" height="210" rx="4" fill="#182E66"/>
+  <rect x="326" y="172" width="118" height="22" rx="2" fill="#FFCE06"/>
+  <text x="334" y="187" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1" fill="#150D13">RMB 600 / YEAR</text>
+  <text x="326" y="218" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="700" fill="#FAF6EE">Professional Account</text>
+  <text x="326" y="240" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#FFCE06">Core verified brand foundation</text>
+  <text x="326" y="268" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#FAF6EE">• Exact legal entity name</text>
+  <text x="326" y="290" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#FAF6EE">• Incorporation certificate</text>
+  <text x="326" y="312" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#FAF6EE">• Chinese translation &amp; seal</text>
+  <text x="326" y="334" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#D9DDEB">• Official badge &amp; analytics</text>
+
+  <!-- Branch connectors 2 -> 3A/3B/3C -->
+  <path d="M560 257 H592 V176 H622 M592 257 H622 M592 257 V340 H622" fill="none" stroke="#182E66" stroke-width="2"/>
+  <polygon points="620,170 632,176 620,182" fill="#182E66"/>
+  <polygon points="620,251 632,257 620,263" fill="#182E66"/>
+  <polygon points="620,334 632,340 620,346" fill="#182E66"/>
+
+  <!-- Branch A: Pugongying -->
+  <rect x="634" y="136" width="286" height="78" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
+  <rect x="634" y="136" width="6" height="78" fill="#BD5A3D"/>
+  <text x="654" y="162" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#182E66">Pugongying Creator Hub</text>
+  <text x="654" y="183" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941">Commission KOL &amp; KOC seeding notes</text>
+  <text x="654" y="201" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Itemized platform fee · Ad-reuse authorization</text>
+
+  <!-- Branch B: Cross-border Shop -->
+  <rect x="634" y="224" width="286" height="78" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
+  <rect x="634" y="224" width="6" height="78" fill="#4391D4"/>
+  <text x="654" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#182E66">Cross-Border or Brand Shop</text>
+  <text x="654" y="271" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941">Direct in-app product listings &amp; checkout</text>
+  <text x="654" y="289" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Store type, trademark &amp; deposit by category</text>
+
+  <!-- Branch C: Juguang Ads -->
+  <rect x="634" y="312" width="286" height="78" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
+  <rect x="634" y="312" width="6" height="78" fill="#E0A800"/>
+  <text x="654" y="338" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#182E66">Juguang Paid Advertising</text>
+  <text x="654" y="359" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941">Feed ads, search ads &amp; smart delivery</text>
+  <text x="654" y="377" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#BD5A3D" font-weight="600">Requires sales/ops invite + industry review</text>
+
+  <text x="40" y="424" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Note: An overseas brand can run owned organic notes and Pugongying creator seeding without opening a Rednote shop first.</text>
+</svg>

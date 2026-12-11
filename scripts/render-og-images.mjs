@@ -80,6 +80,190 @@ const logoSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="180
   </text>
 </svg>`;
 
+const appleIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-label="Bluewawa icon">
+  <rect width="180" height="180" fill="#182E66"/>
+  <circle cx="90" cy="90" r="72" fill="#FFCE06"/>
+  <text x="90" y="124" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="104" font-weight="700" fill="#4391D4">B</text>
+</svg>`;
+
+function serviceOgHtml({ kicker, line1, accentWord, line2, subtitle, accentColor, badgeText, route }) {
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; background: #182E66; }
+  body {
+    background: radial-gradient(1300px 820px at 20% 10%, #1F3B82 0%, #182E66 52%, #11224E 100%);
+    color: #FAF6EE;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    position: relative;
+  }
+  .frame {
+    position: absolute;
+    inset: 0;
+    padding: 52px 68px 46px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(250,246,238,0.16);
+  }
+  .logo {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+  }
+  .logo .b { color: #4391D4; }
+  .logo .w { background: #FFCE06; color: #150D13; padding: 1px 7px; margin-left: 2px; }
+  .logo .dot { color: #BD5A3D; }
+  .kicker {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3.5px;
+    color: rgba(250,246,238,0.8);
+    text-transform: uppercase;
+  }
+  .kicker-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: ${accentColor};
+  }
+  .hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 12px 0;
+  }
+  .title {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 82px;
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -2px;
+    max-width: 820px;
+  }
+  .title .accent { color: #FFCE06; font-style: italic; }
+  .sub {
+    margin-top: 22px;
+    font-size: 22px;
+    line-height: 1.45;
+    color: rgba(250,246,238,0.78);
+    max-width: 760px;
+  }
+  .badge {
+    width: 184px;
+    height: 184px;
+    border-radius: 50%;
+    border: 2px solid rgba(250,246,238,0.22);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-6deg);
+    flex-shrink: 0;
+    position: relative;
+  }
+  .badge-inner {
+    width: 158px;
+    height: 158px;
+    border-radius: 50%;
+    border: 3.5px solid ${accentColor};
+    background: rgba(15,30,72,0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Microsoft YaHei', 'SimHei', sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: #FAF6EE;
+    letter-spacing: 2px;
+  }
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 22px;
+    border-top: 1px solid rgba(250,246,238,0.16);
+    font-size: 17px;
+    color: rgba(250,246,238,0.74);
+  }
+  .route { font-weight: 700; color: #FAF6EE; letter-spacing: 0.8px; }
+</style>
+</head>
+<body>
+  <div class="frame">
+    <div class="header">
+      <div class="logo"><span class="b">Blue</span><span class="w">wawa</span><span class="dot">.</span></div>
+      <div class="kicker"><span class="kicker-dot"></span>${kicker}</div>
+    </div>
+    <div class="hero">
+      <div>
+        <div class="title">${line1} <span class="accent">${accentWord}</span><br>${line2}</div>
+        <div class="sub">${subtitle}</div>
+      </div>
+      <div class="badge"><div class="badge-inner">${badgeText}</div></div>
+    </div>
+    <div class="footer">
+      <div class="route">${route}</div>
+      <div>China-based · Bilingual Strategy &amp; Execution</div>
+    </div>
+  </div>
+</body>
+</html>`;
+}
+
+const staticRenders = [
+  {
+    file: 'apple-touch-icon.png',
+    width: 180,
+    height: 180,
+    html: () => svgWrapper(appleIconSvg, 180, 180)
+  },
+  {
+    file: path.join('assets', 'og-rednote.png'),
+    width: 1200,
+    height: 630,
+    html: () => serviceOgHtml({
+      kicker: 'Rednote · Xiaohongshu',
+      line1: 'Rednote',
+      accentWord: 'Marketing',
+      line2: 'for Global Brands.',
+      subtitle: 'Localized Chinese notes, search discovery, Pugongying creator seeding and Juguang ads.',
+      accentColor: '#FF2442',
+      badgeText: '小红书',
+      route: 'bluewawa.media/rednote-marketing'
+    })
+  },
+  {
+    file: path.join('assets', 'og-wechat.png'),
+    width: 1200,
+    height: 630,
+    html: () => serviceOgHtml({
+      kicker: 'WeChat Ecosystem',
+      line1: 'WeChat',
+      accentWord: 'Marketing',
+      line2: 'for Global Brands.',
+      subtitle: 'Official Accounts, Channels, Mini Programs and private-traffic conversion journeys.',
+      accentColor: '#07C160',
+      badgeText: '微信',
+      route: 'bluewawa.media/wechat-marketing'
+    })
+  }
+];
+
 export function renderOgImages({ force = false, covers = null } = {}) {
   const browser = findBrowser();
   fs.mkdirSync(ogDir, { recursive: true });
@@ -109,6 +293,17 @@ export function renderOgImages({ force = false, covers = null } = {}) {
     }
     renderHtmlToPng(browser, svgWrapper(logoSvg, 600, 180), logoPath, 600, 180);
     rendered.push('logo.png');
+  }
+
+  for (const asset of staticRenders) {
+    const outPath = path.join(root, asset.file);
+    if (force || !fs.existsSync(outPath)) {
+      if (!browser) {
+        throw new Error(`Cannot render ${asset.file}: no Chrome/Edge binary found (set CHROME_PATH).`);
+      }
+      renderHtmlToPng(browser, asset.html(), outPath, asset.width, asset.height);
+      rendered.push(asset.file);
+    }
   }
 
   return rendered;

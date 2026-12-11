@@ -2,7 +2,7 @@
 {
   "slug": "evaluate-china-social-media-agency",
   "title": "How to Evaluate a China Social Media Agency",
-  "description": "Compare China social media agencies using evidence, scope, bilingual review, reporting and account ownership. Includes questions and a practical evaluation worksheet.",
+  "description": "Compare China social media agencies on work evidence, scope, bilingual review, reporting and account ownership, with a practical evaluation worksheet.",
   "category": "China market planning",
   "categoryId": "china-market-planning",
   "datePublished": "2026-09-14",
@@ -23,12 +23,12 @@
   },
   "relatedGuides": [
     {
-      "slug": "rednote-marketing-costs",
-      "reason": "Compare: separate fees, production and media spend"
+      "slug": "rednote-vs-wechat",
+      "reason": "First: decide whether Rednote, WeChat or both belong in your brief"
     },
     {
-      "slug": "wechat-launch-checklist",
-      "reason": "Check: responsibilities for a WeChat launch"
+      "slug": "rednote-marketing-costs",
+      "reason": "Compare: separate fees, production and media spend"
     }
   ]
 }
@@ -36,7 +36,7 @@
 
 Choosing a China social media agency comes down to two practical tests: **can this team produce work that resonates with Chinese buyers, and can your overseas team verify scope, spend and account ownership throughout the engagement?**
 
-This buyer checklist covers Rednote (Xiaohongshu) and WeChat projects. Because Bluewawa provides these services too, apply the exact same questions to us when comparing partners.
+This buyer checklist covers Rednote (Xiaohongshu) and WeChat projects. Because Bluewawa provides [Rednote marketing](/rednote-marketing/) and [WeChat marketing](/wechat-marketing/) services too, apply the exact same questions to us when comparing partners.
 
 ## What should you send agencies before asking for proposals?
 

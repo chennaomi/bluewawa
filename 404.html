@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Not Found (404) | Bluewawa</title>
+  <meta name="description" content="The page you requested could not be found. Explore Bluewawa Media's Rednote marketing, WeChat marketing and China market guides.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#182E66">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #182E66;
+      --navy-deep: #0F1E48;
+      --black: #150D13;
+      --yellow: #FFCE06;
+      --terracotta: #BD5A3D;
+      --blue: #4391D4;
+      --cream: #FAF6EE;
+      --cream-dim: rgba(250,246,238,0.76);
+      --line: rgba(250,246,238,0.14);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: radial-gradient(900px 540px at 78% 18%, rgba(67,145,212,0.18), transparent 60%), var(--navy);
+      color: var(--cream);
+      font-family: 'Inter', Arial, sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; }
+    .skip-link {
+      position: fixed;
+      top: 12px;
+      left: 12px;
+      z-index: 100;
+      padding: 10px 14px;
+      background: var(--yellow);
+      color: var(--black);
+      font-weight: 700;
+      transform: translateY(-180%);
+    }
+    .skip-link:focus { transform: translateY(0); }
+    header {
+      border-bottom: 1px solid var(--line);
+      background: rgba(15,30,72,0.7);
+    }
+    .shell {
+      width: min(1160px, calc(100% - 48px));
+      margin: 0 auto;
+    }
+    .nav {
+      min-height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .logo {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: -0.5px;
+    }
+    .logo .b { color: var(--blue); }
+    .logo .w { background: var(--yellow); color: var(--black); padding: 0 4px; }
+    .logo .dot { color: var(--terracotta); }
+    .nav-cta {
+      background: var(--yellow);
+      color: var(--black);
+      padding: 10px 18px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      padding: 64px 0 80px;
+    }
+    .eyebrow {
+      display: inline-block;
+      color: var(--yellow);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .hero-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(44px, 6vw, 76px);
+      line-height: 1.05;
+      letter-spacing: -2px;
+      max-width: 720px;
+    }
+    h1 em { color: var(--yellow); font-style: italic; }
+    .lead {
+      margin-top: 20px;
+      max-width: 580px;
+      font-size: 18px;
+      color: var(--cream-dim);
+    }
+    .seal {
+      width: 96px;
+      height: 96px;
+      background: var(--terracotta);
+      color: var(--cream);
+      display: grid;
+      place-items: center;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 26px;
+      font-weight: 900;
+      transform: rotate(-7deg);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.28);
+      flex-shrink: 0;
+    }
+    .routes {
+      margin-top: 44px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .route-card {
+      padding: 24px;
+      background: var(--navy-deep);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--yellow);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .route-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--yellow);
+    }
+    .route-card span {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--yellow);
+      margin-bottom: 10px;
+    }
+    .route-card h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+    .route-card p {
+      font-size: 14px;
+      color: var(--cream-dim);
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      background: var(--black);
+      padding: 24px 0;
+      font-size: 12px;
+      color: var(--cream-dim);
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header>
+    <div class="shell nav">
+      <a class="logo" href="/" aria-label="Bluewawa Media home"><span class="b">Blue</span><span class="w">wawa</span><span class="dot">.</span></a>
+      <a class="nav-cta" href="/#contact" data-umami-event="contact-click" data-umami-event-page="404" data-umami-event-placement="nav">Let's talk →</a>
+    </div>
+  </header>
+  <main id="main-content">
+    <div class="shell">
+      <div class="hero-row">
+        <div>
+          <span class="eyebrow">Error 404 / Route not found</span>
+          <h1>Lost on the way<br>to <em>China?</em></h1>
+          <p class="lead">This URL moved or does not exist. Pick one of the active routes below to get back on track.</p>
+        </div>
+        <div class="seal" aria-hidden="true">404</div>
+      </div>
+      <div class="routes" aria-label="Suggested destinations">
+        <a class="route-card" href="/">
+          <span>01 / Overview</span>
+          <h2>Homepage →</h2>
+          <p>Sample work, delivery principles, FAQ and China-readiness contact form.</p>
+        </a>
+        <a class="route-card" href="/rednote-marketing/">
+          <span>02 / Discovery</span>
+          <h2>Rednote Marketing →</h2>
+          <p>Strategy, Chinese copy localization, Pugongying creator seeding and Juguang ads.</p>
+        </a>
+        <a class="route-card" href="/wechat-marketing/">
+          <span>03 / Ecosystem</span>
+          <h2>WeChat Marketing →</h2>
+          <p>Official Accounts, Channels, Mini Programs and private-traffic customer journeys.</p>
+        </a>
+        <a class="route-card" href="/insights/">
+          <span>04 / Field Guides</span>
+          <h2>All Insights →</h2>
+          <p>Practical guides and blank worksheets on setup, budgets, 90-day pilots and agency fit.</p>
+        </a>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="shell">© 2026 Bluewawa Media · <a href="/">www.bluewawa.media</a></div>
+  </footer>
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="70b4ca0b-05bd-4a04-8910-1d719dd67725"></script>
+</body>
+</html>

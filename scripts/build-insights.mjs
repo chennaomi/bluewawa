@@ -55,6 +55,12 @@ const articles = fs.readdirSync(sourceDir).filter(file=>file.endsWith('.md')).ma
   renderer.table = function(token) {
     return `<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable comparison table">${Renderer.prototype.table.call(this,token)}</div>`;
   };
+  renderer.link = function(token) {
+    const html = Renderer.prototype.link.call(this, token);
+    return /^https?:\/\//i.test(token.href) && !token.href.startsWith(origin)
+      ? html.replace('<a ', '<a target="_blank" rel="noopener noreferrer" ')
+      : html;
+  };
   const markdown = new Marked({renderer,gfm:true,async:false});
   const html = markdown.parse(match[2]);
   const wordCount = html.replace(/<[^>]*>/g,' ').trim().split(/\s+/).length;
@@ -104,7 +110,10 @@ const homepage = path.join(root, 'index.html');
 const homeSource = fs.readFileSync(homepage, 'utf8');
 const topicMarker = /<!-- CONTACT_TOPICS:START -->[\s\S]*?<!-- CONTACT_TOPICS:END -->/;
 if (!topicMarker.test(homeSource)) throw new Error('Homepage is missing contact topic markers');
-const topicOptions = Object.entries(contactTopics).map(([id, topic]) => `<option value="${escape(id)}" data-prompt="${escape(topic.prompt)}">${escape(topic.label)}</option>`).join('\n');
+const topicOptions = Object.entries(contactTopics).map(([id, topic]) => {
+  const pagePath = topic.path || `/insights/${encodeURIComponent(id)}/`;
+  return `<option value="${escape(id)}" data-prompt="${escape(topic.prompt)}" data-path="${escape(pagePath)}">${escape(topic.label)}</option>`;
+}).join('\n');
 fs.writeFileSync(homepage, homeSource.replace(topicMarker, `<!-- CONTACT_TOPICS:START -->\n<option value="">General enquiry</option>\n${topicOptions}\n<!-- CONTACT_TOPICS:END -->`));
 
 const pages = [{file:'index.html',category:null},{file:'rednote-marketing/index.html',category:'rednote'},{file:'wechat-marketing/index.html',category:'wechat'}];
@@ -117,10 +126,11 @@ for (const page of pages) {
 }
 
 const latestDate = articles.reduce((latest,article)=>article.dateModified > latest ? article.dateModified : latest,'2026-09-09');
+const corePageDate = latestDate > '2026-12-11' ? latestDate : '2026-12-11';
 const sitemapEntries = [
-  {url:'/',date:'2026-10-06'},
-  {url:'/rednote-marketing/',date:'2026-10-06'},
-  {url:'/wechat-marketing/',date:'2026-10-06'},
+  {url:'/',date:corePageDate},
+  {url:'/rednote-marketing/',date:corePageDate},
+  {url:'/wechat-marketing/',date:corePageDate},
   {url:'/insights/',date:latestDate},
   ...articles.map(article=>({url:`/insights/${article.slug}/`,date:article.dateModified}))
 ];

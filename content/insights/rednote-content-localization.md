@@ -4,7 +4,7 @@
   "aliases": [
     "xiaohongshu-content-localization"
   ],
-  "title": "How to Localize Brand Content for Rednote",
+  "title": "How to Localize Brand Content for Rednote (Xiaohongshu)",
   "description": "A worked Rednote (Xiaohongshu) content localization example: turn an English brief into Chinese headlines, a cover and a note, with review and handover steps.",
   "category": "Rednote",
   "categoryId": "rednote",
@@ -20,12 +20,12 @@
   "serviceLabel": "Explore Rednote content services",
   "relatedGuides": [
     {
-      "slug": "rednote-creator-brief",
-      "reason": "Next: turn the content direction into a creator brief"
-    },
-    {
       "slug": "rednote-keyword-research",
       "reason": "Check: support your creative choices with research"
+    },
+    {
+      "slug": "rednote-travel-marketing",
+      "reason": "Example: turn a hotel guest question into a localized post"
     }
   ]
 }
@@ -33,7 +33,7 @@
 
 A literal translation for Rednote (Xiaohongshu) often keeps every English claim intact while losing the situation, visual hook and practical facts a Chinese reader needs to care. Good localization rebuilds the post around the reader’s task—from brief and headline through cover design, body copy and comment follow-up.
 
-The walkthrough below uses a labelled **concept example for a fictional coastal guesthouse** to show how each step works in practice.
+The walkthrough below uses a labelled **concept example for a fictional coastal guesthouse** to show how each step works in practice; for another hospitality walkthrough built around a bookable guest activity, see our [Rednote travel marketing guide](/insights/rednote-travel-marketing/).
 
 ## How do you turn an English brand brief into a Rednote reader brief?
 
@@ -124,4 +124,4 @@ Deliver a self-contained package your global and local teams can inspect, reuse 
 
 After publishing, evaluate both metrics and comment substance—what buyers understood, which questions kept recurring, and whether qualified enquiries arrived—and feed those findings into the next brief.
 
-Still deciding how content fits your broader channel mix? Start with [Rednote (Xiaohongshu) vs WeChat](/insights/rednote-vs-wechat/), or prepare structured follow-up with our [WeChat launch checklist](/insights/wechat-launch-checklist/).
+Still deciding how content fits your broader channel mix? Start with [Rednote (Xiaohongshu) vs WeChat](/insights/rednote-vs-wechat/), prepare structured follow-up with our [WeChat launch checklist](/insights/wechat-launch-checklist/), or review how our [Rednote marketing services](/rednote-marketing/) handle research, Chinese copy and bilingual review.

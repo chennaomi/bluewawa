@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="450" viewBox="0 0 960 450" role="img" aria-labelledby="title desc">
+  <title id="title">Five Rednote marketing budget layers and payment recipients</title>
+  <desc id="desc">Diagram mapping five budget layers on the left to three distinct recipient buckets on the right—official Rednote platform charges, creator fees via Pugongying, and agency service or production work—plus a separate operational exclusions bar.</desc>
+  <rect width="960" height="450" fill="#FAF6EE"/>
+  <text x="40" y="42" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#BD5A3D">BUDGET GOVERNANCE · QUOTE COMPARISON</text>
+  <text x="40" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#182E66">Separate Your Rednote Budget by Work &amp; Recipient</text>
+  <text x="40" y="98" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#596171">Enter every charge once. Never bundle pass-through platform balances or creator quotes inside a single agency lump sum.</text>
+  <line x1="40" y1="116" x2="920" y2="116" stroke="#DCDEDB" stroke-width="1"/>
+
+  <!-- Left: 5 Cost Layers -->
+  <text x="40" y="142" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#182E66">FIVE SCOPED COST LAYERS</text>
+
+  <rect x="40" y="154" width="320" height="36" rx="3" fill="#FFFFFF" stroke="#B8BDC6"/>
+  <text x="54" y="177" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#182E66">01 · Initial setup, research &amp; verification</text>
+
+  <rect x="40" y="198" width="320" height="36" rx="3" fill="#FFFFFF" stroke="#B8BDC6"/>
+  <text x="54" y="221" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#182E66">02 · Ongoing editorial &amp; comment ops</text>
+
+  <rect x="40" y="242" width="320" height="36" rx="3" fill="#FFFFFF" stroke="#B8BDC6"/>
+  <text x="54" y="265" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#182E66">03 · Chinese copy, covers &amp; video edits</text>
+
+  <rect x="40" y="286" width="320" height="36" rx="3" fill="#FFFFFF" stroke="#B8BDC6"/>
+  <text x="54" y="309" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#182E66">04 · KOL / KOC collaborations (Pugongying)</text>
+
+  <rect x="40" y="330" width="320" height="36" rx="3" fill="#FFFFFF" stroke="#B8BDC6"/>
+  <text x="54" y="353" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#182E66">05 · Paid search &amp; feed media (Juguang)</text>
+
+  <!-- Routing Arrows -->
+  <line x1="368" y1="260" x2="424" y2="260" stroke="#182E66" stroke-width="2"/>
+  <polygon points="422,254 434,260 422,266" fill="#182E66"/>
+  <text x="396" y="248" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#596171">SPLIT BY</text>
+  <text x="396" y="280" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#596171">RECIPIENT</text>
+
+  <!-- Right: 3 Recipient Buckets -->
+  <text x="444" y="142" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#182E66">WHERE THE MONEY GOES (ITEMIZE SEPARATELY)</text>
+
+  <rect x="444" y="154" width="476" height="64" rx="4" fill="#182E66"/>
+  <rect x="458" y="168" width="128" height="20" rx="2" fill="#FFCE06"/>
+  <text x="466" y="182" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#150D13">OFFICIAL PLATFORM</text>
+  <text x="600" y="183" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#FAF6EE">Paid to Rednote (Pass-Through)</text>
+  <text x="458" y="205" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#D9DDEB">RMB 600/yr verification · Shop deposit · Pugongying fee · Juguang ad balance</text>
+
+  <rect x="444" y="228" width="476" height="64" rx="4" fill="#FFFFFF" stroke="#BD5A3D" stroke-width="1.5"/>
+  <rect x="458" y="242" width="128" height="20" rx="2" fill="#BD5A3D"/>
+  <text x="466" y="256" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FAF6EE">CREATOR PAYOUTS</text>
+  <text x="600" y="257" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#182E66">Paid to Creators via Pugongying</text>
+  <text x="458" y="279" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Quoted KOL/KOC post fee · Paid ad-reuse window · Raw footage rights</text>
+
+  <rect x="444" y="302" width="476" height="64" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
+  <rect x="458" y="316" width="128" height="20" rx="2" fill="#4391D4"/>
+  <text x="466" y="330" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FAF6EE">AGENCY &amp; STUDIO</text>
+  <text x="600" y="331" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#182E66">Paid to Agency / Production Team</text>
+  <text x="458" y="353" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Strategy, localized notes, bilingual review, creator ops &amp; ad management</text>
+
+  <!-- Bottom Exclusions Strip -->
+  <rect x="40" y="384" width="880" height="46" rx="4" fill="#EEE9DC" stroke="#BD5A3D" stroke-dasharray="4 3"/>
+  <text x="56" y="411" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941"><tspan font-weight="700" fill="#BD5A3D">PRICE OUTSIDE RETAINER:</tspan> Document translation · Original shoots · Sample shipping &amp; customs · FX, bank &amp; tax charges</text>
+</svg>

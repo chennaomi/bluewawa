@@ -25,7 +25,7 @@ export function redirectPage(article) {
 }
 const schemaScript = schema => `<script type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}</script>`;
 
-function head({title, description, path, schema, worksheet = false, image = `${origin}/og-image.png`, imageAlt = 'Bluewawa Media — Turn Blue into Wow'}) {
+function head({title, description, path, schema, worksheet = false, filter = false, image = `${origin}/og-image.png`, imageAlt = 'Bluewawa Media — Turn Blue into Wow'}) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -36,7 +36,9 @@ function head({title, description, path, schema, worksheet = false, image = `${o
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#182E66">
   <link rel="canonical" href="${origin}${path}">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <meta property="og:type" content="${path === '/insights/' ? 'website' : 'article'}">
   <meta property="og:site_name" content="Bluewawa Media">
   <meta property="og:locale" content="en_US">
@@ -55,7 +57,7 @@ function head({title, description, path, schema, worksheet = false, image = `${o
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/insights/assets/insights.css">
-${worksheet ? '<script defer src="/insights/assets/worksheet.js"></script>' : ''}
+${worksheet ? '<script defer src="/insights/assets/worksheet.js"></script>' : ''}${filter ? '<script defer src="/insights/assets/filter.js"></script>' : ''}
   ${schemaScript(schema)}
 </head>
 <body>
@@ -82,20 +84,35 @@ function footer(article) {
 }
 
 function card(article, featured = false) {
-  return `<article class="guide-card${featured ? ' featured-guide' : ''}" id="guide-${escape(article.slug)}">
+  return `<article class="guide-card${featured ? ' featured-guide' : ''}" id="guide-${escape(article.slug)}" data-category="${escape(article.categoryId)}">
     <a class="guide-image" href="${articleUrl(article)}" tabindex="-1" aria-hidden="true"><img src="${article.coverSrc}" alt="" width="1200" height="630" ${featured ? 'fetchpriority="high"' : 'loading="lazy"'}></a>
     <div class="guide-copy"><p class="eyebrow">${escape(article.category)} <span> / ${article.readingTime} min read</span></p><h${featured ? '2' : '3'}><a href="${articleUrl(article)}">${escape(article.title)}</a></h${featured ? '2' : '3'}><p>${escape(article.summary)}</p><a class="text-link" href="${articleUrl(article)}" aria-label="Read ${escape(article.title)}">Read the guide <span aria-hidden="true">↗</span></a></div>
   </article>`;
 }
 
+const categoryFilters = [
+  { id: 'china-market-planning', label: 'China planning', heading: 'China market planning.' },
+  { id: 'rednote', label: 'Rednote', heading: 'Rednote guides.' },
+  { id: 'wechat', label: 'WeChat', heading: 'WeChat guides.' }
+];
+
 export function indexPage(articles) {
   const title = 'China Marketing Insights: Rednote & WeChat Guides';
   const description = 'Practical Rednote and WeChat guides for overseas brands: budgets, pilot programmes, agency evaluation, platform choices and localized content.';
-  return head({title, description, path:'/insights/', schema:{'@context':'https://schema.org','@type':'CollectionPage',name:title,url:`${origin}/insights/`,description,inLanguage:'en',mainEntity:{'@type':'ItemList',itemListElement:articles.map((article,index)=>({'@type':'ListItem',position:index+1,url:origin+articleUrl(article),name:article.title}))}}}) + header() + `
+  const filterLinks = [
+    `<a href="/insights/" data-filter="all" data-heading="Build your next move." aria-current="true">All guides <span class="topic-count">${articles.length}</span></a>`,
+    ...categoryFilters.map(({ id, label, heading }) => {
+      const matches = articles.filter(item => item.categoryId === id);
+      return matches.length
+        ? `<a href="#guide-${escape(matches[0].slug)}" data-filter="${id}" data-label="${escape(label)}" data-heading="${escape(heading)}">${escape(label)} <span class="topic-count">${matches.length}</span></a>`
+        : '';
+    })
+  ].join('');
+  return head({title, description, path:'/insights/', filter:true, schema:{'@context':'https://schema.org','@type':'CollectionPage',name:title,url:`${origin}/insights/`,description,inLanguage:'en',mainEntity:{'@type':'ItemList',itemListElement:articles.map((article,index)=>({'@type':'ListItem',position:index+1,url:origin+articleUrl(article),name:article.title}))}}}) + header() + `
   <main id="main-content">
-    <section class="index-intro shell"><p class="eyebrow">Bluewawa Insights / Field guides</p><div class="intro-grid"><h1>A clearer route<br>into <em>China.</em></h1><div><p>Practical reads for your next marketing decision. Choose a platform, plan your budget and scope the work your team needs next.</p><nav class="topic-links" aria-label="Browse guide topics">${['china-market-planning','rednote','wechat'].map(category=>{const article=articles.find(item=>item.categoryId===category);return article ? `<a href="#guide-${article.slug}">${category==='china-market-planning'?'China planning':escape(article.category)}</a>` : '';}).join('')}</nav></div></div></section>
+    <section class="index-intro shell"><p class="eyebrow">Bluewawa Insights / Field guides</p><div class="intro-grid"><h1>A clearer route<br>into <em>China.</em></h1><div><p>Practical reads for your next marketing decision. Choose a platform, plan your budget and scope the work your team needs next.</p><nav class="topic-links" data-topic-filter aria-label="Filter guides by topic">${filterLinks}</nav></div></div></section>
     <section class="shell featured-section" aria-label="Start here">${card(articles[0],true)}</section>
-    <section class="shell guide-section" aria-labelledby="guides-title"><div class="section-heading"><h2 id="guides-title">Build your next move.</h2><span>Strategy, budgets &amp; delivery</span></div><div class="guide-grid">${articles.slice(1).map(article=>card(article)).join('')}</div></section>
+    <section class="shell guide-section" aria-labelledby="guides-title"><div class="section-heading"><h2 id="guides-title">Build your next move.</h2><span id="guides-status" role="status" aria-live="polite">${articles.length} guides · Strategy, budgets &amp; delivery</span></div><div class="guide-grid">${articles.slice(1).map(article=>card(article)).join('')}</div></section>
     <section class="index-cta"><div class="shell"><p class="eyebrow">From reading to planning</p><h2>What does your brand<br>need to do <em>next?</em></h2><p>Explore our services or bring a focused brief to a conversation.</p><div class="cta-links"><a href="/rednote-marketing/">Rednote services ↗</a><a href="/wechat-marketing/">WeChat services ↗</a><a href="/#contact" data-umami-event="insights-contact-click">Talk to Bluewawa ↗</a></div></div></section>
   </main>` + footer();
 }

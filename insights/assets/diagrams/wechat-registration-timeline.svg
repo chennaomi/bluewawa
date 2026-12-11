@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">Overseas WeChat Service Account registration and parallel preparation workflow</title>
+  <desc id="desc">Two-track workflow showing four registration stages along the top and three parallel content, menu, and enquiry preparation tasks underneath during Tencent's 7 to 15 working day verification review.</desc>
+  <rect width="960" height="440" fill="#FAF6EE"/>
+  <text x="40" y="42" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#1F7A4C">WECHAT OVERSEAS ONBOARDING · TWO-TRACK PLAN</text>
+  <text x="40" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#182E66">Verification Timeline &amp; Parallel Launch Preparation</text>
+  <text x="40" y="98" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#596171">Tencent’s 7–15 working day clock starts only after complete documents and the USD 99 fee are received.</text>
+  <line x1="40" y1="116" x2="920" y2="116" stroke="#DCDEDB" stroke-width="1"/>
+
+  <!-- Top Track Label -->
+  <text x="40" y="142" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#182E66">TRACK A · ACCOUNT &amp; TENCENT VERIFICATION</text>
+
+  <!-- Stage 1 -->
+  <rect x="40" y="156" width="202" height="106" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
+  <text x="56" y="180" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#BD5A3D">01 · ELIGIBILITY</text>
+  <text x="56" y="203" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#182E66">Region &amp; Entity</text>
+  <text x="56" y="225" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">Check country selector;</text>
+  <text x="56" y="243" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">assign admin &amp; contact.</text>
+
+  <line x1="242" y1="209" x2="262" y2="209" stroke="#182E66" stroke-width="2"/>
+  <polygon points="260,204 270,209 260,214" fill="#182E66"/>
+
+  <!-- Stage 2 -->
+  <rect x="272" y="156" width="202" height="106" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
+  <text x="288" y="180" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#BD5A3D">02 · EVIDENCE PACK</text>
+  <text x="288" y="203" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#182E66">Signed File &amp; IDs</text>
+  <text x="288" y="225" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">Business licence, ID, bill,</text>
+  <text x="288" y="243" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">signed letter &amp; trademark.</text>
+
+  <line x1="474" y1="209" x2="494" y2="209" stroke="#182E66" stroke-width="2"/>
+  <polygon points="492,204 502,209 492,214" fill="#182E66"/>
+
+  <!-- Stage 3 -->
+  <rect x="504" y="156" width="202" height="106" rx="4" fill="#182E66"/>
+  <text x="520" y="180" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFCE06">03 · USD 99 REVIEW</text>
+  <text x="520" y="203" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#FAF6EE">7–15 Working Days</text>
+  <text x="520" y="225" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#D9DDEB">Keep contact reachable</text>
+  <text x="520" y="243" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#D9DDEB">for reviewer follow-ups.</text>
+
+  <line x1="706" y1="209" x2="726" y2="209" stroke="#182E66" stroke-width="2"/>
+  <polygon points="724,204 734,209 724,214" fill="#182E66"/>
+
+  <!-- Stage 4 -->
+  <rect x="736" y="156" width="184" height="106" rx="4" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
+  <text x="752" y="180" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#1F7A4C">04 · GO LIVE</text>
+  <text x="752" y="203" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#182E66">Phone QR Test</text>
+  <text x="752" y="225" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">Scan, test menu &amp; reply</text>
+  <text x="752" y="243" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">before printing QR codes.</text>
+
+  <!-- Bottom Parallel Swimlane -->
+  <rect x="272" y="290" width="648" height="118" rx="4" fill="#EEE9DC" stroke="#BD5A3D" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="290" y="314" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#BD5A3D">TRACK B · PARALLEL EDITORIAL &amp; JOURNEY PREP (DURING STAGES 02–03)</text>
+
+  <rect x="290" y="328" width="196" height="64" rx="3" fill="#FFFFFF" stroke="#D5CFC0"/>
+  <text x="302" y="351" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#182E66">1. Core Chinese Guides</text>
+  <text x="302" y="372" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Intro, FAQ &amp; bilingual sign-off</text>
+
+  <rect x="498" y="328" width="196" height="64" rx="3" fill="#FFFFFF" stroke="#D5CFC0"/>
+  <text x="510" y="351" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#182E66">2. Three-Part Menu Map</text>
+  <text x="510" y="372" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Working mobile destinations</text>
+
+  <rect x="706" y="328" width="196" height="64" rx="3" fill="#FFFFFF" stroke="#D5CFC0"/>
+  <text x="718" y="351" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#182E66">3. Enquiry Playbook</text>
+  <text x="720" y="372" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Named responder &amp; SLA hours</text>
+
+  <text x="40" y="346" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#182E66">Avoid empty-account</text>
+  <text x="40" y="364" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#182E66">launches:</text>
+  <text x="40" y="384" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Prepare followers’ first</text>
+  <text x="40" y="400" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">task while Tencent reviews.</text>
+</svg>

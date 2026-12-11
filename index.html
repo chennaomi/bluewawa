@@ -14,7 +14,9 @@
 <link rel="stylesheet" href="/insights/assets/teaser.css" />
 
 <!-- Favicon (brand colors) -->
-<link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 
 <!-- ============ OPEN GRAPH (Facebook / LinkedIn / WeChat) ============ -->
 <meta property="og:type" content="website" />
@@ -334,19 +336,6 @@
     font-size: 12px; letter-spacing: 4px; text-transform: uppercase;
     color: var(--cream-dim); font-weight: 600;
   }
-  .hero-year {
-    text-align: right;
-  }
-  .hero-year .num {
-    font-family: 'Playfair Display', serif;
-    font-size: 22px; font-weight: 700; color: var(--cream);
-    letter-spacing: 1px;
-  }
-  .hero-year .zh {
-    font-family: 'Noto Serif SC', serif;
-    font-size: 12px; color: var(--cream-dim);
-    letter-spacing: 3px; margin-top: 4px;
-  }
   .hero-headline {
     font-family: 'Playfair Display', 'Noto Serif SC', serif;
     font-size: clamp(36px, 8.2vw, 150px);
@@ -455,18 +444,6 @@
     0%, 100% { transform: translate(var(--mx), var(--my)) rotate(-8deg); }
     50% { transform: translate(var(--mx), calc(var(--my) - 14px)) rotate(-5deg); }
   }
-
-  /* ============ TRUST STRIP ============ */
-  .trust {
-    padding: 28px 60px;
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-    font-size: 12px; color: var(--cream-dim);
-    display: flex; gap: 48px; align-items: center;
-    font-weight: 500; letter-spacing: 1px;
-    text-transform: uppercase;
-  }
-  .trust .dot { color: var(--yellow); }
 
   /* ============ SECTION COMMON ============ */
   section.block {
@@ -878,79 +855,6 @@
     content: '→'; color: var(--yellow); font-weight: 700;
   }
 
-  /* ============ CASES ============ */
-  .cases {
-    display: grid; grid-template-columns: 1fr; gap: 20px;
-  }
-  .case {
-    background: var(--navy-deep);
-    padding: 52px;
-    display: grid; grid-template-columns: 280px 1fr 280px; gap: 52px;
-    align-items: start;
-    transition: all 0.3s;
-    border: 1px solid var(--line);
-    position: relative;
-    overflow: hidden;
-  }
-  .case:before {
-    content: '';
-    position: absolute;
-    top: 0; left: 0; width: 0; height: 3px;
-    background: linear-gradient(90deg, var(--yellow), var(--terracotta));
-    transition: width 0.4s;
-  }
-  .case:hover { border-color: var(--terracotta); background: var(--navy-soft); }
-  .case:hover:before { width: 100%; }
-  .case-num {
-    display: inline-block;
-    font-family: 'Playfair Display', serif;
-    font-size: 12px; font-weight: 700;
-    background: var(--yellow);
-    color: var(--black);
-    padding: 4px 12px;
-    letter-spacing: 2px; margin-bottom: 16px;
-  }
-  .case-industry {
-    font-family: 'Playfair Display', serif;
-    font-size: 28px; font-weight: 900;
-    line-height: 1.1; margin-bottom: 20px;
-    letter-spacing: -0.02em;
-    color: var(--cream);
-  }
-  .case-timeline {
-    display: inline-block;
-    font-size: 11px; color: var(--terracotta); font-weight: 700;
-    border: 1px solid var(--terracotta); padding: 5px 12px;
-    letter-spacing: 1px; text-transform: uppercase;
-  }
-  .case-body p { margin-bottom: 14px; font-size: 15px; line-height: 1.65; color: var(--cream-dim); }
-  .case-body strong { color: var(--yellow); display: block; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; margin-top: 20px; margin-bottom: 6px; font-weight: 700; }
-  .case-body strong:first-child { margin-top: 0; }
-  .case-results .result-num {
-    font-family: 'Playfair Display', serif;
-    font-size: 48px; font-weight: 900; color: var(--cream);
-    line-height: 1; letter-spacing: -0.03em;
-  }
-  .case-results .result-num.accent {
-    color: var(--yellow);
-    font-style: italic;
-  }
-  .case-results .result-label {
-    font-size: 12px; color: var(--cream-dim);
-    margin-bottom: 28px; margin-top: 6px;
-    letter-spacing: 1px; text-transform: uppercase;
-  }
-  .case-cta {
-    margin-top: 64px; text-align: center;
-    padding: 48px;
-    border: 1.5px dashed var(--yellow);
-  }
-  .case-cta p {
-    font-family: 'Playfair Display', serif;
-    font-size: 32px; font-style: italic; margin-bottom: 24px;
-    color: var(--cream);
-  }
-
   /* ============ WHY ============ */
   .why-grid {
     display: grid; grid-template-columns: repeat(2, 1fr); gap: 48px;
@@ -1100,16 +1004,6 @@
     padding: 30px 0;
     border-bottom: 1px solid var(--cream-dimmer);
   }
-  .about-facts .fact-num {
-    display: inline-block;
-    font-family: 'Playfair Display', serif;
-    font-size: 13px; font-weight: 700;
-    background: var(--yellow);
-    color: var(--black);
-    padding: 4px 12px;
-    letter-spacing: 2px;
-    margin-bottom: 16px;
-  }
   .about-facts .fact h3 {
     font-family: 'Playfair Display', serif;
     font-size: 30px; font-weight: 900;
@@ -1130,35 +1024,11 @@
     color: var(--cream-dim);
     max-width: 44ch;
   }
-  .about-facts-seal {
-    position: absolute;
-    top: -28px; right: -8px;
-    width: 76px; height: 76px;
-    background: var(--yellow);
-    color: var(--black);
-    display: flex; align-items: center; justify-content: center;
-    font-family: 'Noto Serif SC', serif;
-    font-weight: 900; font-size: 18px;
-    letter-spacing: 1px;
-    transform: rotate(-8deg);
-    box-shadow: 0 8px 24px rgba(255,206,6,0.25);
-    z-index: 2;
-  }
-  .about-right { display: flex; flex-direction: column; gap: 40px; }
   .about-text p {
     font-size: 19px; line-height: 1.7;
     color: var(--cream-dim); margin-bottom: 22px;
   }
   .about-text p strong { color: var(--yellow); font-weight: 700; }
-  .about-quote {
-    font-family: 'Playfair Display', serif;
-    font-size: 32px; font-style: italic;
-    line-height: 1.25;
-    padding: 36px 0 36px 40px;
-    border-left: 4px solid var(--terracotta);
-    color: var(--cream);
-  }
-  .about-quote .yellow { color: var(--yellow); }
 
   /* ============ CONTACT ============ */
   .contact-section {
@@ -1266,18 +1136,6 @@
     color: var(--yellow);
     border-bottom-color: var(--yellow);
   }
-  .contact-seal {
-    margin-top: 48px;
-    width: 100px; height: 100px;
-    background: var(--terracotta);
-    display: flex; align-items: center; justify-content: center;
-    font-family: 'Noto Serif SC', serif;
-    font-weight: 900; font-size: 24px;
-    color: var(--cream);
-    letter-spacing: 2px;
-    transform: rotate(-6deg);
-    box-shadow: 0 12px 32px rgba(189,90,61,0.4);
-  }
 
   /* ============ FOOTER ============ */
   footer {
@@ -1339,12 +1197,11 @@
 
   /* ============ RESPONSIVE ============ */
   @media (max-width: 1024px) {
-    nav, .hero, .trust, section.block, .contact-section, footer { padding-left: 32px; padding-right: 32px; }
+    nav, .hero, section.block, .contact-section, footer { padding-left: 32px; padding-right: 32px; }
     .nav-links { display: none; }
     .seal-floating { width: 90px; height: 90px; font-size: 22px; top: 120px; right: 32px; }
     .problem-grid { grid-template-columns: 1fr; }
     .services-grid { grid-template-columns: 1fr; }
-    .case { grid-template-columns: 1fr; gap: 24px; padding: 36px; }
     .why-grid { grid-template-columns: 1fr; gap: 0; }
     .process { grid-template-columns: 1fr 1fr; }
     .step { border-bottom: 1px solid var(--line); }
@@ -1352,7 +1209,6 @@
     .contact-grid { grid-template-columns: 1fr; gap: 48px; }
     .footer-top { flex-direction: column; }
     .hero-meta { flex-direction: column; gap: 24px; }
-    .hero-year { text-align: left; }
     .hero-bottom { gap: 32px; }
     .scroll-indicator { right: 32px; bottom: 24px; }
     .orb { filter: blur(70px); }
@@ -1371,7 +1227,6 @@
     .hero-headline { white-space: normal; }
     .hero-sub { white-space: normal; }
     nav { padding: 20px 24px; }
-    .trust { padding: 24px; gap: 16px; font-size: 11px; flex-wrap: wrap; }
     .process { grid-template-columns: 1fr; }
     .footer-cols { flex-direction: column; gap: 32px; }
     .footer-bottom { flex-direction: column; align-items: flex-start; }
@@ -1518,7 +1373,7 @@
       "name": "Do we need a Chinese business entity to start?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not in every case. Account options and available functions depend on your entity, market and intended activities. We review the setup before agreeing a launch scope."
+        "text": "Not in every case. Account options and available functions depend on your entity, market and intended activities—see our Rednote account setup guide and WeChat registration guide. We review the setup before agreeing a launch scope."
       }
     },
     {
@@ -1526,7 +1381,7 @@
       "name": "How long until we see results on Rednote?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A 90-day pilot provides time to test content, review audience signals and assess relevant enquiries. Results depend on your offer, starting point, scope and follow-up; the pilot is an evaluation period, not a guarantee of growth."
+        "text": "A 90-day Rednote pilot provides time to test content, review audience signals and assess relevant enquiries. Results depend on your offer, starting point, scope and follow-up; the pilot is an evaluation period, not a guarantee of growth."
       }
     },
     {
@@ -1534,7 +1389,7 @@
       "name": "What's a realistic budget for a 3-month pilot?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on scope and platform mix. We'll size it together on the call — no surprises, no inflated retainers."
+        "text": "It depends on scope and platform mix—our Rednote marketing costs guide breaks down official fees, production, creators and ads line by line. We'll size it together on the call — no surprises, no inflated retainers."
       }
     },
     {
@@ -1542,7 +1397,7 @@
       "name": "Do we need to be on both Rednote and WeChat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not necessarily. We'll recommend the right mix for your stage — usually Rednote first for discovery and reputation, then WeChat to convert and retain through Official Accounts, Mini Programs and private community (私域)."
+        "text": "Not necessarily. Compare both starting points in Rednote vs WeChat—we'll recommend the right mix for your stage, usually Rednote first for discovery and reputation, then WeChat to convert and retain through Official Accounts, Mini Programs and private community (私域)."
       }
     },
     {
@@ -1550,7 +1405,7 @@
       "name": "Can you build the tech — Mini Programs, H5, dashboards?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, all in-house. WeChat Mini Programs, H5 campaign pages, membership systems and data dashboards — with WeChat Pay and logistics integration. Content and development sit on the same team, so nothing gets lost between vendors."
+        "text": "Yes, all in-house. WeChat Mini Programs, H5 campaign pages, membership systems and data dashboards — with WeChat Pay and logistics integration (compare when to build in Service Account vs Mini Program). Content and development sit on the same team, so nothing gets lost between vendors."
       }
     },
     {
@@ -1980,7 +1835,7 @@
 
 <!-- ============ FAQ ============ -->
 <!-- INSIGHTS:START -->
-<section class="insights-teaser" aria-labelledby="insights-teaser-title"><div class="insights-teaser-inner"><div class="insights-teaser-head"><div><p>Bluewawa Insights</p><h2 id="insights-teaser-title">Plan your next step.</h2></div><a href="/insights/">All guides ↗</a></div><div class="insights-teaser-grid"><article><span>China market planning / 5 min read</span><h3><a href="/insights/rednote-vs-wechat/">Rednote (Xiaohongshu) vs WeChat: Where Should You Start?</a></h3><p>Start with the customer problem: being discovered, helping an interested buyer decide, or supporting an existing relationship. Choose the platform and scope around that job.</p><a href="/insights/rednote-vs-wechat/" aria-label="Read Rednote (Xiaohongshu) vs WeChat: Where Should You Start?">Read the guide ↗</a></article><article><span>Rednote / 5 min read</span><h3><a href="/insights/rednote-juguang-ads/">Rednote (Xiaohongshu) Juguang Ads: An Overseas Brand Guide</a></h3><p>Understand how overseas companies qualify for Juguang, choose between feed and search ads, select notes worth boosting and keep ad spend auditable.</p><a href="/insights/rednote-juguang-ads/" aria-label="Read Rednote (Xiaohongshu) Juguang Ads: An Overseas Brand Guide">Read the guide ↗</a></article><article><span>WeChat / 4 min read</span><h3><a href="/insights/wechat-service-account-vs-mini-program/">WeChat Service Account or Mini Program: Which Does Your Business Need?</a></h3><p>Should a guest ask the front desk for a place or see the last available seat and book it? That decision changes what your team needs to build and run.</p><a href="/insights/wechat-service-account-vs-mini-program/" aria-label="Read WeChat Service Account or Mini Program: Which Does Your Business Need?">Read the guide ↗</a></article></div></div></section>
+<section class="insights-teaser" aria-labelledby="insights-teaser-title"><div class="insights-teaser-inner"><div class="insights-teaser-head"><div><p>Bluewawa Insights</p><h2 id="insights-teaser-title">Plan your next step.</h2></div><a href="/insights/">All guides ↗</a></div><div class="insights-teaser-grid"><article><span>China market planning / 5 min read</span><h3><a href="/insights/rednote-vs-wechat/">Rednote (Xiaohongshu) vs WeChat: Where Should You Start?</a></h3><p>Start with the customer problem: being discovered, helping an interested buyer decide, or supporting an existing relationship. Choose the platform and scope around that job.</p><a href="/insights/rednote-vs-wechat/" aria-label="Read Rednote (Xiaohongshu) vs WeChat: Where Should You Start?">Read the guide ↗</a></article><article><span>Rednote / 5 min read</span><h3><a href="/insights/rednote-juguang-ads/">Rednote (Xiaohongshu) Juguang Ads: An Overseas Brand Guide</a></h3><p>Understand how overseas companies qualify for Juguang, choose between feed and search ads, select notes worth boosting and keep ad spend auditable.</p><a href="/insights/rednote-juguang-ads/" aria-label="Read Rednote (Xiaohongshu) Juguang Ads: An Overseas Brand Guide">Read the guide ↗</a></article><article><span>WeChat / 6 min read</span><h3><a href="/insights/wechat-service-account-vs-mini-program/">WeChat Service Account vs Mini Program: Which First?</a></h3><p>Should a guest ask the front desk for a place or see the last available seat and book it? That decision changes what your team needs to build and run.</p><a href="/insights/wechat-service-account-vs-mini-program/" aria-label="Read WeChat Service Account vs Mini Program: Which First?">Read the guide ↗</a></article></div></div></section>
 <!-- INSIGHTS:END -->
 <section class="block" id="faq">
   <div class="section-label">FAQ</div>
@@ -1988,23 +1843,23 @@
   <div class="faq-list">
     <details class="faq-item">
       <summary>Do we need a Chinese business entity to start?</summary>
-      <div class="answer">Not in every case. Account options and available functions depend on your entity, market and intended activities. We review the setup before agreeing a launch scope.</div>
+      <div class="answer">Not in every case. Account options and available functions depend on your entity, market and intended activities—see our <a href="/insights/rednote-account-setup/">Rednote account setup guide</a> and <a href="/insights/wechat-official-account-registration/">WeChat registration guide</a>. We review the setup before agreeing a launch scope.</div>
     </details>
     <details class="faq-item">
       <summary>How long until we see results on Rednote?</summary>
-      <div class="answer">A 90-day pilot provides time to test content, review audience signals and assess relevant enquiries. Results depend on your offer, starting point, scope and follow-up; the pilot is an evaluation period, not a guarantee of growth.</div>
+      <div class="answer">A <a href="/insights/rednote-90-day-pilot/">90-day Rednote pilot</a> provides time to test content, review audience signals and assess relevant enquiries. Results depend on your offer, starting point, scope and follow-up; the pilot is an evaluation period, not a guarantee of growth.</div>
     </details>
     <details class="faq-item">
       <summary>What's a realistic budget for a 3-month pilot?</summary>
-      <div class="answer">It depends on scope and platform mix. We'll size it together on the call — no surprises, no inflated retainers.</div>
+      <div class="answer">It depends on scope and platform mix—our <a href="/insights/rednote-marketing-costs/">Rednote marketing costs guide</a> breaks down official fees, production, creators and ads line by line. We'll size it together on the call — no surprises, no inflated retainers.</div>
     </details>
     <details class="faq-item">
       <summary>Do we need to be on both Rednote and WeChat?</summary>
-      <div class="answer">Not necessarily. We'll recommend the right mix for your stage — usually Rednote first for discovery and reputation, then WeChat to convert and retain through Official Accounts, Mini Programs and private community (私域).</div>
+      <div class="answer">Not necessarily. Compare both starting points in <a href="/insights/rednote-vs-wechat/">Rednote vs WeChat</a>—we'll recommend the right mix for your stage, usually Rednote first for discovery and reputation, then WeChat to convert and retain through Official Accounts, Mini Programs and private community (私域).</div>
     </details>
     <details class="faq-item">
       <summary>Can you build the tech — Mini Programs, H5, dashboards?</summary>
-      <div class="answer">Yes, all in-house. WeChat Mini Programs, H5 campaign pages, membership systems and data dashboards — with WeChat Pay and logistics integration. Content and development sit on the same team, so nothing gets lost between vendors.</div>
+      <div class="answer">Yes, all in-house. WeChat Mini Programs, H5 campaign pages, membership systems and data dashboards — with WeChat Pay and logistics integration (compare when to build in <a href="/insights/wechat-service-account-vs-mini-program/">Service Account vs Mini Program</a>). Content and development sit on the same team, so nothing gets lost between vendors.</div>
     </details>
     <details class="faq-item">
       <summary>How do you report progress and prove ROI?</summary>
@@ -2065,17 +1920,23 @@
         <select id="contact-topic" name="topic" aria-describedby="contact-topic-help">
           <!-- CONTACT_TOPICS:START -->
 <option value="">General enquiry</option>
-<option value="rednote-vs-wechat" data-prompt="Tell us who you want to reach and what you want them to do next.">Choosing Rednote or WeChat</option>
-<option value="rednote-content-localization" data-prompt="Tell us about your audience, existing assets and the content you need to adapt.">Rednote content localization</option>
-<option value="wechat-launch-checklist" data-prompt="Share your account status, intended customer journey and what is ready for launch.">WeChat launch planning</option>
-<option value="rednote-keyword-research" data-prompt="Describe your category, audience and the questions your content should answer.">Rednote keyword research</option>
-<option value="rednote-creator-brief" data-prompt="Share the content idea, proposed deliverables and any creator or production constraints.">Rednote creator collaboration</option>
-<option value="wechat-content-calendar" data-prompt="Tell us about your customer journey, available assets and review capacity.">WeChat content planning</option>
-<option value="rednote-marketing-costs" data-prompt="Share your intended scope, timing and budget constraints, if you have them.">Rednote budget and scope</option>
-<option value="rednote-90-day-pilot" data-prompt="What should a first pilot help you learn, and what can your team support?">Rednote pilot planning</option>
-<option value="evaluate-china-social-media-agency" data-prompt="Share your priorities, required deliverables and the evidence you need to assess fit.">Agency fit and delivery scope</option>
-<option value="rednote-juguang-ads" data-prompt="Share your company registration country, product category and target market.">Rednote Juguang advertising</option>
-<option value="rednote-kol-koc-seeding" data-prompt="Tell us about your category, target audience and available product samples.">Rednote KOL &amp; KOC seeding</option>
+<option value="rednote-marketing" data-prompt="Share your category, target audience, current account status and what you want to launch first on Rednote." data-path="/rednote-marketing/">Rednote (Xiaohongshu) marketing program</option>
+<option value="wechat-marketing" data-prompt="Share your audience, existing WeChat setup and the customer journey (Official Account, Channels or Mini Program) you want to build." data-path="/wechat-marketing/">WeChat ecosystem and operations</option>
+<option value="rednote-vs-wechat" data-prompt="Tell us who you want to reach and what you want them to do next." data-path="/insights/rednote-vs-wechat/">Choosing Rednote or WeChat</option>
+<option value="rednote-content-localization" data-prompt="Tell us about your audience, existing assets and the content you need to adapt." data-path="/insights/rednote-content-localization/">Rednote content localization</option>
+<option value="wechat-launch-checklist" data-prompt="Share your account status, intended customer journey and what is ready for launch." data-path="/insights/wechat-launch-checklist/">WeChat launch planning</option>
+<option value="rednote-keyword-research" data-prompt="Describe your category, audience and the questions your content should answer." data-path="/insights/rednote-keyword-research/">Rednote keyword research</option>
+<option value="rednote-creator-brief" data-prompt="Share the content idea, proposed deliverables and any creator or production constraints." data-path="/insights/rednote-creator-brief/">Rednote creator collaboration</option>
+<option value="wechat-content-calendar" data-prompt="Tell us about your customer journey, available assets and review capacity." data-path="/insights/wechat-content-calendar/">WeChat content planning</option>
+<option value="rednote-marketing-costs" data-prompt="Share your intended scope, timing and budget constraints, if you have them." data-path="/insights/rednote-marketing-costs/">Rednote budget and scope</option>
+<option value="rednote-90-day-pilot" data-prompt="What should a first pilot help you learn, and what can your team support?" data-path="/insights/rednote-90-day-pilot/">Rednote pilot planning</option>
+<option value="evaluate-china-social-media-agency" data-prompt="Share your priorities, required deliverables and the evidence you need to assess fit." data-path="/insights/evaluate-china-social-media-agency/">Agency fit and delivery scope</option>
+<option value="rednote-juguang-ads" data-prompt="Share your company registration country, product category and target market." data-path="/insights/rednote-juguang-ads/">Rednote Juguang advertising</option>
+<option value="rednote-kol-koc-seeding" data-prompt="Tell us about your category, target audience and available product samples." data-path="/insights/rednote-kol-koc-seeding/">Rednote KOL &amp; KOC seeding</option>
+<option value="rednote-account-setup" data-prompt="Share where your company is registered, what you sell and whether you need a profile, shop or ad account." data-path="/insights/rednote-account-setup/">Rednote account setup and verification</option>
+<option value="rednote-travel-marketing" data-prompt="Share your destination, guest experience and how Chinese travellers currently enquire or book." data-path="/insights/rednote-travel-marketing/">Rednote travel and hospitality marketing</option>
+<option value="wechat-official-account-registration" data-prompt="Share your company registration country, intended account name and target launch timeline." data-path="/insights/wechat-official-account-registration/">WeChat Official Account registration</option>
+<option value="wechat-service-account-vs-mini-program" data-prompt="Tell us what customers need to finish in WeChat and which booking or CRM system holds the record." data-path="/insights/wechat-service-account-vs-mini-program/">WeChat Service Account vs Mini Program</option>
 <!-- CONTACT_TOPICS:END -->
         </select>
         <p id="contact-topic-help" class="contact-topic-help" aria-live="polite">Choose a topic, or describe your plans below.</p>
@@ -2085,6 +1946,17 @@
         <textarea id="contact-message" name="message" rows="3"></textarea>
       </div>
       <button type="submit">Open email to request a call →</button>
+      <div class="contact-fallback" id="contact-fallback" hidden role="region" aria-labelledby="contact-fallback-title">
+        <p class="contact-fallback-title" id="contact-fallback-title">Email app didn’t open? Your inquiry draft is ready below.</p>
+        <p class="contact-fallback-note">If you use Gmail or Outlook in your browser, copy your prefilled message and send it to <strong>hello@bluewawa.media</strong>, or continue directly on WhatsApp.</p>
+        <div class="contact-fallback-actions">
+          <button type="button" class="btn-fallback-copy" data-copy-draft>Copy email &amp; message</button>
+          <a class="btn-fallback-wa" id="contact-fallback-wa" href="https://wa.me/8618611314374" target="_blank" rel="noopener noreferrer" data-umami-event="whatsapp-click" data-umami-event-page="home" data-umami-event-placement="contact-fallback">Send on WhatsApp ↗</a>
+        </div>
+        <p class="contact-fallback-status" id="contact-fallback-status" role="status" aria-live="polite"></p>
+        <label class="contact-fallback-label" for="contact-fallback-draft">Prefilled inquiry draft</label>
+        <textarea id="contact-fallback-draft" readonly rows="7" spellcheck="false"></textarea>
+      </div>
     </form>
 
     <div class="contact-info">

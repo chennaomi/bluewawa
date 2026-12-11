@@ -66,13 +66,13 @@ Start with Rednote when Chinese-speaking buyers do not yet know your brand and n
 
 For example, a concept coastal guesthouse might focus on a quiet two-day weekend break. Useful work means Chinese headlines built around real trip questions, a readable cover, transport and room details, and someone ready to reply to comments. A translated brand slogan alone rarely answers whether the stay fits a traveller’s schedule.
 
-Before adding creators or paid distribution, check what account type and contact routes your entity qualifies for in our [Rednote account setup guide](/insights/rednote-account-setup/). You can also inspect our labelled [Rednote content demonstration](/#sample-work) to see how an English brief translates into Chinese creative.
+Before adding creators or paid distribution, check what account type and contact routes your entity qualifies for in our [Rednote account setup guide](/insights/rednote-account-setup/), inspect our labelled [Rednote content demonstration](/#sample-work), or review our [Rednote marketing services](/rednote-marketing/).
 
 ## When should a brand start with WeChat?
 
 Start with WeChat when you already have people to serve—trade-show contacts, hotel guests, distributor networks, event attendees or repeat customers—who need a reliable Chinese information hub and direct follow-up.
 
-Keep the first release lean: one verified Service Account, a small set of decision-ready articles, a simple menu and a tested enquiry route. Map what opens behind every menu item before commissioning custom features.
+Keep the first release lean: one verified Service Account, a small set of decision-ready articles, a simple menu and a tested enquiry route—the core foundation of our [WeChat marketing services](/wechat-marketing/). Map what opens behind every menu item before commissioning custom features.
 
 Only add a Mini Program when customers need to finish a recurring interactive task inside WeChat, such as live booking or membership redemption. Compare both paths in our [WeChat Service Account vs Mini Program guide](/insights/wechat-service-account-vs-mini-program/), check overseas eligibility and fees in our [WeChat Official Account registration guide](/insights/wechat-official-account-registration/), and prepare operations with the [WeChat launch checklist](/insights/wechat-launch-checklist/). [Tencent’s Mini Programs overview](https://www.tencent.com/products/weixin-mini-programs/) provides official product context.
 
@@ -82,7 +82,7 @@ Run both channels once each has a distinct job in the customer journey and your 
 
 For a hospitality brand, a connected workflow might divide responsibilities cleanly:
 
-1. **Rednote** introduces a specific trip angle so travellers discover the property.
+1. **Rednote** introduces a specific trip angle—such as the hotel activity example in our [Rednote travel marketing guide](/insights/rednote-travel-marketing/)—so travellers discover the property.
 2. **Detailed guides** answer practical questions about location, rooms and seasons.
 3. **WeChat** gives interested guests a structured menu, arrival guide and Chinese-speaking reservations contact.
 4. **Enquiry tracking** logs which questions convert into qualified bookings.
