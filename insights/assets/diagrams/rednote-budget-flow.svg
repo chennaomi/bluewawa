@@ -1,58 +1,182 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="450" viewBox="0 0 960 450" role="img" aria-labelledby="title desc">
-  <title id="title">Five Rednote marketing budget layers and payment recipients</title>
-  <desc id="desc">Diagram mapping five budget layers on the left to three distinct recipient buckets on the right—official Rednote platform charges, creator fees via Pugongying, and agency service or production work—plus a separate operational exclusions bar.</desc>
-  <rect width="960" height="450" fill="#FAF6EE"/>
-  <text x="40" y="42" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#BD5A3D">BUDGET GOVERNANCE · QUOTE COMPARISON</text>
-  <text x="40" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#182E66">Separate Your Rednote Budget by Work &amp; Recipient</text>
-  <text x="40" y="98" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#596171">Enter every charge once. Never bundle pass-through platform balances or creator quotes inside a single agency lump sum.</text>
-  <line x1="40" y1="116" x2="920" y2="116" stroke="#DCDEDB" stroke-width="1"/>
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" width="1376" height="768" viewBox="0 0 1376 768" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Separating Rednote marketing budget layers by work and recipient</title>
+  <desc id="svg-desc">Five Rednote marketing cost layers routed to three separate recipient buckets—platform pass-through charges, creators, and agency/studio—plus outside-retainer operational items.</desc>
+  <defs>
+    <style></style>
+    <filter id="card-shadow" filterUnits="userSpaceOnUse" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#182E66" flood-opacity="0.06" />
+    </filter>
+  </defs>
 
-  <!-- Left: 5 Cost Layers -->
-  <text x="40" y="142" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#182E66">FIVE SCOPED COST LAYERS</text>
+  
+  <rect width="1408" height="792" fill="#FAF6EE" />
 
-  <rect x="40" y="154" width="320" height="36" rx="3" fill="#FFFFFF" stroke="#B8BDC6"/>
-  <text x="54" y="177" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#182E66">01 · Initial setup, research &amp; verification</text>
+  
+  <g id="header-section">
+    <text x="72" y="96" font-family="&apos;Playfair Display&apos;, Georgia, serif" font-size="40" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">Separate Your Rednote Budget by Work &amp; Recipient</text>
+    <text x="72" y="132" font-family="&apos;Inter&apos;, sans-serif" font-size="18.5" font-weight="400" fill="#4A505C" text-rendering="geometricPrecision">Enter every cost line once—never bundle platform balances or creator quotes inside one retainer</text>
+    <line x1="72" y1="162" x2="1304" y2="162" stroke="#D4CCC0" stroke-width="1.2" />
+  </g>
 
-  <rect x="40" y="198" width="320" height="36" rx="3" fill="#FFFFFF" stroke="#B8BDC6"/>
-  <text x="54" y="221" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#182E66">02 · Ongoing editorial &amp; comment ops</text>
+  
+  <g id="left-column">
+    <text x="72" y="204" font-family="&apos;Inter&apos;, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.4" fill="#182E66" text-rendering="geometricPrecision">FIVE SCOPED COST LAYERS</text>
 
-  <rect x="40" y="242" width="320" height="36" rx="3" fill="#FFFFFF" stroke="#B8BDC6"/>
-  <text x="54" y="265" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#182E66">03 · Chinese copy, covers &amp; video edits</text>
+    
+    <g id="cost-layer-01">
+      <rect x="72" y="226" width="470" height="64" rx="32" fill="#FFFFFF" stroke="#D8D1C4" stroke-width="1.2" filter="url(#card-shadow)" />
+      <text x="102" y="264" font-family="&apos;Inter&apos;, sans-serif" font-size="17" fill="#1E2430" text-rendering="geometricPrecision">
+        <tspan font-weight="700" fill="#182E66">01.</tspan>
+        <tspan dx="6" font-weight="400">Setup, research &amp; verification</tspan>
+      </text>
+    </g>
 
-  <rect x="40" y="286" width="320" height="36" rx="3" fill="#FFFFFF" stroke="#B8BDC6"/>
-  <text x="54" y="309" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#182E66">04 · KOL / KOC collaborations (Pugongying)</text>
+    
+    <g id="cost-layer-02">
+      <rect x="72" y="306" width="470" height="64" rx="32" fill="#FFFFFF" stroke="#D8D1C4" stroke-width="1.2" filter="url(#card-shadow)" />
+      <text x="102" y="344" font-family="&apos;Inter&apos;, sans-serif" font-size="17" fill="#1E2430" text-rendering="geometricPrecision">
+        <tspan font-weight="700" fill="#182E66">02.</tspan>
+        <tspan dx="6" font-weight="400">Ongoing editorial &amp; comment ops</tspan>
+      </text>
+    </g>
 
-  <rect x="40" y="330" width="320" height="36" rx="3" fill="#FFFFFF" stroke="#B8BDC6"/>
-  <text x="54" y="353" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#182E66">05 · Paid search &amp; feed media (Juguang)</text>
+    
+    <g id="cost-layer-03">
+      <rect x="72" y="386" width="470" height="64" rx="32" fill="#FFFFFF" stroke="#D8D1C4" stroke-width="1.2" filter="url(#card-shadow)" />
+      <text x="102" y="424" font-family="&apos;Inter&apos;, sans-serif" font-size="17" fill="#1E2430" text-rendering="geometricPrecision">
+        <tspan font-weight="700" fill="#182E66">03.</tspan>
+        <tspan dx="6" font-weight="400">Chinese copy, covers &amp; video</tspan>
+      </text>
+    </g>
 
-  <!-- Routing Arrows -->
-  <line x1="368" y1="260" x2="424" y2="260" stroke="#182E66" stroke-width="2"/>
-  <polygon points="422,254 434,260 422,266" fill="#182E66"/>
-  <text x="396" y="248" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#596171">SPLIT BY</text>
-  <text x="396" y="280" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#596171">RECIPIENT</text>
+    
+    <g id="cost-layer-04">
+      <rect x="72" y="466" width="470" height="64" rx="32" fill="#FFFFFF" stroke="#D8D1C4" stroke-width="1.2" filter="url(#card-shadow)" />
+      <text x="102" y="504" font-family="&apos;Inter&apos;, sans-serif" font-size="17" fill="#1E2430" text-rendering="geometricPrecision">
+        <tspan font-weight="700" fill="#182E66">04.</tspan>
+        <tspan dx="6" font-weight="400">KOL / KOC seeding (Pugongying)</tspan>
+      </text>
+    </g>
 
-  <!-- Right: 3 Recipient Buckets -->
-  <text x="444" y="142" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#182E66">WHERE THE MONEY GOES (ITEMIZE SEPARATELY)</text>
+    
+    <g id="cost-layer-05">
+      <rect x="72" y="546" width="470" height="64" rx="32" fill="#FFFFFF" stroke="#D8D1C4" stroke-width="1.2" filter="url(#card-shadow)" />
+      <text x="102" y="584" font-family="&apos;Inter&apos;, sans-serif" font-size="17" fill="#1E2430" text-rendering="geometricPrecision">
+        <tspan font-weight="700" fill="#182E66">05.</tspan>
+        <tspan dx="6" font-weight="400">Paid search &amp; feed ads (Juguang)</tspan>
+      </text>
+    </g>
+  </g>
 
-  <rect x="444" y="154" width="476" height="64" rx="4" fill="#182E66"/>
-  <rect x="458" y="168" width="128" height="20" rx="2" fill="#FFCE06"/>
-  <text x="466" y="182" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#150D13">OFFICIAL PLATFORM</text>
-  <text x="600" y="183" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#FAF6EE">Paid to Rednote (Pass-Through)</text>
-  <text x="458" y="205" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#D9DDEB">RMB 600/yr verification · Shop deposit · Pugongying fee · Juguang ad balance</text>
+  
+  <g id="central-arrow">
+    <text x="642" y="402" font-family="&apos;Inter&apos;, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.1" fill="#182E66" text-anchor="middle" text-rendering="geometricPrecision">SPLIT BY RECIPIENT</text>
+    <line x1="566" y1="420" x2="716" y2="420" stroke="#182E66" stroke-width="2" stroke-linecap="round" />
+    <path d="M 706 412 L 718 420 L 706 428" fill="none" stroke="#182E66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
 
-  <rect x="444" y="228" width="476" height="64" rx="4" fill="#FFFFFF" stroke="#BD5A3D" stroke-width="1.5"/>
-  <rect x="458" y="242" width="128" height="20" rx="2" fill="#BD5A3D"/>
-  <text x="466" y="256" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FAF6EE">CREATOR PAYOUTS</text>
-  <text x="600" y="257" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#182E66">Paid to Creators via Pugongying</text>
-  <text x="458" y="279" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Quoted KOL/KOC post fee · Paid ad-reuse window · Raw footage rights</text>
+  
+  <g id="right-column">
+    
+    <g id="card-platform">
+      <rect x="742" y="214" width="562" height="126" rx="14" fill="#182E66" filter="url(#card-shadow)" />
+      
+      <g id="icon-stamp-coin" transform="translate(772, 238)">
+        
+        <path d="M 32 10 C 32 5 40 5 40 10 C 40 14 37 16 37 22 L 38 34 L 50 38 C 52 39 53 41 53 43 L 53 48 L 19 48 L 19 43 C 19 41 20 39 22 38 L 34 34 L 35 22 C 35 16 32 14 32 10 Z" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" />
+        <rect x="17" y="48" width="38" height="6" rx="1.5" fill="none" stroke="#FFFFFF" stroke-width="2" />
+        
+        <circle cx="56" cy="52" r="14" fill="#182E66" stroke="#FFCE06" stroke-width="2.2" />
+        <text x="56" y="57" font-family="&apos;Inter&apos;, sans-serif" font-size="14" font-weight="700" fill="#FFCE06" text-anchor="middle">¥</text>
+      </g>
+      
+      <rect x="868" y="236" width="96" height="24" rx="12" fill="#FFCE06" />
+      <text x="916" y="252" font-family="&apos;Inter&apos;, sans-serif" font-size="11" font-weight="700" letter-spacing="0.9" fill="#182E66" text-anchor="middle" text-rendering="geometricPrecision">PLATFORM</text>
+      
+      <text x="868" y="286" font-family="&apos;Inter&apos;, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-rendering="geometricPrecision">Paid to Rednote (Pass-Through)</text>
+      <text x="868" y="313" font-family="&apos;Inter&apos;, sans-serif" font-size="11.3" font-weight="400" fill="#DCE4F5" text-rendering="geometricPrecision">RMB 600/yr review · Shop deposit · Pugongying fee · Juguang balance</text>
+    </g>
 
-  <rect x="444" y="302" width="476" height="64" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
-  <rect x="458" y="316" width="128" height="20" rx="2" fill="#4391D4"/>
-  <text x="466" y="330" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FAF6EE">AGENCY &amp; STUDIO</text>
-  <text x="600" y="331" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#182E66">Paid to Agency / Production Team</text>
-  <text x="458" y="353" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Strategy, localized notes, bilingual review, creator ops &amp; ad management</text>
+    
+    <g id="card-creators">
+      <rect x="742" y="358" width="562" height="126" rx="14" fill="#FFFFFF" stroke="#D8D1C4" stroke-width="1.2" filter="url(#card-shadow)" />
+      
+      <g id="icon-dandelion-pen" transform="translate(772, 382)">
+        
+        <line x1="26" y1="36" x2="26" y2="64" stroke="#182E66" stroke-width="2" stroke-linecap="round" />
+        <circle cx="26" cy="34" r="3.5" fill="#BD5A3D" />
+        
+        <line x1="26" y1="34" x2="26" y2="16" stroke="#182E66" stroke-width="1.4" />
+        <line x1="26" y1="34" x2="39" y2="21" stroke="#182E66" stroke-width="1.4" />
+        <line x1="26" y1="34" x2="44" y2="34" stroke="#182E66" stroke-width="1.4" />
+        <line x1="26" y1="34" x2="38" y2="46" stroke="#182E66" stroke-width="1.4" />
+        <line x1="26" y1="34" x2="14" y2="46" stroke="#182E66" stroke-width="1.4" />
+        <line x1="26" y1="34" x2="8" y2="34" stroke="#182E66" stroke-width="1.4" />
+        <line x1="26" y1="34" x2="13" y2="21" stroke="#182E66" stroke-width="1.4" />
+        <circle cx="26" cy="15" r="2" fill="#182E66" />
+        <circle cx="40" cy="20" r="2" fill="#182E66" />
+        <circle cx="45" cy="34" r="2" fill="#182E66" />
+        <circle cx="39" cy="47" r="2" fill="#182E66" />
+        <circle cx="13" cy="47" r="2" fill="#182E66" />
+        <circle cx="7" cy="34" r="2" fill="#182E66" />
+        <circle cx="12" cy="20" r="2" fill="#182E66" />
+        
+        <line x1="48" y1="14" x2="56" y2="10" stroke="#4391D4" stroke-width="1.5" stroke-linecap="round" />
+        <path d="M 54 7 L 57 10 L 55 14" fill="none" stroke="#4391D4" stroke-width="1.3" stroke-linecap="round" />
+        
+        <g transform="translate(52, 42) rotate(45)">
+          <rect x="-4" y="-14" width="8" height="24" rx="1.5" fill="#BD5A3D" stroke="#182E66" stroke-width="1.6" />
+          <polygon points="-4,10 4,10 0,18" fill="#FFFFFF" stroke="#182E66" stroke-width="1.6" stroke-linejoin="round" />
+          <line x1="-4" y1="-8" x2="4" y2="-8" stroke="#182E66" stroke-width="1.5" />
+        </g>
+      </g>
+      
+      <rect x="868" y="380" width="96" height="24" rx="12" fill="#BD5A3D" />
+      <text x="916" y="396" font-family="&apos;Inter&apos;, sans-serif" font-size="11" font-weight="700" letter-spacing="0.9" fill="#FFFFFF" text-anchor="middle" text-rendering="geometricPrecision">CREATORS</text>
+      
+      <text x="868" y="430" font-family="&apos;Inter&apos;, sans-serif" font-size="19" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">Paid to Creators</text>
+      <text x="868" y="457" font-family="&apos;Inter&apos;, sans-serif" font-size="12.8" font-weight="400" fill="#4A505C" text-rendering="geometricPrecision">Quoted KOL/KOC post fee · Ad-reuse window &amp; raw footage rights</text>
+    </g>
 
-  <!-- Bottom Exclusions Strip -->
-  <rect x="40" y="384" width="880" height="46" rx="4" fill="#EEE9DC" stroke="#BD5A3D" stroke-dasharray="4 3"/>
-  <text x="56" y="411" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941"><tspan font-weight="700" fill="#BD5A3D">PRICE OUTSIDE RETAINER:</tspan> Document translation · Original shoots · Sample shipping &amp; customs · FX, bank &amp; tax charges</text>
+    
+    <g id="card-agency">
+      <rect x="742" y="502" width="562" height="126" rx="14" fill="#FFFFFF" stroke="#D8D1C4" stroke-width="1.2" filter="url(#card-shadow)" />
+      
+      <g id="icon-layout-chart" transform="translate(772, 526)">
+        
+        <rect x="8" y="8" width="44" height="50" rx="4" fill="#FFFFFF" stroke="#182E66" stroke-width="1.8" />
+        <line x1="8" y1="18" x2="52" y2="18" stroke="#182E66" stroke-width="1.6" />
+        <circle cx="14" cy="13" r="1.5" fill="#BD5A3D" />
+        <circle cx="20" cy="13" r="1.5" fill="#FFCE06" />
+        <circle cx="26" cy="13" r="1.5" fill="#4391D4" />
+        
+        <rect x="14" y="24" width="14" height="12" rx="1.5" fill="#4391D4" fill-opacity="0.25" stroke="#4391D4" stroke-width="1.4" />
+        <line x1="32" y1="26" x2="46" y2="26" stroke="#182E66" stroke-width="1.6" stroke-linecap="round" />
+        <line x1="32" y1="32" x2="44" y2="32" stroke="#182E66" stroke-width="1.6" stroke-linecap="round" />
+        <line x1="14" y1="43" x2="30" y2="43" stroke="#182E66" stroke-width="1.6" stroke-linecap="round" />
+        <line x1="14" y1="49" x2="26" y2="49" stroke="#182E66" stroke-width="1.6" stroke-linecap="round" />
+        
+        <rect x="34" y="48" width="7" height="16" rx="1" fill="#FFCE06" stroke="#182E66" stroke-width="1.4" />
+        <rect x="44" y="42" width="7" height="22" rx="1" fill="#BD5A3D" stroke="#182E66" stroke-width="1.4" />
+        <rect x="54" y="34" width="7" height="30" rx="1" fill="#4391D4" stroke="#182E66" stroke-width="1.4" />
+        <path d="M 32 42 L 44 33 L 58 22" fill="none" stroke="#182E66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        <polyline points="52,22 58,22 58,28" fill="none" stroke="#182E66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      
+      <rect x="868" y="524" width="84" height="24" rx="12" fill="#4391D4" />
+      <text x="910" y="540" font-family="&apos;Inter&apos;, sans-serif" font-size="11" font-weight="700" letter-spacing="0.9" fill="#FFFFFF" text-anchor="middle" text-rendering="geometricPrecision">AGENCY</text>
+      
+      <text x="868" y="574" font-family="&apos;Inter&apos;, sans-serif" font-size="19" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">Paid to Agency / Studio</text>
+      <text x="868" y="601" font-family="&apos;Inter&apos;, sans-serif" font-size="12.8" font-weight="400" fill="#4A505C" text-rendering="geometricPrecision">Strategy, localized notes, bilingual review &amp; campaign ops</text>
+    </g>
+  </g>
+
+  
+  <g id="bottom-bar">
+    <rect x="72" y="666" width="1232" height="52" rx="10" fill="none" stroke="#8C877E" stroke-width="1.4" stroke-dasharray="6 5" />
+    <text x="688" y="698" font-family="&apos;Inter&apos;, sans-serif" font-size="15.5" text-anchor="middle" text-rendering="geometricPrecision">
+      <tspan font-weight="700" fill="#182E66" letter-spacing="0.4">PRICE OUTSIDE RETAINER:</tspan>
+      <tspan dx="6" font-weight="400" fill="#1E2430">Document translation · Original shoots · Sample shipping &amp; duties · FX &amp; taxes</tspan>
+    </text>
+  </g>
 </svg>

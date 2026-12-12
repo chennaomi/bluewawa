@@ -53,7 +53,7 @@ If a launch quote bundles verification, a shop deposit or an advertising balance
 
 **Total planned budget = sum of individual cost lines + agreed reserve.** Enter each charge once under the category it pays for. Use separate columns for the recipient and payment route. For example, a creator fee belongs under creator collaborations even when the agency pays the creator on your behalf.
 
-<figure class="article-diagram"><img src="/insights/assets/diagrams/rednote-budget-flow.svg" alt="Diagram separating five Rednote marketing cost layers into three payment recipients: official Rednote pass-through fees, creator payouts via Pugongying, and agency service or production work, plus outside-retainer operational items." width="960" height="450" loading="lazy"><figcaption>Separate every budget line by both the work performed and who ultimately receives the funds.</figcaption></figure>
+<figure class="article-diagram"><img src="/insights/assets/diagrams/rednote-budget-flow.svg" alt="Diagram separating five Rednote marketing cost layers into three payment recipients: official Rednote pass-through fees, creator payouts via Pugongying, and agency service or production work, plus outside-retainer operational items." width="1408" height="792" loading="lazy"><figcaption>Separate every budget line by both the work performed and who ultimately receives the funds.</figcaption></figure>
 
 | Budget category | What it covers | What to clarify in a proposal |
 | --- | --- | --- |

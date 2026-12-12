@@ -40,7 +40,7 @@
 
 Avoid treating follower count as a proxy for buyer intent. Because Rednote users actively search specific problem phrases before buying, a clear, practical KOC note answering a real question frequently outranks a polished lifestyle post from an account ten times larger.
 
-<figure class="article-diagram"><img src="/insights/assets/diagrams/kol-koc-seeding-architecture.svg" alt="Four-stage diagram showing KOC search seeding, specialist KOL reviews, an organic signal audit gate, and Juguang paid amplification via Pugongying." width="960" height="440" loading="lazy"><figcaption>Test multiple buyer angles with everyday KOCs first, audit organic saves and buyer questions, and boost only proven notes in Juguang.</figcaption></figure>
+<figure class="article-diagram"><img src="/insights/assets/diagrams/kol-koc-seeding-architecture.svg" alt="Four-stage diagram showing KOC search seeding, specialist KOL reviews, an organic signal audit gate, and Juguang paid amplification via Pugongying." width="1408" height="792" loading="lazy"><figcaption>Test multiple buyer angles with everyday KOCs first, audit organic saves and buyer questions, and boost only proven notes in Juguang.</figcaption></figure>
 
 ## Why should overseas brands run commercial orders through Pugongying?
 

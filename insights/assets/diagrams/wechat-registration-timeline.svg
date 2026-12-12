@@ -1,70 +1,193 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
-  <title id="title">Overseas WeChat Service Account registration and parallel preparation workflow</title>
-  <desc id="desc">Two-track workflow showing four registration stages along the top and three parallel content, menu, and enquiry preparation tasks underneath during Tencent's 7 to 15 working day verification review.</desc>
-  <rect width="960" height="440" fill="#FAF6EE"/>
-  <text x="40" y="42" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#1F7A4C">WECHAT OVERSEAS ONBOARDING · TWO-TRACK PLAN</text>
-  <text x="40" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#182E66">Verification Timeline &amp; Parallel Launch Preparation</text>
-  <text x="40" y="98" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#596171">Tencent’s 7–15 working day clock starts only after complete documents and the USD 99 fee are received.</text>
-  <line x1="40" y1="116" x2="920" y2="116" stroke="#DCDEDB" stroke-width="1"/>
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1408 792" width="1408" height="792" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">WeChat overseas Service Account verification and parallel launch preparation</title>
+  <desc id="svg-desc">Four-stage WeChat overseas verification workflow paired with parallel preparation of Chinese guides, menu mapping, and enquiry handling during Tencent review.</desc>
+  <defs>
+    <style></style>
 
-  <!-- Top Track Label -->
-  <text x="40" y="142" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#182E66">TRACK A · ACCOUNT &amp; TENCENT VERIFICATION</text>
+    <filter id="card-shadow" filterUnits="userSpaceOnUse" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#182E66" flood-opacity="0.06" />
+    </filter>
 
-  <!-- Stage 1 -->
-  <rect x="40" y="156" width="202" height="106" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
-  <text x="56" y="180" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#BD5A3D">01 · ELIGIBILITY</text>
-  <text x="56" y="203" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#182E66">Region &amp; Entity</text>
-  <text x="56" y="225" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">Check country selector;</text>
-  <text x="56" y="243" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">assign admin &amp; contact.</text>
+    <filter id="hero-shadow" filterUnits="userSpaceOnUse" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#182E66" flood-opacity="0.16" />
+    </filter>
 
-  <line x1="242" y1="209" x2="262" y2="209" stroke="#182E66" stroke-width="2"/>
-  <polygon points="260,204 270,209 260,214" fill="#182E66"/>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#BD5A3D" />
+    </marker>
 
-  <!-- Stage 2 -->
-  <rect x="272" y="156" width="202" height="106" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
-  <text x="288" y="180" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#BD5A3D">02 · EVIDENCE PACK</text>
-  <text x="288" y="203" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#182E66">Signed File &amp; IDs</text>
-  <text x="288" y="225" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">Business licence, ID, bill,</text>
-  <text x="288" y="243" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">signed letter &amp; trademark.</text>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#182E66" />
+    </marker>
+  </defs>
 
-  <line x1="474" y1="209" x2="494" y2="209" stroke="#182E66" stroke-width="2"/>
-  <polygon points="492,204 502,209 492,214" fill="#182E66"/>
+  
+  <g id="layer-paper-bg">
+    <rect width="1408" height="792" fill="#FAF6EE" />
+  </g>
 
-  <!-- Stage 3 -->
-  <rect x="504" y="156" width="202" height="106" rx="4" fill="#182E66"/>
-  <text x="520" y="180" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFCE06">03 · USD 99 REVIEW</text>
-  <text x="520" y="203" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#FAF6EE">7–15 Working Days</text>
-  <text x="520" y="225" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#D9DDEB">Keep contact reachable</text>
-  <text x="520" y="243" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#D9DDEB">for reviewer follow-ups.</text>
+  
+  <g id="layer-header">
+    <rect x="64" y="46" width="48" height="4" fill="#BD5A3D" />
+    <text x="64" y="96" font-family="&apos;Newsreader&apos;, Georgia, serif" font-size="38" font-weight="700" fill="#182E66" text-rendering="geometricPrecision" letter-spacing="-0.015em">WeChat Overseas Verification &amp; Parallel Prep</text>
+    <text x="64" y="130" font-family="&apos;DM Sans&apos;, sans-serif" font-size="18" font-weight="400" fill="#3D4659" text-rendering="geometricPrecision">Use Tencent's 7-15 working day review window to prepare your launch journey</text>
+    <line x1="64" y1="154" x2="1344" y2="154" stroke="#D8D0C0" stroke-width="1.5" />
+  </g>
 
-  <line x1="706" y1="209" x2="726" y2="209" stroke="#182E66" stroke-width="2"/>
-  <polygon points="724,204 734,209 724,214" fill="#182E66"/>
+  
+  <g id="layer-connectors">
+    
+    <line x1="364" y1="328" x2="386" y2="328" stroke="#BD5A3D" stroke-width="2" marker-end="url(#arrow-terracotta)" />
+    <line x1="692" y1="328" x2="714" y2="328" stroke="#BD5A3D" stroke-width="2" marker-end="url(#arrow-terracotta)" />
+    <line x1="1020" y1="328" x2="1042" y2="328" stroke="#BD5A3D" stroke-width="2" marker-end="url(#arrow-terracotta)" />
 
-  <!-- Stage 4 -->
-  <rect x="736" y="156" width="184" height="106" rx="4" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
-  <text x="752" y="180" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#1F7A4C">04 · GO LIVE</text>
-  <text x="752" y="203" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#182E66">Phone QR Test</text>
-  <text x="752" y="225" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">Scan, test menu &amp; reply</text>
-  <text x="752" y="243" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">before printing QR codes.</text>
+    
+    <circle cx="868" cy="460" r="3.5" fill="#182E66" />
+    <line x1="868" y1="464" x2="868" y2="510" stroke="#182E66" stroke-width="1.75" stroke-dasharray="4 3" marker-end="url(#arrow-navy)" />
+  </g>
 
-  <!-- Bottom Parallel Swimlane -->
-  <rect x="272" y="290" width="648" height="118" rx="4" fill="#EEE9DC" stroke="#BD5A3D" stroke-width="1.2" stroke-dasharray="5 4"/>
-  <text x="290" y="314" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#BD5A3D">TRACK B · PARALLEL EDITORIAL &amp; JOURNEY PREP (DURING STAGES 02–03)</text>
+  
+  <g id="layer-top-cards">
+    
+    <g id="card-01-region">
+      <rect x="64" y="196" width="296" height="264" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.5" filter="url(#card-shadow)" />
+      
+      <g transform="translate(88, 224)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="24" cy="24" r="22" stroke="#182E66" stroke-width="2" />
+        <ellipse cx="24" cy="24" rx="10" ry="22" stroke="#182E66" stroke-width="1.75" />
+        <line x1="2" y1="24" x2="46" y2="24" stroke="#182E66" stroke-width="1.75" />
+        <path d="M 5.5 13 Q 24 18 42.5 13" stroke="#182E66" stroke-width="1.5" />
+        <path d="M 5.5 35 Q 24 30 42.5 35" stroke="#182E66" stroke-width="1.5" />
+        <circle cx="35" cy="14" r="4.5" fill="#BD5A3D" stroke="#FFFFFF" stroke-width="1.5" />
+      </g>
+      <text x="88" y="322" font-family="&apos;DM Sans&apos;, sans-serif" font-size="20" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">01. Region &amp; Entity</text>
+      <text x="88" y="356" font-family="&apos;DM Sans&apos;, sans-serif" font-size="15.5" font-weight="400" fill="#3D4659" text-rendering="geometricPrecision">
+        <tspan x="88" dy="0">Check country selector &amp;</tspan>
+        <tspan x="88" dy="23">assign admin</tspan>
+      </text>
+    </g>
 
-  <rect x="290" y="328" width="196" height="64" rx="3" fill="#FFFFFF" stroke="#D5CFC0"/>
-  <text x="302" y="351" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#182E66">1. Core Chinese Guides</text>
-  <text x="302" y="372" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Intro, FAQ &amp; bilingual sign-off</text>
+    
+    <g id="card-02-signed-file">
+      <rect x="392" y="196" width="296" height="264" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.5" filter="url(#card-shadow)" />
+      
+      <g transform="translate(416, 222)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 4 2 L 28 2 L 38 12 L 38 46 L 4 46 Z" fill="#FAF6EE" stroke="#182E66" stroke-width="2" />
+        <path d="M 28 2 L 28 12 L 38 12" stroke="#182E66" stroke-width="1.75" />
+        <line x1="11" y1="18" x2="29" y2="18" stroke="#182E66" stroke-width="1.75" />
+        <line x1="11" y1="25" x2="29" y2="25" stroke="#182E66" stroke-width="1.75" />
+        <line x1="11" y1="32" x2="21" y2="32" stroke="#182E66" stroke-width="1.75" />
+        
+        <circle cx="35" cy="36" r="10.5" fill="#FFFFFF" stroke="#BD5A3D" stroke-width="2" />
+        <circle cx="35" cy="36" r="6.5" stroke="#BD5A3D" stroke-width="1.25" stroke-dasharray="2 2" />
+        <path d="M 32 36 L 34.5 38.5 L 38.5 33.5" stroke="#BD5A3D" stroke-width="1.75" />
+      </g>
+      <text x="416" y="322" font-family="&apos;DM Sans&apos;, sans-serif" font-size="20" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">02. Signed File &amp; IDs</text>
+      <text x="416" y="356" font-family="&apos;DM Sans&apos;, sans-serif" font-size="15.5" font-weight="400" fill="#3D4659" text-rendering="geometricPrecision">
+        <tspan x="416" dy="0">Licence, ID, bill &amp; signed</tspan>
+        <tspan x="416" dy="23">letter</tspan>
+      </text>
+    </g>
 
-  <rect x="498" y="328" width="196" height="64" rx="3" fill="#FFFFFF" stroke="#D5CFC0"/>
-  <text x="510" y="351" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#182E66">2. Three-Part Menu Map</text>
-  <text x="510" y="372" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Working mobile destinations</text>
+    
+    <g id="card-03-hero-review">
+      <rect x="720" y="196" width="296" height="264" rx="6" fill="#182E66" filter="url(#hero-shadow)" />
+      
+      <rect x="858" y="218" width="136" height="27" rx="3.5" fill="#FFCE06" />
+      <text x="926" y="236" text-anchor="middle" font-family="&apos;IBM Plex Mono&apos;, monospace" font-size="12" font-weight="600" letter-spacing="0.06em" fill="#182E66" text-rendering="geometricPrecision">USD 99 REVIEW</text>
+      
+      <g transform="translate(744, 222)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="20" y1="2" x2="28" y2="2" stroke="#FFCE06" stroke-width="2.2" />
+        <line x1="24" y1="2" x2="24" y2="7" stroke="#FFCE06" stroke-width="2" />
+        <line x1="39" y1="11" x2="43" y2="7" stroke="#FFCE06" stroke-width="2" />
+        <circle cx="24" cy="27" r="19" stroke="#FAF6EE" stroke-width="2" />
+        <circle cx="24" cy="27" r="14.5" stroke="#FAF6EE" stroke-opacity="0.35" stroke-width="1.25" stroke-dasharray="2.5 2.5" />
+        <path d="M 24 16 L 24 27 L 32 31" stroke="#FFCE06" stroke-width="2.2" />
+        <circle cx="24" cy="27" r="2" fill="#FFCE06" />
+      </g>
+      <text x="744" y="322" font-family="&apos;DM Sans&apos;, sans-serif" font-size="20" font-weight="700" fill="#FAF6EE" text-rendering="geometricPrecision">03. 7-15 Working Days</text>
+      <text x="744" y="356" font-family="&apos;DM Sans&apos;, sans-serif" font-size="15.5" font-weight="400" fill="#DCE3F2" text-rendering="geometricPrecision">
+        <tspan x="744" dy="0">Keep contact reachable</tspan>
+        <tspan x="744" dy="23">for review</tspan>
+      </text>
+    </g>
 
-  <rect x="706" y="328" width="196" height="64" rx="3" fill="#FFFFFF" stroke="#D5CFC0"/>
-  <text x="718" y="351" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#182E66">3. Enquiry Playbook</text>
-  <text x="720" y="372" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Named responder &amp; SLA hours</text>
+    
+    <g id="card-04-qr-test">
+      <rect x="1048" y="196" width="296" height="264" rx="6" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2.5" filter="url(#card-shadow)" />
+      
+      <g transform="translate(1072, 222)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="6" y="2" width="28" height="46" rx="4" fill="#FAF6EE" stroke="#182E66" stroke-width="2" />
+        <line x1="16" y1="6.5" x2="24" y2="6.5" stroke="#182E66" stroke-width="1.5" />
+        <circle cx="20" cy="43" r="1.5" fill="#182E66" />
+        
+        <rect x="12" y="14" width="6" height="6" stroke="#1F7A4C" stroke-width="1.5" />
+        <rect x="22" y="14" width="6" height="6" stroke="#1F7A4C" stroke-width="1.5" />
+        <rect x="12" y="24" width="6" height="6" stroke="#1F7A4C" stroke-width="1.5" />
+        <rect x="23" y="25" width="4" height="4" fill="#1F7A4C" />
+        <line x1="9" y1="22" x2="31" y2="22" stroke="#BD5A3D" stroke-width="1.5" />
+      </g>
+      <text x="1072" y="322" font-family="&apos;DM Sans&apos;, sans-serif" font-size="20" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">04. Phone QR Test</text>
+      <text x="1072" y="356" font-family="&apos;DM Sans&apos;, sans-serif" font-size="15.5" font-weight="400" fill="#3D4659" text-rendering="geometricPrecision">
+        <tspan x="1072" dy="0">Scan, test menu &amp; reply</tspan>
+        <tspan x="1072" dy="23">before launch</tspan>
+      </text>
+    </g>
+  </g>
 
-  <text x="40" y="346" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#182E66">Avoid empty-account</text>
-  <text x="40" y="364" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#182E66">launches:</text>
-  <text x="40" y="384" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Prepare followers’ first</text>
-  <text x="40" y="400" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">task while Tencent reviews.</text>
+  
+  <g id="layer-parallel-prep">
+    <rect x="392" y="516" width="952" height="212" rx="8" fill="#EEE9DC" stroke="#8E8676" stroke-width="1.75" stroke-dasharray="7 5" />
+
+    
+    <rect x="416" y="503" width="256" height="26" rx="4" fill="#BD5A3D" />
+    <text x="544" y="520" text-anchor="middle" font-family="&apos;IBM Plex Mono&apos;, monospace" font-size="12" font-weight="600" letter-spacing="0.06em" fill="#FAF6EE" text-rendering="geometricPrecision">PARALLEL PREP DURING REVIEW</text>
+
+    
+    <g id="prep-card-1">
+      <rect x="416" y="552" width="286" height="148" rx="5" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.5" filter="url(#card-shadow)" />
+      
+      <g transform="translate(438, 574)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 2 4 Q 11 1 18 5 L 18 31 Q 11 27 2 30 Z" fill="#FAF6EE" stroke="#182E66" stroke-width="1.75" />
+        <path d="M 34 4 Q 25 1 18 5 L 18 31 Q 25 27 34 30 Z" fill="#FAF6EE" stroke="#182E66" stroke-width="1.75" />
+        <line x1="6" y1="12" x2="14" y2="12" stroke="#BD5A3D" stroke-width="1.5" />
+        <line x1="6" y1="18" x2="14" y2="18" stroke="#182E66" stroke-width="1.25" />
+        <line x1="22" y1="12" x2="30" y2="12" stroke="#182E66" stroke-width="1.25" />
+        <line x1="22" y1="18" x2="30" y2="18" stroke="#182E66" stroke-width="1.25" />
+      </g>
+      <text x="438" y="646" font-family="&apos;DM Sans&apos;, sans-serif" font-size="18.5" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">1. Core Chinese Guides</text>
+      <rect x="438" y="662" width="36" height="3" fill="#BD5A3D" />
+    </g>
+
+    
+    <g id="prep-card-2">
+      <rect x="725" y="552" width="286" height="148" rx="5" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.5" filter="url(#card-shadow)" />
+      
+      <g transform="translate(747, 574)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="1" y="2" width="34" height="28" rx="3" fill="#FAF6EE" stroke="#182E66" stroke-width="1.75" />
+        <line x1="12" y1="18" x2="12" y2="30" stroke="#182E66" stroke-width="1.5" />
+        <line x1="24" y1="18" x2="24" y2="30" stroke="#182E66" stroke-width="1.5" />
+        <line x1="1" y1="18" x2="35" y2="18" stroke="#182E66" stroke-width="1.5" />
+        <rect x="5" y="22" width="4" height="4" fill="#1F7A4C" />
+        <rect x="16" y="22" width="4" height="4" fill="#BD5A3D" />
+        <rect x="27" y="22" width="4" height="4" fill="#182E66" />
+      </g>
+      <text x="747" y="646" font-family="&apos;DM Sans&apos;, sans-serif" font-size="18.5" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">2. Three-Part Menu Map</text>
+      <rect x="747" y="662" width="36" height="3" fill="#1F7A4C" />
+    </g>
+
+    
+    <g id="prep-card-3">
+      <rect x="1034" y="552" width="286" height="148" rx="5" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.5" filter="url(#card-shadow)" />
+      
+      <g transform="translate(1056, 574)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="15" cy="11" r="6" fill="#FAF6EE" stroke="#182E66" stroke-width="1.75" />
+        <path d="M 4 29 C 4 22 26 22 26 29" fill="#FAF6EE" stroke="#182E66" stroke-width="1.75" />
+        <circle cx="31" cy="21" r="8" fill="#FFCE06" stroke="#182E66" stroke-width="1.5" />
+        <path d="M 31 17 L 31 21 L 34 23" stroke="#182E66" stroke-width="1.5" />
+      </g>
+      <text x="1056" y="646" font-family="&apos;DM Sans&apos;, sans-serif" font-size="18.5" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">3. Enquiry SLA &amp; Owner</text>
+      <rect x="1056" y="662" width="36" height="3" fill="#FFCE06" />
+    </g>
+  </g>
 </svg>

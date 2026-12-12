@@ -1,59 +1,303 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
-  <title id="title">Anatomy of a booking-ready Rednote travel note for hotels and experiences</title>
-  <desc id="desc">Left side shows a mobile 3:4 Rednote note cover with a concrete traveler question, real activity visual, and price-duration anchor; right side shows the four practical decision blocks required in the caption and enquiry tracking.</desc>
-  <rect width="960" height="460" fill="#FAF6EE"/>
-  <text x="40" y="42" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#BD5A3D">HOSPITALITY CONTENT BLUEPRINT · CONCEPT ANATOMY</text>
-  <text x="40" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#182E66">Anatomy of a Booking-Ready Rednote Travel Note</text>
-  <text x="40" y="98" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#596171">Lead with the exact logistical question holding up a guest’s decision, then verify every practical condition below.</text>
-  <line x1="40" y1="116" x2="920" y2="116" stroke="#DCDEDB" stroke-width="1"/>
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Anatomy of a booking-ready Rednote travel note</title>
+  <desc id="svg-desc">Mobile 3:4 Rednote note cover paired with four booking decision blocks: timing and transit, collection and shipping, clear local pricing, and three-part enquiry tracking.</desc>
+  <defs>
+    <style>.font-serif {
+        font-family: 'Playfair Display', Georgia, serif;
+      }
+      .font-sans {
+        font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+    </style>
 
-  <!-- Left: Mobile Cover Mockup -->
-  <rect x="40" y="138" width="268" height="292" rx="10" fill="#182E66"/>
-  <rect x="54" y="154" width="240" height="260" rx="6" fill="#FFFFFF"/>
-  <rect x="54" y="154" width="240" height="122" rx="6" fill="#DCE7EE"/>
-  <!-- Stylized ceramic tile motif -->
-  <rect x="134" y="172" width="80" height="80" rx="4" fill="#FAF6EE" stroke="#182E66" stroke-width="2"/>
-  <circle cx="174" cy="212" r="24" fill="none" stroke="#4391D4" stroke-width="3"/>
-  <circle cx="174" cy="212" r="8" fill="#BD5A3D"/>
-  <rect x="68" y="166" width="88" height="20" rx="2" fill="#FFCE06"/>
-  <text x="75" y="180" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#150D13">3:4 FEED COVER</text>
+    
+    <filter id="card-shadow" filterUnits="userSpaceOnUse" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#182E66" flood-opacity="0.08" />
+    </filter>
 
-  <text x="68" y="302" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1" fill="#BD5A3D">LISBON HOTEL WORKSHOP</text>
-  <text x="68" y="326" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#182E66">Paint a tile today—</text>
-  <text x="68" y="347" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#182E66">can it fly tomorrow?</text>
-  <rect x="68" y="364" width="212" height="34" rx="3" fill="#F2EDE1"/>
-  <text x="78" y="385" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1D2941">2 hrs · Local fee · Kiln &amp; pickup rules</text>
+    
+    <filter id="phone-shadow" filterUnits="userSpaceOnUse" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#182E66" flood-opacity="0.14" />
+    </filter>
 
-  <!-- Connector arrows -->
-  <line x1="308" y1="215" x2="352" y2="215" stroke="#BD5A3D" stroke-width="1.8" stroke-dasharray="4 3"/>
-  <line x1="308" y1="340" x2="352" y2="340" stroke="#BD5A3D" stroke-width="1.8" stroke-dasharray="4 3"/>
+    
+    <clipPath id="phone-screen-clip">
+      <rect x="100" y="276" width="360" height="496" rx="18" />
+    </clipPath>
 
-  <!-- Right: 4 Caption & Tracking Blocks -->
-  <rect x="358" y="138" width="270" height="136" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
-  <text x="376" y="164" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#BD5A3D">01 · TIMING &amp; TRANSIT FIT</text>
-  <text x="376" y="187" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#182E66">Fits Checkout &amp; Departure</text>
-  <text x="376" y="212" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">State session start/end hours, luggage</text>
-  <text x="376" y="230" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">storage at front desk, and exact walk</text>
-  <text x="376" y="248" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">or taxi minutes back to the hotel.</text>
+    <clipPath id="card-04-clip">
+      <rect x="1078" y="548" width="438" height="266" rx="14" />
+    </clipPath>
+  </defs>
 
-  <rect x="648" y="138" width="272" height="136" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
-  <text x="666" y="164" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#BD5A3D">02 · COLLECTION &amp; SHIPPING</text>
-  <text x="666" y="187" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#182E66">Settle the Deciding Blocker</text>
-  <text x="666" y="212" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">Explain kiln turnaround up front (e.g.,</text>
-  <text x="666" y="230" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">48-hour firing, pickup-only vs international</text>
-  <text x="666" y="248" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">shipping) before the guest picks a date.</text>
+  
+  <g id="bg-paper">
+    <rect x="0" y="0" width="1600" height="900" fill="#FAF6EE" />
+    
+    <line x1="84" y1="44" x2="1516" y2="44" stroke="#E4DAC6" stroke-width="1" />
+    <rect x="84" y="42" width="64" height="4" fill="#BD5A3D" />
+    <line x1="84" y1="854" x2="1516" y2="854" stroke="#E4DAC6" stroke-width="1" />
+  </g>
 
-  <rect x="358" y="294" width="270" height="136" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
-  <text x="376" y="320" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#BD5A3D">03 · ALL-IN PRICE &amp; LANGUAGE</text>
-  <text x="376" y="343" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#182E66">Clear Price &amp; Street Sign</text>
-  <text x="376" y="368" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">List local-currency fee, date verified,</text>
-  <text x="376" y="386" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">instructor language, and local-alphabet</text>
-  <text x="376" y="404" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">venue name matching the street sign.</text>
+  
+  <g id="header-typography">
+    <text x="84" y="114" class="font-serif" font-size="45" font-weight="700" fill="#182E66" letter-spacing="-0.01em" text-rendering="geometricPrecision">Anatomy of a Booking-Ready Rednote Travel Note</text>
+    <text x="84" y="156" class="font-sans" font-size="21" font-weight="400" fill="#3D4C6E" text-rendering="geometricPrecision">Pair a single-question mobile cover with four practical details travellers check</text>
+  </g>
 
-  <rect x="648" y="294" width="272" height="136" rx="4" fill="#182E66"/>
-  <text x="666" y="320" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFCE06">04 · ENQUIRY &amp; ATTRIBUTION</text>
-  <text x="666" y="343" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#FAF6EE">Three Separate Counts</text>
-  <text x="666" y="368" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#D9DDEB">1. Note saves &amp; comment questions</text>
-  <text x="666" y="386" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#D9DDEB">2. Date/group enquiries mentioning post</text>
-  <text x="666" y="404" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#D9DDEB">3. Confirmed bookings (logged separately)</text>
+  
+  <g id="callout-connectors" fill="none">
+    
+    <line x1="476" y1="527" x2="534" y2="527" stroke="#182E66" stroke-width="2" stroke-dasharray="6 5" />
+    
+    <line x1="534" y1="373" x2="534" y2="681" stroke="#182E66" stroke-width="2" stroke-dasharray="6 5" />
+    
+    <line x1="534" y1="373" x2="592" y2="373" stroke="#182E66" stroke-width="2" stroke-dasharray="6 5" />
+    
+    <line x1="534" y1="681" x2="592" y2="681" stroke="#182E66" stroke-width="2" stroke-dasharray="6 5" />
+    
+    <line x1="1030" y1="373" x2="1078" y2="373" stroke="#182E66" stroke-width="2" stroke-dasharray="6 5" />
+    
+    <line x1="1030" y1="681" x2="1078" y2="681" stroke="#182E66" stroke-width="2" stroke-dasharray="6 5" />
+
+    
+    <circle cx="476" cy="527" r="4.5" fill="#BD5A3D" />
+    <circle cx="534" cy="527" r="3.5" fill="#182E66" />
+    <circle cx="592" cy="373" r="4" fill="#182E66" />
+    <circle cx="592" cy="681" r="4" fill="#182E66" />
+    <circle cx="1078" cy="373" r="4" fill="#182E66" />
+    <circle cx="1078" cy="681" r="4" fill="#182E66" />
+  </g>
+
+  
+  <g id="smartphone-card">
+    
+    <rect x="84" y="240" width="392" height="574" rx="28" fill="#182E66" filter="url(#phone-shadow)" />
+    
+    <rect x="248" y="256" width="64" height="5" rx="2.5" fill="#324D91" />
+
+    
+    <g clip-path="url(#phone-screen-clip)">
+      <rect x="100" y="276" width="360" height="496" fill="#FFFFFF" />
+
+      
+      <rect x="124" y="300" width="144" height="30" rx="15" fill="#FFCE06" />
+      <text x="196" y="320" text-anchor="middle" class="font-sans" font-size="12.5" font-weight="700" fill="#182E66" letter-spacing="0.06em" text-rendering="geometricPrecision">3:4 FEED COVER</text>
+
+      
+      <rect x="124" y="346" width="312" height="232" rx="12" fill="#FAF6EE" stroke="#E8DFCF" stroke-width="1" />
+
+      
+      <g id="azulejo-tile-illustration" transform="translate(274, 462)">
+        
+        <rect x="-82" y="-82" width="164" height="164" rx="6" fill="#FFFFFF" stroke="#182E66" stroke-width="2.5" />
+        
+        <rect x="-72" y="-72" width="144" height="144" fill="none" stroke="#4391D4" stroke-width="1.5" />
+
+        
+        <circle cx="0" cy="0" r="10" fill="#182E66" />
+        <circle cx="0" cy="0" r="4.5" fill="#FFFFFF" />
+
+        
+        <path d="M 0,-14 C 10,-26 10,-42 0,-50 C -10,-42 -10,-26 0,-14 Z" fill="#4391D4" />
+        <path d="M 0,14 C 10,26 10,42 0,50 C -10,42 -10,26 0,14 Z" fill="#4391D4" />
+        <path d="M -14,0 C -26,-10 -42,-10 -50,0 C -42,10 -26,10 -14,0 Z" fill="#4391D4" />
+        <path d="M 14,0 C 26,-10 42,-10 50,0 C 42,10 26,10 14,0 Z" fill="#4391D4" />
+
+        
+        <path d="M 10,-10 C 24,-14 34,-24 38,-38 C 24,-34 14,-24 10,-10 Z" fill="#4391D4" />
+        <path d="M -10,-10 C -24,-14 -34,-24 -38,-38 C -24,-34 -14,-24 -10,-10 Z" fill="#4391D4" />
+        <path d="M 10,10 C 24,14 34,24 38,38 C 24,34 14,24 10,10 Z" fill="#4391D4" />
+        <path d="M -10,10 C -24,14 -34,24 -38,38 C -24,34 -14,24 -10,10 Z" fill="#4391D4" />
+
+        
+        <path d="M -72,-72 L -46,-72 C -46,-58 -58,-46 -72,-46 Z" fill="#182E66" />
+        <path d="M 72,-72 L 46,-72 C 46,-58 58,-46 72,-46 Z" fill="#182E66" />
+        <path d="M -72,72 L -46,72 C -46,58 -58,46 -72,46 Z" fill="#182E66" />
+        <path d="M 72,72 L 46,72 C 46,58 58,46 72,46 Z" fill="#182E66" />
+
+        
+        <circle cx="-63" cy="-63" r="3" fill="#FAF6EE" />
+        <circle cx="63" cy="-63" r="3" fill="#FAF6EE" />
+        <circle cx="-63" cy="63" r="3" fill="#FAF6EE" />
+        <circle cx="63" cy="63" r="3" fill="#FAF6EE" />
+
+        
+        <polygon points="0,-66 5,-58 0,-52 -5,-58" fill="#182E66" />
+        <polygon points="0,66 5,58 0,52 -5,58" fill="#182E66" />
+        <polygon points="-66,0 -58,5 -52,0 -58,-5" fill="#182E66" />
+        <polygon points="66,0 58,5 52,0 58,-5" fill="#182E66" />
+
+        
+        <g transform="translate(56, 36) rotate(36)">
+          
+          <path d="M -5,-78 C -5,-83 5,-83 5,-78 L 6,-8 L -6,-8 Z" fill="#BD5A3D" stroke="#182E66" stroke-width="2.2" stroke-linejoin="round" />
+          
+          <rect x="-6" y="-8" width="12" height="16" fill="#FFCE06" stroke="#182E66" stroke-width="2.2" stroke-linejoin="round" />
+          
+          <path d="M -6,8 C -8,22 -5,32 0,40 C 5,32 8,22 6,8 Z" fill="#4391D4" stroke="#182E66" stroke-width="2.2" stroke-linejoin="round" />
+          
+          <path d="M -2,26 C -1,31 0,34 0,37 C 2,33 3,29 2,26 Z" fill="#182E66" />
+        </g>
+      </g>
+
+      
+      <text x="124" y="618" class="font-serif" font-size="24.5" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">Paint a tile today—can</text>
+      <text x="124" y="650" class="font-serif" font-size="24.5" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">it fly tomorrow?</text>
+
+      
+      <rect x="100" y="692" width="360" height="80" fill="#EDF3FA" />
+      <line x1="100" y1="692" x2="460" y2="692" stroke="#D5E2F0" stroke-width="1" />
+      <text x="280" y="738" text-anchor="middle" class="font-sans" font-size="16" font-weight="600" fill="#182E66" text-rendering="geometricPrecision">2 hrs · Local fee · Kiln rules</text>
+    </g>
+
+    
+    <rect x="236" y="790" width="88" height="4.5" rx="2.25" fill="#324D91" />
+  </g>
+
+  
+  <g id="grid-cards">
+
+    
+    <g id="card-01">
+      <rect x="592" y="240" width="438" height="266" rx="14" fill="#FFFFFF" stroke="#E4DAC6" stroke-width="1.2" filter="url(#card-shadow)" />
+
+      
+      <g transform="translate(811, 326)">
+        
+        <circle cx="-18" cy="-8" r="38" fill="#BD5A3D" stroke="#182E66" stroke-width="2.5" />
+        <circle cx="-18" cy="-8" r="29" fill="#FFFFFF" stroke="#182E66" stroke-width="2" />
+        
+        <line x1="-18" y1="-32" x2="-18" y2="-28" stroke="#182E66" stroke-width="2" stroke-linecap="round" />
+        <line x1="-18" y1="12" x2="-18" y2="16" stroke="#182E66" stroke-width="2" stroke-linecap="round" />
+        <line x1="-42" y1="-8" x2="-38" y2="-8" stroke="#182E66" stroke-width="2" stroke-linecap="round" />
+        <line x1="2" y1="-8" x2="6" y2="-8" stroke="#182E66" stroke-width="2" stroke-linecap="round" />
+        
+        <line x1="-18" y1="-8" x2="-18" y2="-23" stroke="#182E66" stroke-width="2.5" stroke-linecap="round" />
+        <line x1="-18" y1="-8" x2="-7" y2="1" stroke="#BD5A3D" stroke-width="2.5" stroke-linecap="round" />
+        <circle cx="-18" cy="-8" r="3" fill="#182E66" />
+
+        
+        <path d="M 10,-6 L 10,-14 C 10,-16 12,-18 14,-18 L 28,-18 C 30,-18 32,-16 32,-14 L 32,-6" fill="none" stroke="#182E66" stroke-width="2.5" />
+        <rect x="-4" y="-6" width="50" height="38" rx="6" fill="#4391D4" stroke="#182E66" stroke-width="2.5" />
+        
+        <line x1="9" y1="-6" x2="9" y2="32" stroke="#182E66" stroke-width="2.2" />
+        <line x1="33" y1="-6" x2="33" y2="32" stroke="#182E66" stroke-width="2.2" />
+        <rect x="6" y="9" width="6" height="6" rx="1" fill="#FFCE06" stroke="#182E66" stroke-width="1.5" />
+        <rect x="30" y="9" width="6" height="6" rx="1" fill="#FFCE06" stroke="#182E66" stroke-width="1.5" />
+      </g>
+
+      
+      <text x="811" y="422" text-anchor="middle" class="font-sans" font-size="22" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">
+        <tspan fill="#BD5A3D">01.</tspan> Timing &amp; Transit
+      </text>
+      <text x="811" y="456" text-anchor="middle" class="font-sans" font-size="16" font-weight="400" fill="#4A5568" text-rendering="geometricPrecision">Start/end hours, luggage storage &amp; walk back</text>
+    </g>
+
+    
+    <g id="card-02">
+      <rect x="1078" y="240" width="438" height="266" rx="14" fill="#FFFFFF" stroke="#E4DAC6" stroke-width="1.2" filter="url(#card-shadow)" />
+
+      
+      <g transform="translate(1297, 326)">
+        
+        <rect x="-26" y="-44" width="16" height="14" fill="#CBD5E1" stroke="#182E66" stroke-width="2.5" stroke-linejoin="round" />
+        
+        <path d="M -52,22 L -52,-4 C -52,-22 -36,-32 -18,-32 C 0,-32 16,-22 16,-4 L 16,22 Z" fill="#E2E8F0" stroke="#182E66" stroke-width="2.5" stroke-linejoin="round" />
+        
+        <rect x="-56" y="22" width="76" height="9" rx="2" fill="#94A3B8" stroke="#182E66" stroke-width="2.2" />
+        
+        <path d="M -36,22 L -36,2 C -36,-10 -27,-17 -18,-17 C -9,-17 0,-10 0,2 L 0,22 Z" fill="#182E66" />
+        
+        <path d="M -18,-7 C -12,1 -10,10 -14,18 C -16,20 -20,20 -22,18 C -26,10 -24,1 -18,-7 Z" fill="#BD5A3D" />
+        <path d="M -18,2 C -14,7 -13,13 -16,18 C -17,19 -19,19 -20,18 C -23,13 -22,7 -18,2 Z" fill="#FFCE06" />
+
+        
+        <g transform="translate(28, 12)">
+          
+          <polygon points="0,-24 26,-11 0,2 -26,-11" fill="#FFE066" stroke="#182E66" stroke-width="2.2" stroke-linejoin="round" />
+          <polygon points="-26,-11 0,2 0,28 -26,15" fill="#FFCE06" stroke="#182E66" stroke-width="2.2" stroke-linejoin="round" />
+          <polygon points="0,2 26,-11 26,15 0,28" fill="#E6B800" stroke="#182E66" stroke-width="2.2" stroke-linejoin="round" />
+          
+          <line x1="-13" y1="-17.5" x2="13" y2="-4.5" stroke="#182E66" stroke-width="2" />
+          <line x1="13" y1="-4.5" x2="13" y2="8" stroke="#182E66" stroke-width="2" />
+        </g>
+      </g>
+
+      
+      <text x="1297" y="422" text-anchor="middle" class="font-sans" font-size="22" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">
+        <tspan fill="#BD5A3D">02.</tspan> Collection &amp; Shipping
+      </text>
+      <text x="1297" y="456" text-anchor="middle" class="font-sans" font-size="16" font-weight="400" fill="#4A5568" text-rendering="geometricPrecision">State 48-hr firing or shipping rules upfront</text>
+    </g>
+
+    
+    <g id="card-03">
+      <rect x="592" y="548" width="438" height="266" rx="14" fill="#FFFFFF" stroke="#E4DAC6" stroke-width="1.2" filter="url(#card-shadow)" />
+
+      
+      <g transform="translate(811, 634)">
+        
+        <g transform="translate(-26, 4) rotate(-38)">
+          <path d="M -28,-16 L 14,-16 L 28,0 L 14,16 L -28,16 Z" fill="#FFCE06" stroke="#182E66" stroke-width="2.5" stroke-linejoin="round" />
+          <circle cx="15" cy="0" r="4" fill="#FFFFFF" stroke="#182E66" stroke-width="2" />
+          <text x="-7" y="6" text-anchor="middle" class="font-sans" font-size="18" font-weight="700" fill="#182E66">€</text>
+        </g>
+
+        
+        <g transform="translate(26, 0)">
+          <rect x="-3" y="-38" width="6" height="74" rx="2" fill="#CBD5E1" stroke="#182E66" stroke-width="2.2" />
+          
+          <polygon points="-14,-30 28,-30 37,-21 28,-12 -14,-12" fill="#BD5A3D" stroke="#182E66" stroke-width="2.2" stroke-linejoin="round" />
+          
+          <polygon points="16,-6 -26,-6 -35,3 -26,12 16,12" fill="#4391D4" stroke="#182E66" stroke-width="2.2" stroke-linejoin="round" />
+        </g>
+      </g>
+
+      
+      <text x="811" y="730" text-anchor="middle" class="font-sans" font-size="22" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">
+        <tspan fill="#BD5A3D">03.</tspan> Clear Price &amp; Sign
+      </text>
+      <text x="811" y="764" text-anchor="middle" class="font-sans" font-size="16" font-weight="400" fill="#4A5568" text-rendering="geometricPrecision">Local-currency fee &amp; local street spelling</text>
+    </g>
+
+    
+    <g id="card-04">
+      <rect x="1078" y="548" width="438" height="266" rx="14" fill="#182E66" filter="url(#card-shadow)" />
+      
+      <g clip-path="url(#card-04-clip)">
+        <rect x="1078" y="548" width="438" height="8" fill="#FFCE06" />
+      </g>
+
+      
+      <g transform="translate(1297, 634)">
+        
+        <path d="M -28,-36 L 16,-36 L 28,-24 L 28,36 L -28,36 Z" fill="#FAF6EE" stroke="#FFFFFF" stroke-width="1" />
+        
+        <polygon points="16,-36 16,-24 28,-24" fill="#CBD5E1" />
+
+        
+        <rect x="-18" y="-20" width="12" height="12" rx="2" fill="none" stroke="#182E66" stroke-width="2" />
+        <polyline points="-16,-14 -12,-10 -5,-19" fill="none" stroke="#BD5A3D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+        <line x1="1" y1="-14" x2="18" y2="-14" stroke="#182E66" stroke-width="2.5" stroke-linecap="round" />
+
+        
+        <rect x="-18" y="-2" width="12" height="12" rx="2" fill="none" stroke="#182E66" stroke-width="2" />
+        <polyline points="-16,4 -12,8 -5,-1" fill="none" stroke="#FFCE06" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+        <line x1="1" y1="4" x2="18" y2="4" stroke="#4391D4" stroke-width="2.5" stroke-linecap="round" />
+
+        
+        <rect x="-18" y="16" width="12" height="12" rx="2" fill="none" stroke="#182E66" stroke-width="2" />
+        <polyline points="-16,22 -12,26 -5,17" fill="none" stroke="#4391D4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+        <line x1="1" y1="22" x2="18" y2="22" stroke="#182E66" stroke-width="2.5" stroke-linecap="round" />
+      </g>
+
+      
+      <text x="1297" y="730" text-anchor="middle" class="font-sans" font-size="22" font-weight="700" fill="#FFFFFF" text-rendering="geometricPrecision">
+        <tspan fill="#FFCE06">04.</tspan> Three Separate Counts
+      </text>
+      <text x="1297" y="764" text-anchor="middle" class="font-sans" font-size="15.5" font-weight="500" fill="#DCE6F7" text-rendering="geometricPrecision">1. Note saves  ·  2. Date enquiries  ·  3. Bookings</text>
+    </g>
+
+  </g>
 </svg>

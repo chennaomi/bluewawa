@@ -1,52 +1,182 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
-  <title id="title">Decision tree for choosing a WeChat Service Account, mobile H5 page, or Mini Program</title>
-  <desc id="desc">Three-branch decision chart asking what the customer must finish inside WeChat: reading guides and messaging staff leads to a Service Account; submitting a campaign or enquiry form adds a lightweight H5 page; live inventory booking, check-in, or loyalty sync justifies a Mini Program.</desc>
-  <rect width="960" height="460" fill="#FAF6EE"/>
-  <text x="40" y="42" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#1F7A4C">WECHAT ARCHITECTURE · RIGHT-SIZING YOUR BUILD</text>
-  <text x="40" y="74" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#182E66">Service Account, Mobile H5 or Mini Program?</text>
-  <text x="40" y="98" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#596171">Fund custom software only when a live, repeatable customer transaction cannot be completed cleanly with lighter tools.</text>
-  <line x1="40" y1="116" x2="920" y2="116" stroke="#DCDEDB" stroke-width="1"/>
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1376 768" width="1376" height="768" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Choosing between a WeChat Service Account, mobile H5 page, or Mini Program</title>
+  <desc id="svg-desc">Three-option decision tree comparing Service Account only, Service Account plus mobile H5, and Service Account plus Mini Program.</desc>
+  <defs>
+    <style></style>
 
-  <!-- Root Question Pill -->
-  <rect x="230" y="132" width="500" height="44" rx="22" fill="#182E66"/>
-  <text x="480" y="159" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFCE06">What must the customer actually finish inside WeChat?</text>
+    <clipPath id="clip-card-left">
+      <rect x="72" y="344" width="384" height="360" rx="14" ry="14" />
+    </clipPath>
+    <clipPath id="clip-card-right">
+      <rect x="920" y="344" width="384" height="360" rx="14" ry="14" />
+    </clipPath>
 
-  <!-- Branch Lines -->
-  <path d="M480 176 V198 M178 198 H782 M178 198 V218 M480 198 V218 M782 198 V218" fill="none" stroke="#182E66" stroke-width="2"/>
-  <polygon points="173,216 178,226 183,216" fill="#182E66"/>
-  <polygon points="475,216 480,226 485,216" fill="#182E66"/>
-  <polygon points="777,216 782,226 787,216" fill="#182E66"/>
+    <filter id="card-shadow" filterUnits="userSpaceOnUse" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#182E66" flood-opacity="0.06" />
+    </filter>
 
-  <!-- Option 1: Service Account -->
-  <rect x="40" y="228" width="276" height="202" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
-  <rect x="40" y="228" width="276" height="6" fill="#1F7A4C"/>
-  <text x="58" y="256" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#1F7A4C">OPTION A · LEANEST START</text>
-  <text x="58" y="282" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#182E66">Service Account Only</text>
-  <text x="58" y="306" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1D2941">Task: Read guides &amp; message staff</text>
-  <text x="58" y="330" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• Chinese decision guides &amp; FAQ</text>
-  <text x="58" y="350" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• 3-button custom menu navigation</text>
-  <text x="58" y="370" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• Staff reply workflow (no custom dev)</text>
-  <text x="58" y="406" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#182E66">Fit: B2B, concierge Q&amp;A, first launch</text>
+    <g id="headline-group" transform="translate(0, 0)">
+      <text x="72" y="90" font-family="&apos;Libre Baskerville&apos;, Georgia, serif" font-size="38" font-weight="700" fill="#182E66" letter-spacing="-0.4" text-rendering="geometricPrecision">Service Account, Mobile H5 or Mini Program?</text>
+      <text x="72" y="128" font-family="&apos;Inter&apos;, -apple-system, sans-serif" font-size="20" font-weight="400" fill="#2D3E63" text-rendering="geometricPrecision">Fund custom software only when a live, repeatable task requires it inside WeChat</text>
+    </g>
+  </defs>
 
-  <!-- Option 2: Service Account + H5 -->
-  <rect x="342" y="228" width="276" height="202" rx="4" fill="#FFFFFF" stroke="#BD5A3D" stroke-width="1.8"/>
-  <rect x="342" y="228" width="276" height="6" fill="#BD5A3D"/>
-  <text x="360" y="256" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#BD5A3D">OPTION B · PRACTICAL MIDDLE TIER</text>
-  <text x="360" y="282" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#182E66">Service Account + H5</text>
-  <text x="360" y="306" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1D2941">Task: Submit structured lead / RSVP</text>
-  <text x="360" y="330" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• Mobile web page opened from menu</text>
-  <text x="360" y="350" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• Captures dates, specs or trade leads</text>
-  <text x="360" y="370" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• Test existing booking URL here first</text>
-  <text x="360" y="406" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#BD5A3D">Fit: Trade shows, campaigns, enquiries</text>
+  
+  <g id="layer-paper-bg">
+    <rect width="1408" height="792" fill="#FAF6EE" />
+  </g>
 
-  <!-- Option 3: Service Account + Mini Program -->
-  <rect x="644" y="228" width="276" height="202" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
-  <rect x="644" y="228" width="276" height="6" fill="#182E66"/>
-  <text x="662" y="256" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#182E66">OPTION C · FULL APP INTEGRATION</text>
-  <text x="662" y="282" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#182E66">Account + Mini Program</text>
-  <text x="662" y="306" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1D2941">Task: Live self-service transaction</text>
-  <text x="662" y="330" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• Real-time seat / inventory sync</text>
-  <text x="662" y="350" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• Timed QR pass scan or loyalty points</text>
-  <text x="662" y="370" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#596171">• Requires ongoing hosting &amp; QA</text>
-  <text x="662" y="406" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#182E66">Fit: High-volume booking, retail, pay</text>
+  
+  <g id="layer-header">
+    <use href="#headline-group" />
+    <line x1="72" y1="152" x2="1304" y2="152" stroke="#DFD7C8" stroke-width="1.2" />
+  </g>
+
+  
+  <g id="layer-decision-tree">
+    
+    <g fill="none" stroke="#182E66" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      
+      <line x1="688" y1="242" x2="688" y2="332" />
+      
+      <path d="M 688 266 Q 688 282 672 282 L 280 282 Q 264 282 264 298 L 264 332" />
+      
+      <path d="M 688 266 Q 688 282 704 282 L 1096 282 Q 1112 282 1112 298 L 1112 332" />
+      
+      <polyline points="256,324 264,334 272,324" />
+      <polyline points="680,324 688,334 696,324" />
+      <polyline points="1104,324 1112,334 1120,324" />
+    </g>
+
+    
+    <rect x="338" y="182" width="700" height="60" rx="30" ry="30" fill="#182E66" filter="url(#card-shadow)" />
+    <text x="688" y="219" font-family="&apos;Inter&apos;, -apple-system, sans-serif" font-size="20.5" font-weight="700" fill="#FFCE06" text-anchor="middle" text-rendering="geometricPrecision">What must the customer actually finish inside WeChat?</text>
+  </g>
+
+  
+  <g id="card-left">
+    <rect x="72" y="344" width="384" height="360" rx="14" ry="14" fill="#FFFDF8" filter="url(#card-shadow)" />
+    <g clip-path="url(#clip-card-left)">
+      <rect x="72" y="344" width="384" height="14" fill="#1F7A4C" />
+    </g>
+    <rect x="72" y="344" width="384" height="360" rx="14" ry="14" fill="none" stroke="#1F7A4C" stroke-width="2" />
+
+    
+    <g id="icon-left" transform="translate(264, 424)">
+      
+      <path d="M -56 -28 L -10 -28 Q -2 -28 -2 -20 L -2 4 Q -2 12 -10 12 L -34 12 L -46 22 L -46 12 L -56 12 Q -64 12 -64 4 L -64 -20 Q -64 -28 -56 -28 Z" fill="#EDF6F1" stroke="#182E66" stroke-width="2.4" stroke-linejoin="round" />
+      <circle cx="-46" cy="-8" r="3" fill="#1F7A4C" />
+      <circle cx="-33" cy="-8" r="3" fill="#1F7A4C" />
+      <circle cx="-20" cy="-8" r="3" fill="#1F7A4C" />
+
+      
+      <rect x="2" y="-16" width="54" height="66" rx="4" fill="#FFFFFF" stroke="#182E66" stroke-width="2.4" />
+      <rect x="2" y="-16" width="12" height="66" rx="2" fill="#1F7A4C" />
+      <line x1="14" y1="-16" x2="14" y2="50" stroke="#182E66" stroke-width="2" />
+      
+      <rect x="21" y="-6" width="27" height="7" rx="1.5" fill="#1F7A4C" />
+      <line x1="21" y1="12" x2="47" y2="12" stroke="#182E66" stroke-width="2.2" stroke-linecap="round" />
+      <line x1="21" y1="22" x2="43" y2="22" stroke="#182E66" stroke-width="2.2" stroke-linecap="round" />
+      <line x1="21" y1="32" x2="47" y2="32" stroke="#182E66" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="44" cy="41" r="3.5" fill="#FFCE06" stroke="#182E66" stroke-width="1.5" />
+    </g>
+
+    
+    <text x="104" y="514" font-family="&apos;Inter&apos;, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#1F7A4C" letter-spacing="0.6" text-rendering="geometricPrecision">OPTION A · LEANEST START</text>
+    <text x="104" y="546" font-family="&apos;Libre Baskerville&apos;, Georgia, serif" font-size="22" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">Service Account Only</text>
+    <line x1="104" y1="566" x2="424" y2="566" stroke="#E5DEC9" stroke-width="1.2" />
+    <text x="104" y="596" font-family="&apos;Inter&apos;, -apple-system, sans-serif" font-size="16" font-weight="400" fill="#232B3D" text-rendering="geometricPrecision">
+      <tspan x="104" dy="0">Read Chinese guides, use 3-button</tspan>
+      <tspan x="104" dy="25">menu &amp; message staff. Best for</tspan>
+      <tspan x="104" dy="25">B2B &amp; concierge Q&amp;A.</tspan>
+    </text>
+  </g>
+
+  
+  <g id="card-middle">
+    <rect x="496" y="344" width="384" height="360" rx="14" ry="14" fill="#FFFDF8" stroke="#BD5A3D" stroke-width="3" filter="url(#card-shadow)" />
+
+    
+    <g id="icon-middle" transform="translate(688, 424)">
+      
+      <rect x="-30" y="-44" width="60" height="96" rx="8" fill="#FFFFFF" stroke="#182E66" stroke-width="2.6" />
+      
+      <path d="M -30 -34 Q -30 -44 -20 -44 L 20 -44 Q 30 -44 30 -34 L 30 -30 L -30 -30 Z" fill="#BD5A3D" />
+      <line x1="-10" y1="-37" x2="10" y2="-37" stroke="#FFFDF8" stroke-width="2.2" stroke-linecap="round" />
+      
+      <line x1="-10" y1="43" x2="10" y2="43" stroke="#182E66" stroke-width="2.4" stroke-linecap="round" />
+      
+      <rect x="-20" y="-20" width="40" height="11" rx="2.5" fill="#FDF2EE" stroke="#182E66" stroke-width="1.8" />
+      <rect x="-20" y="-3" width="40" height="11" rx="2.5" fill="#FDF2EE" stroke="#182E66" stroke-width="1.8" />
+      <rect x="-20" y="14" width="22" height="10" rx="2.5" fill="#FDF2EE" stroke="#182E66" stroke-width="1.8" />
+      
+      <rect x="6" y="14" width="14" height="10" rx="2.5" fill="#BD5A3D" />
+      
+      <line x1="-15" y1="-14.5" x2="4" y2="-14.5" stroke="#BD5A3D" stroke-width="1.8" stroke-linecap="round" />
+      <line x1="-15" y1="2.5" x2="10" y2="2.5" stroke="#182E66" stroke-width="1.8" stroke-linecap="round" />
+      
+      <circle cx="28" cy="24" r="11" fill="#BD5A3D" stroke="#FFFDF8" stroke-width="2" />
+      <polyline points="23,24 26.5,27.5 33,20.5" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    
+    <text x="528" y="514" font-family="&apos;Inter&apos;, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#BD5A3D" letter-spacing="0.6" text-rendering="geometricPrecision">OPTION B · PRACTICAL MIDDLE TIER</text>
+    <text x="528" y="546" font-family="&apos;Libre Baskerville&apos;, Georgia, serif" font-size="22" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">Service Account + H5</text>
+    <line x1="528" y1="566" x2="848" y2="566" stroke="#E5DEC9" stroke-width="1.2" />
+    <text x="528" y="596" font-family="&apos;Inter&apos;, -apple-system, sans-serif" font-size="16" font-weight="400" fill="#232B3D" text-rendering="geometricPrecision">
+      <tspan x="528" dy="0">Submit structured enquiry,</tspan>
+      <tspan x="528" dy="25">campaign form or event RSVP in</tspan>
+      <tspan x="528" dy="25">WeChat browser.</tspan>
+    </text>
+  </g>
+
+  
+  <g id="card-right">
+    <rect x="920" y="344" width="384" height="360" rx="14" ry="14" fill="#FFFDF8" filter="url(#card-shadow)" />
+    <g clip-path="url(#clip-card-right)">
+      <rect x="920" y="344" width="384" height="14" fill="#182E66" />
+    </g>
+    <rect x="920" y="344" width="384" height="360" rx="14" ry="14" fill="none" stroke="#182E66" stroke-width="2" />
+
+    
+    <g id="icon-right" transform="translate(1112, 424)">
+      
+      <g transform="translate(-22, 4) rotate(-32)">
+        <rect x="-34" y="-20" width="68" height="40" rx="5" fill="#EEF2FA" stroke="#182E66" stroke-width="2.4" />
+        <line x1="12" y1="-19" x2="12" y2="19" stroke="#182E66" stroke-width="1.8" stroke-dasharray="3 3" />
+        <text x="-10" y="-3" font-family="&apos;Inter&apos;, sans-serif" font-size="9.5" font-weight="700" fill="#182E66" text-anchor="middle">LIVE</text>
+        <text x="-10" y="8" font-family="&apos;Inter&apos;, sans-serif" font-size="7" font-weight="600" fill="#BD5A3D" text-anchor="middle">BOOKING</text>
+      </g>
+
+      
+      <rect x="-2" y="-36" width="56" height="84" rx="7" fill="#FFFFFF" stroke="#182E66" stroke-width="2.5" />
+      
+      <rect x="8" y="-28" width="36" height="5" rx="2.5" fill="#FFCE06" />
+      
+      <rect x="10" y="-16" width="32" height="32" rx="2" fill="#F8FAFC" stroke="#1F7A4C" stroke-width="1.6" />
+      
+      <rect x="14" y="-12" width="8" height="8" fill="#182E66" />
+      <rect x="16" y="-10" width="4" height="4" fill="#FFFFFF" />
+      <rect x="30" y="-12" width="8" height="8" fill="#182E66" />
+      <rect x="32" y="-10" width="4" height="4" fill="#FFFFFF" />
+      <rect x="14" y="4" width="8" height="8" fill="#182E66" />
+      <rect x="16" y="6" width="4" height="4" fill="#FFFFFF" />
+      <rect x="24" y="-4" width="4" height="4" fill="#182E66" />
+      <rect x="30" y="4" width="4" height="4" fill="#182E66" />
+      <rect x="34" y="8" width="4" height="4" fill="#182E66" />
+      <rect x="24" y="8" width="4" height="4" fill="#1F7A4C" />
+      
+      <text x="26" y="34" font-family="&apos;Inter&apos;, sans-serif" font-size="11" font-weight="700" fill="#182E66" text-anchor="middle" letter-spacing="1.2">PASS</text>
+    </g>
+
+    
+    <text x="952" y="514" font-family="&apos;Inter&apos;, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#182E66" letter-spacing="0.6" text-rendering="geometricPrecision">OPTION C · FULL APP BUILD</text>
+    <text x="952" y="546" font-family="&apos;Libre Baskerville&apos;, Georgia, serif" font-size="22" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">Account + Mini Program</text>
+    <line x1="952" y1="566" x2="1272" y2="566" stroke="#E5DEC9" stroke-width="1.2" />
+    <text x="952" y="596" font-family="&apos;Inter&apos;, -apple-system, sans-serif" font-size="16" font-weight="400" fill="#232B3D" text-rendering="geometricPrecision">
+      <tspan x="952" dy="0">Real-time seat booking, timed QR</tspan>
+      <tspan x="952" dy="25">check-in, loyalty points or</tspan>
+      <tspan x="952" dy="25">WeChat Pay.</tspan>
+    </text>
+  </g>
 </svg>

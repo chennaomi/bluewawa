@@ -33,7 +33,7 @@ Overseas teams are often pitched a binary choice between an editorial account an
 | Ongoing upkeep | Editorial updates, working menu links and prompt human replies | Web hosting, SSL/domain health in China and form routing to inbox/CRM | Software maintenance, back-end database sync, WeChat API updates and exception support |
 | Best Phase 1 fit | Early market entry, B2B enquiries, high-touch concierge or education Q&amp;A | Trade-show lead capture, sample requests, event registration or testing conversion demand | Proven, repeatable self-service volume where live system records must update instantly |
 
-<figure class="article-diagram"><img src="/insights/assets/diagrams/wechat-build-decision-tree.svg" alt="Three-branch decision tree comparing a WeChat Service Account alone, a Service Account paired with a mobile H5 page, and a Service Account paired with a custom Mini Program based on what the customer must finish." width="960" height="460" loading="lazy"><figcaption>Choose the lightest WeChat build that lets your customer finish the task reliably—and test existing mobile pages inside WeChat before funding custom code.</figcaption></figure>
+<figure class="article-diagram"><img src="/insights/assets/diagrams/wechat-build-decision-tree.svg" alt="Three-branch decision tree comparing a WeChat Service Account alone, a Service Account paired with a mobile H5 page, and a Service Account paired with a custom Mini Program based on what the customer must finish." width="1408" height="792" loading="lazy"><figcaption>Choose the lightest WeChat build that lets your customer finish the task reliably—and test existing mobile pages inside WeChat before funding custom code.</figcaption></figure>
 
 ## Which setup fits hospitality, B2B events or consumer retail?
 

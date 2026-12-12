@@ -1,63 +1,202 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="450" viewBox="0 0 960 450" role="img" aria-labelledby="title desc">
-  <title id="title">Overseas brand account pathways on Rednote (Xiaohongshu)</title>
-  <desc id="desc">Flow diagram showing an app login leading to a verified RMB 600 Professional Account, which then branches into Pugongying creator orders, a cross-border shop, or invitation-based Juguang advertising.</desc>
-  <rect width="960" height="450" fill="#FAF6EE"/>
-  <text x="40" y="44" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#BD5A3D">ACCOUNT ARCHITECTURE · OVERSEAS ENTITIES</text>
-  <text x="40" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#182E66">How Rednote (Xiaohongshu) Account Layers Connect</text>
-  <text x="40" y="100" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#596171">Verify the company profile first, then add commerce, creator or advertising permissions only as your scope requires.</text>
-  <line x1="40" y1="118" x2="920" y2="118" stroke="#DCDEDB" stroke-width="1"/>
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1408 792" width="1408" height="792" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Overseas brand account pathways on Rednote (Xiaohongshu)</title>
+  <desc id="svg-desc">Flow diagram connecting a Rednote mobile app login to a verified RMB 600 Professional Account and three branches: Pugongying creator hub, cross-border shop, and Juguang paid ads.</desc>
+  <defs>
+    <style></style>
 
-  <!-- Step 1: App Login -->
-  <rect x="40" y="172" width="210" height="170" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
-  <rect x="40" y="172" width="210" height="6" fill="#4391D4"/>
-  <text x="58" y="204" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#4391D4">STEP 01 · ENTRY</text>
-  <text x="58" y="230" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#182E66">Mobile App Login</text>
-  <text x="58" y="258" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1D2941">• Sign in via SMS code</text>
-  <text x="58" y="280" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1D2941">• Research search terms</text>
-  <text x="58" y="302" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1D2941">• Keep SIM &amp; recovery</text>
-  <text x="68" y="320" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#596171">under brand control</text>
+    <g id="title-group" transform="translate(0, 0)">
+      <text x="76" y="114" font-family="&apos;Libre Baskerville&apos;, Georgia, serif" font-size="46" font-weight="700" letter-spacing="-0.6" text-rendering="geometricPrecision">How Rednote Account Layers Connect</text>
+    </g>
 
-  <!-- Arrow 1 -> 2 -->
-  <line x1="250" y1="257" x2="298" y2="257" stroke="#182E66" stroke-width="2"/>
-  <polygon points="296,251 308,257 296,263" fill="#182E66"/>
+    <clipPath id="clip-top-card">
+      <rect x="886" y="244" width="446" height="132" rx="12" />
+    </clipPath>
+    <clipPath id="clip-mid-card">
+      <rect x="886" y="405" width="446" height="132" rx="12" />
+    </clipPath>
+    <clipPath id="clip-bot-card">
+      <rect x="886" y="566" width="446" height="132" rx="12" />
+    </clipPath>
+  </defs>
 
-  <!-- Step 2: Professional Account -->
-  <rect x="308" y="152" width="252" height="210" rx="4" fill="#182E66"/>
-  <rect x="326" y="172" width="118" height="22" rx="2" fill="#FFCE06"/>
-  <text x="334" y="187" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1" fill="#150D13">RMB 600 / YEAR</text>
-  <text x="326" y="218" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="700" fill="#FAF6EE">Professional Account</text>
-  <text x="326" y="240" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#FFCE06">Core verified brand foundation</text>
-  <text x="326" y="268" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#FAF6EE">• Exact legal entity name</text>
-  <text x="326" y="290" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#FAF6EE">• Incorporation certificate</text>
-  <text x="326" y="312" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#FAF6EE">• Chinese translation &amp; seal</text>
-  <text x="326" y="334" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#D9DDEB">• Official badge &amp; analytics</text>
+  
+  <g id="background-paper">
+    <rect width="1408" height="792" fill="#FAF6EE" />
+    <rect x="0" y="0" width="1408" height="792" fill="#FAF6EE" opacity="0.22" />
+  </g>
 
-  <!-- Branch connectors 2 -> 3A/3B/3C -->
-  <path d="M560 257 H592 V176 H622 M592 257 H622 M592 257 V340 H622" fill="none" stroke="#182E66" stroke-width="2"/>
-  <polygon points="620,170 632,176 620,182" fill="#182E66"/>
-  <polygon points="620,251 632,257 620,263" fill="#182E66"/>
-  <polygon points="620,334 632,340 620,346" fill="#182E66"/>
+  
+  <g id="header-layer">
+    <use href="#title-group" fill="#182E66" />
+    <text x="76" y="156" font-family="&apos;Inter&apos;, sans-serif" font-size="22" font-weight="400" fill="#2A3342" text-rendering="geometricPrecision">Overseas brand account architecture on Xiaohongshu</text>
+    <line x1="76" y1="186" x2="1332" y2="186" stroke="#DDD5C5" stroke-width="1.2" />
+    <line x1="76" y1="186" x2="210" y2="186" stroke="#182E66" stroke-width="2.4" />
+  </g>
 
-  <!-- Branch A: Pugongying -->
-  <rect x="634" y="136" width="286" height="78" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
-  <rect x="634" y="136" width="6" height="78" fill="#BD5A3D"/>
-  <text x="654" y="162" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#182E66">Pugongying Creator Hub</text>
-  <text x="654" y="183" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941">Commission KOL &amp; KOC seeding notes</text>
-  <text x="654" y="201" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Itemized platform fee · Ad-reuse authorization</text>
+  
+  <g id="connectors-layer" fill="none" stroke="#182E66" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    
+    <line x1="362" y1="471" x2="432" y2="471" />
+    <polyline points="423,463 433,471 423,479" />
 
-  <!-- Branch B: Cross-border Shop -->
-  <rect x="634" y="224" width="286" height="78" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
-  <rect x="634" y="224" width="6" height="78" fill="#4391D4"/>
-  <text x="654" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#182E66">Cross-Border or Brand Shop</text>
-  <text x="654" y="271" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941">Direct in-app product listings &amp; checkout</text>
-  <text x="654" y="289" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Store type, trademark &amp; deposit by category</text>
+    
+    <path d="M 788 426 L 824 426 Q 834 426 834 416 L 834 320 Q 834 310 844 310 L 876 310" />
+    <polyline points="867,302 877,310 867,318" />
 
-  <!-- Branch C: Juguang Ads -->
-  <rect x="634" y="312" width="286" height="78" rx="4" fill="#FFFFFF" stroke="#B8BDC6" stroke-width="1.5"/>
-  <rect x="634" y="312" width="6" height="78" fill="#E0A800"/>
-  <text x="654" y="338" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#182E66">Juguang Paid Advertising</text>
-  <text x="654" y="359" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1D2941">Feed ads, search ads &amp; smart delivery</text>
-  <text x="654" y="377" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#BD5A3D" font-weight="600">Requires sales/ops invite + industry review</text>
+    
+    <line x1="788" y1="471" x2="876" y2="471" />
+    <polyline points="867,463 877,471 867,479" />
 
-  <text x="40" y="424" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#596171">Note: An overseas brand can run owned organic notes and Pugongying creator seeding without opening a Rednote shop first.</text>
+    
+    <path d="M 788 516 L 824 516 Q 834 516 834 526 L 834 622 Q 834 632 844 632 L 876 632" />
+    <polyline points="867,624 877,632 867,640" />
+  </g>
+
+  
+  <g id="step1-card">
+    <rect x="76" y="314" width="286" height="314" rx="14" fill="#FCF9F2" stroke="#C8C0B0" stroke-width="1.75" />
+
+    
+    <g id="icon-smartphone-sim" transform="translate(174, 356)">
+      
+      <rect x="4" y="4" width="54" height="92" rx="8" fill="#FFFFFF" stroke="#182E66" stroke-width="2.5" />
+      <line x1="4" y1="18" x2="58" y2="18" stroke="#182E66" stroke-width="2" />
+      <line x1="4" y1="80" x2="58" y2="80" stroke="#182E66" stroke-width="2" />
+      <line x1="25" y1="11" x2="37" y2="11" stroke="#182E66" stroke-width="2" stroke-linecap="round" />
+      <circle cx="31" cy="88" r="2.3" fill="#182E66" />
+      
+      <path d="M 46 32 L 76 32 L 86 42 L 86 78 Q 86 82 82 82 L 46 82 Q 42 82 42 78 L 42 36 Q 42 32 46 32 Z" fill="#FCF9F2" stroke="#182E66" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="51" y="46" width="26" height="24" rx="3" fill="#FFCE06" stroke="#182E66" stroke-width="1.8" />
+      <line x1="60" y1="46" x2="60" y2="70" stroke="#182E66" stroke-width="1.4" />
+      <line x1="68" y1="46" x2="68" y2="70" stroke="#182E66" stroke-width="1.4" />
+      <line x1="51" y1="58" x2="77" y2="58" stroke="#182E66" stroke-width="1.4" />
+    </g>
+
+    <text x="219" y="506" text-anchor="middle" font-family="&apos;Inter&apos;, sans-serif" font-size="22" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">1. App Login</text>
+    <text x="219" y="544" text-anchor="middle" font-family="&apos;Inter&apos;, sans-serif" font-size="16.5" font-weight="400" fill="#2A3342" text-rendering="geometricPrecision">
+      <tspan x="219" dy="0">Mobile SMS sign-in &amp;</tspan>
+      <tspan x="219" dy="24">keyword research</tspan>
+    </text>
+  </g>
+
+  
+  <g id="step2-hero-card">
+    <rect x="442" y="314" width="346" height="314" rx="16" fill="#182E66" />
+
+    
+    <g id="badge-rmb">
+      <rect x="536" y="295" width="158" height="38" rx="19" fill="#FFCE06" />
+      <text x="615" y="320" text-anchor="middle" font-family="&apos;Inter&apos;, sans-serif" font-size="15.5" font-weight="700" letter-spacing="0.4" fill="#182E66" text-rendering="geometricPrecision">RMB 600 / YR</text>
+    </g>
+
+    
+    <g id="icon-verified-stamp" transform="translate(568, 358)">
+      
+      <path d="M 32 48 C 32 38 22 33 22 22 C 22 12 30 6 38 6 C 46 6 54 12 54 22 C 54 33 44 38 44 48" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" />
+      <rect x="8" y="48" width="60" height="20" rx="5" fill="#182E66" stroke="#FFFFFF" stroke-width="2.6" />
+      <line x1="12" y1="75" x2="64" y2="75" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" />
+      
+      <path d="M 65 4 L 70 8 L 76 7 L 79 13 L 85 15 L 85 21 L 89 26 L 85 31 L 85 37 L 79 39 L 76 45 L 70 44 L 65 48 L 60 44 L 54 45 L 51 39 L 45 37 L 45 31 L 41 26 L 45 21 L 45 15 L 51 13 L 54 7 L 60 8 Z" fill="#FFCE06" />
+      <polyline points="56,26 62,32 75,19" fill="none" stroke="#182E66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <text x="615" y="506" text-anchor="middle" font-family="&apos;Inter&apos;, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-rendering="geometricPrecision">2. Professional Account</text>
+    <text x="615" y="544" text-anchor="middle" font-family="&apos;Inter&apos;, sans-serif" font-size="16.5" font-weight="400" fill="#E3EAF4" text-rendering="geometricPrecision">
+      <tspan x="615" dy="0">Foreign company registration</tspan>
+      <tspan x="615" dy="24">+ Chinese translation</tspan>
+    </text>
+  </g>
+
+  
+  <g id="branch-pugongying">
+    <rect x="886" y="244" width="446" height="132" rx="12" fill="#FCF9F2" />
+    <rect x="886" y="244" width="14" height="132" fill="#BD5A3D" clip-path="url(#clip-top-card)" />
+    <rect x="886" y="244" width="446" height="132" rx="12" fill="none" stroke="#BD5A3D" stroke-width="1.8" />
+
+    
+    <g id="icon-dandelion" transform="translate(920, 272)" stroke="#BD5A3D" stroke-linecap="round" stroke-linejoin="round">
+      
+      <path d="M 30 70 Q 32 52 34 38" fill="none" stroke-width="2.2" />
+      
+      <circle cx="34" cy="34" r="3.5" fill="#BD5A3D" />
+      
+      <g stroke-width="1.6" fill="none">
+        <line x1="34" y1="34" x2="34" y2="12" /><path d="M 29 14 L 34 10 L 39 14" />
+        <line x1="34" y1="34" x2="21" y2="16" /><path d="M 16 19 L 19 14 L 25 14" />
+        <line x1="34" y1="34" x2="14" y2="27" /><path d="M 11 31 L 12 25 L 18 23" />
+        <line x1="34" y1="34" x2="14" y2="41" /><path d="M 15 46 L 12 41 L 15 36" />
+        <line x1="34" y1="34" x2="21" y2="52" /><path d="M 25 54 L 19 54 L 17 48" />
+        <line x1="34" y1="34" x2="47" y2="52" /><path d="M 51 48 L 49 54 L 43 54" />
+        <line x1="34" y1="34" x2="54" y2="41" /><path d="M 53 36 L 56 41 L 53 46" />
+        <line x1="34" y1="34" x2="54" y2="27" /><path d="M 50 23 L 56 25 L 57 31" />
+      </g>
+      
+      <line x1="56" y1="18" x2="66" y2="10" stroke-width="1.7" />
+      <path d="M 62 7 L 68 8 L 69 14" fill="none" stroke-width="1.5" />
+    </g>
+
+    <text x="1014" y="298" font-family="&apos;Inter&apos;, sans-serif" font-size="20" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">Pugongying Creator Hub</text>
+    <text x="1014" y="330" font-family="&apos;Inter&apos;, sans-serif" font-size="16" font-weight="400" fill="#2A3342" text-rendering="geometricPrecision">— KOL &amp; KOC seeding orders</text>
+  </g>
+
+  
+  <g id="branch-crossborder">
+    <rect x="886" y="405" width="446" height="132" rx="12" fill="#FCF9F2" />
+    <rect x="886" y="405" width="14" height="132" fill="#4391D4" clip-path="url(#clip-mid-card)" />
+    <rect x="886" y="405" width="446" height="132" rx="12" fill="none" stroke="#4391D4" stroke-width="1.8" />
+
+    
+    <g id="icon-storefront" transform="translate(924, 437)">
+      
+      <rect x="8" y="26" width="52" height="36" fill="#FFFFFF" stroke="#182E66" stroke-width="2.2" />
+      
+      <rect x="16" y="38" width="14" height="24" fill="#4391D4" opacity="0.28" stroke="#182E66" stroke-width="2" />
+      <rect x="36" y="38" width="16" height="14" fill="#4391D4" opacity="0.28" stroke="#182E66" stroke-width="2" />
+      
+      <path d="M 4 24 L 10 8 L 58 8 L 64 24 Z" fill="#4391D4" stroke="#182E66" stroke-width="2.2" stroke-linejoin="round" />
+      
+      <path d="M 4 24 Q 11.5 31 19 24 Q 26.5 31 34 24 Q 41.5 31 49 24 Q 56.5 31 64 24" fill="#4391D4" stroke="#182E66" stroke-width="2" />
+      <line x1="21" y1="8" x2="19" y2="24" stroke="#182E66" stroke-width="1.6" />
+      <line x1="34" y1="8" x2="34" y2="24" stroke="#182E66" stroke-width="1.6" />
+      <line x1="47" y1="8" x2="49" y2="24" stroke="#182E66" stroke-width="1.6" />
+      <line x1="3" y1="62" x2="65" y2="62" stroke="#182E66" stroke-width="2.2" stroke-linecap="round" />
+    </g>
+
+    <text x="1014" y="452" font-family="&apos;Inter&apos;, sans-serif" font-size="20" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">Cross-Border Shop</text>
+    <text x="1014" y="483" font-family="&apos;Inter&apos;, sans-serif" font-size="16" font-weight="400" fill="#2A3342" text-rendering="geometricPrecision">
+      <tspan x="1014" dy="0">— In-app listings &amp; category</tspan>
+      <tspan x="1014" dy="22">deposit</tspan>
+    </text>
+  </g>
+
+  
+  <g id="branch-juguang">
+    <rect x="886" y="566" width="446" height="132" rx="12" fill="#FCF9F2" />
+    <rect x="886" y="566" width="14" height="132" fill="#FFCE06" clip-path="url(#clip-bot-card)" />
+    <rect x="886" y="566" width="446" height="132" rx="12" fill="none" stroke="#E5B800" stroke-width="1.8" />
+
+    
+    <g id="icon-spotlight" transform="translate(924, 594)">
+      
+      <polygon points="34,36 74,60 56,74 26,44" fill="#FFCE06" opacity="0.88" />
+      
+      <line x1="20" y1="6" x2="20" y2="22" stroke="#182E66" stroke-width="2.2" stroke-linecap="round" />
+      <line x1="28" y1="6" x2="28" y2="18" stroke="#182E66" stroke-width="2.2" stroke-linecap="round" />
+      <path d="M 14 24 L 24 16 L 34 22" fill="none" stroke="#182E66" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+      
+      <path d="M 16 26 L 32 18 L 42 32 L 26 42 Z" fill="#FFFFFF" stroke="#182E66" stroke-width="2.2" stroke-linejoin="round" />
+      
+      <ellipse cx="34" cy="37" rx="9" ry="5" transform="rotate(-34 34 37)" fill="#FFCE06" stroke="#182E66" stroke-width="2" />
+      
+      <line x1="39" y1="33" x2="74" y2="58" stroke="#182E66" stroke-width="1.8" stroke-linecap="round" />
+      <line x1="27" y1="42" x2="54" y2="73" stroke="#182E66" stroke-width="1.8" stroke-linecap="round" />
+      <ellipse cx="64" cy="66" rx="12" ry="5.5" transform="rotate(-36 64 66)" fill="#FFCE06" stroke="#182E66" stroke-width="1.8" />
+    </g>
+
+    <text x="1014" y="613" font-family="&apos;Inter&apos;, sans-serif" font-size="20" font-weight="700" fill="#182E66" text-rendering="geometricPrecision">Juguang Paid Ads</text>
+    <text x="1014" y="644" font-family="&apos;Inter&apos;, sans-serif" font-size="16" font-weight="400" fill="#2A3342" text-rendering="geometricPrecision">
+      <tspan x="1014" dy="0">Requires invite &amp; industry</tspan>
+      <tspan x="1014" dy="22">review</tspan>
+    </text>
+  </g>
 </svg>
