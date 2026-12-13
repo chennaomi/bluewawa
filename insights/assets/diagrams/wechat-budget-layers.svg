@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" width="1408" height="792" viewBox="0 0 1408 792" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Scoping a WeChat marketing budget across five modular workstreams and three recipient buckets</title>
+  <desc id="svg-desc">Diagram mapping five WeChat budget layers—verification, Official Account operations, WeChat Channels video, H5 or Mini Program builds, and WeChat Ads—into platform pass-through charges, agency editorial retainers, and technical development/upkeep, plus outside-retainer operational items.</desc>
+  <defs>
+    <filter id="card-shadow" filterUnits="userSpaceOnUse" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#182E66" flood-opacity="0.06" />
+    </filter>
+  </defs>
+
+  <rect width="1408" height="792" fill="#FAF6EE" />
+
+  <g id="header-section">
+    <text x="72" y="94" font-family="Georgia, 'Playfair Display', serif" font-size="38" font-weight="700" fill="#182E66">Scope Your WeChat Budget by Layer &amp; Recipient</text>
+    <text x="72" y="130" font-family="'Inter', -apple-system, sans-serif" font-size="18.5" font-weight="400" fill="#4A505C">Keep baseline content operations separate from optional software builds, shoots and ad balances</text>
+    <line x1="72" y1="160" x2="1336" y2="160" stroke="#D4CCC0" stroke-width="1.2" />
+  </g>
+
+  <g id="left-column">
+    <text x="72" y="202" font-family="'Inter', sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.3" fill="#182E66">FIVE MODULAR WORKSTREAMS</text>
+
+    <g id="layer-01">
+      <rect x="72" y="224" width="484" height="66" rx="33" fill="#FFFFFF" stroke="#D8D1C4" stroke-width="1.2" filter="url(#card-shadow)" />
+      <text x="102" y="263" font-family="'Inter', sans-serif" font-size="16.8" fill="#1E2430">
+        <tspan font-weight="700" fill="#182E66">01.</tspan>
+        <tspan dx="6">Account setup &amp; annual verification</tspan>
+      </text>
+    </g>
+
+    <g id="layer-02">
+      <rect x="72" y="306" width="484" height="66" rx="33" fill="#FFFFFF" stroke="#D8D1C4" stroke-width="1.2" filter="url(#card-shadow)" />
+      <text x="102" y="345" font-family="'Inter', sans-serif" font-size="16.8" fill="#1E2430">
+        <tspan font-weight="700" fill="#182E66">02.</tspan>
+        <tspan dx="6">Official Account articles &amp; reply ops</tspan>
+      </text>
+    </g>
+
+    <g id="layer-03">
+      <rect x="72" y="388" width="484" height="66" rx="33" fill="#FFFFFF" stroke="#D8D1C4" stroke-width="1.2" filter="url(#card-shadow)" />
+      <text x="102" y="427" font-family="'Inter', sans-serif" font-size="16.8" fill="#1E2430">
+        <tspan font-weight="700" fill="#182E66">03.</tspan>
+        <tspan dx="6">WeChat Channels video &amp; livestreams</tspan>
+      </text>
+    </g>
+
+    <g id="layer-04">
+      <rect x="72" y="470" width="484" height="66" rx="33" fill="#FFFFFF" stroke="#D8D1C4" stroke-width="1.2" filter="url(#card-shadow)" />
+      <text x="102" y="509" font-family="'Inter', sans-serif" font-size="16.8" fill="#1E2430">
+        <tspan font-weight="700" fill="#182E66">04.</tspan>
+        <tspan dx="6">Mobile H5 or Mini Program software</tspan>
+      </text>
+    </g>
+
+    <g id="layer-05">
+      <rect x="72" y="552" width="484" height="66" rx="33" fill="#FFFFFF" stroke="#D8D1C4" stroke-width="1.2" filter="url(#card-shadow)" />
+      <text x="102" y="591" font-family="'Inter', sans-serif" font-size="16.8" fill="#1E2430">
+        <tspan font-weight="700" fill="#182E66">05.</tspan>
+        <tspan dx="6">WeChat Ads &amp; creator amplification</tspan>
+      </text>
+    </g>
+  </g>
+
+  <g id="central-arrow">
+    <text x="652" y="404" font-family="'Inter', sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.1" fill="#182E66" text-anchor="middle">SPLIT BY RECIPIENT</text>
+    <line x1="578" y1="422" x2="726" y2="422" stroke="#182E66" stroke-width="2" stroke-linecap="round" />
+    <path d="M 716 414 L 728 422 L 716 430" fill="none" stroke="#182E66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <g id="right-column">
+    <!-- Bucket 1: Platform -->
+    <g id="bucket-platform">
+      <rect x="752" y="214" width="584" height="128" rx="14" fill="#182E66" filter="url(#card-shadow)" />
+      <g transform="translate(784, 244)">
+        <circle cx="30" cy="34" r="24" fill="none" stroke="#FFFFFF" stroke-width="2" />
+        <polyline points="20,34 27,41 41,26" fill="none" stroke="#FFCE06" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <rect x="868" y="236" width="110" height="24" rx="12" fill="#FFCE06" />
+      <text x="923" y="252" font-family="'Inter', sans-serif" font-size="11" font-weight="700" letter-spacing="0.9" fill="#182E66" text-anchor="middle">PASS-THROUGH</text>
+      <text x="868" y="286" font-family="'Inter', sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Paid to Tencent &amp; Payment Acquirers</text>
+      <text x="868" y="313" font-family="'Inter', sans-serif" font-size="13.2" fill="#DCE4F5">USD 99/yr (or RMB 300/yr) review · Ad media balance · WeChat Pay fees</text>
+    </g>
+
+    <!-- Bucket 2: Agency & Production -->
+    <g id="bucket-agency">
+      <rect x="752" y="360" width="584" height="128" rx="14" fill="#FFFFFF" stroke="#D8D1C4" stroke-width="1.2" filter="url(#card-shadow)" />
+      <g transform="translate(784, 390)">
+        <rect x="8" y="8" width="44" height="50" rx="5" fill="#EDF6F1" stroke="#182E66" stroke-width="2" />
+        <line x1="18" y1="22" x2="42" y2="22" stroke="#1F7A4C" stroke-width="2.2" stroke-linecap="round" />
+        <line x1="18" y1="33" x2="38" y2="33" stroke="#182E66" stroke-width="2" stroke-linecap="round" />
+        <line x1="18" y1="44" x2="34" y2="44" stroke="#182E66" stroke-width="2" stroke-linecap="round" />
+      </g>
+      <rect x="868" y="382" width="132" height="24" rx="12" fill="#1F7A4C" />
+      <text x="934" y="398" font-family="'Inter', sans-serif" font-size="11" font-weight="700" letter-spacing="0.9" fill="#FFFFFF" text-anchor="middle">EDITORIAL &amp; OPS</text>
+      <text x="868" y="432" font-family="'Inter', sans-serif" font-size="19" font-weight="700" fill="#182E66">Paid to Agency &amp; Video Production</text>
+      <text x="868" y="459" font-family="'Inter', sans-serif" font-size="13.2" fill="#4A505C">Strategy, Chinese articles, Channels edits, bilingual review &amp; replies</text>
+    </g>
+
+    <!-- Bucket 3: Software & Hosting -->
+    <g id="bucket-tech">
+      <rect x="752" y="506" width="584" height="128" rx="14" fill="#FFFFFF" stroke="#D8D1C4" stroke-width="1.2" filter="url(#card-shadow)" />
+      <g transform="translate(784, 536)">
+        <rect x="8" y="10" width="44" height="46" rx="5" fill="#FDF2EE" stroke="#182E66" stroke-width="2" />
+        <polyline points="22,27 16,33 22,39" fill="none" stroke="#BD5A3D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+        <polyline points="38,27 44,33 38,39" fill="none" stroke="#BD5A3D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+        <line x1="32" y1="24" x2="28" y2="42" stroke="#182E66" stroke-width="2" stroke-linecap="round" />
+      </g>
+      <rect x="868" y="528" width="138" height="24" rx="12" fill="#BD5A3D" />
+      <text x="937" y="544" font-family="'Inter', sans-serif" font-size="11" font-weight="700" letter-spacing="0.9" fill="#FFFFFF" text-anchor="middle">BUILD &amp; UPKEEP</text>
+      <text x="868" y="578" font-family="'Inter', sans-serif" font-size="19" font-weight="700" fill="#182E66">Paid to Developers &amp; Cloud Hosting</text>
+      <text x="868" y="605" font-family="'Inter', sans-serif" font-size="13.2" fill="#4A505C">One-time H5 or Mini Program build, API sync, SSL, servers &amp; bug fixes</text>
+    </g>
+  </g>
+
+  <g id="bottom-bar">
+    <rect x="72" y="674" width="1264" height="54" rx="10" fill="none" stroke="#8C877E" stroke-width="1.4" stroke-dasharray="6 5" />
+    <text x="704" y="707" font-family="'Inter', sans-serif" font-size="15.5" text-anchor="middle">
+      <tspan font-weight="700" fill="#182E66" letter-spacing="0.4">PRICE OUTSIDE BASE RETAINER:</tspan>
+      <tspan dx="6" font-weight="400" fill="#1E2430">Document translation · On-location filming · Font &amp; music licences · Cross-border FX &amp; taxes</tspan>
+    </text>
+  </g>
+</svg>

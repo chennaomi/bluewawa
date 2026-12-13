@@ -86,6 +86,16 @@ export const contactTopics = {
     label: 'WeChat Service Account vs Mini Program',
     cta: 'Discuss your WeChat scope',
     prompt: 'Tell us what customers need to finish in WeChat and which booking or CRM system holds the record.'
+  },
+  'wechat-channels-marketing': {
+    label: 'WeChat Channels video and livestreaming',
+    cta: 'Discuss your Channels plan',
+    prompt: 'Share your existing video assets, Official Account status and what you want viewers to do next.'
+  },
+  'wechat-marketing-costs': {
+    label: 'WeChat budget and scope',
+    cta: 'Discuss your WeChat budget',
+    prompt: 'Share your registration country, existing WeChat setup, intended customer task and budget constraints.'
   }
 };
 

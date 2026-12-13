@@ -25,8 +25,8 @@
       "reason": "Check: account and customer-journey readiness"
     },
     {
-      "slug": "evaluate-china-social-media-agency",
-      "reason": "Next: assess content review and delivery support"
+      "slug": "wechat-channels-marketing",
+      "reason": "Next: expand reach beyond subscribers with short video"
     }
   ]
 }

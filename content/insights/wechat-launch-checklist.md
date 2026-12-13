@@ -21,8 +21,8 @@
       "reason": "Next: plan your first month of content"
     },
     {
-      "slug": "evaluate-china-social-media-agency",
-      "reason": "Then: agree delivery ownership with your agency"
+      "slug": "wechat-marketing-costs",
+      "reason": "Then: separate account, editorial and software costs"
     }
   ]
 }
@@ -62,7 +62,7 @@ Launch with the smallest toolset that completes your first customer journey clea
 | Mini Program | Live booking, event check-in, loyalty points or commerce | Does task volume justify custom build, integration and upkeep? |
 | Community / CRM workflow | Ongoing customer service and follow-up | Who replies, what data is collected and how is it logged? |
 
-Not every overseas brand needs custom Mini Program development on day one—compare both routes in our [WeChat Service Account vs Mini Program guide](/insights/wechat-service-account-vs-mini-program/). [Tencent’s Mini Programs overview](https://www.tencent.com/products/weixin-mini-programs/) provides official product context.
+Not every overseas brand needs custom Mini Program development on day one—compare both routes in our [WeChat Service Account vs Mini Program guide](/insights/wechat-service-account-vs-mini-program/), scope short-video distribution in our [WeChat Channels marketing guide](/insights/wechat-channels-marketing/), and separate recurring editorial work from technical builds in our [WeChat marketing costs guide](/insights/wechat-marketing-costs/). [Tencent’s Mini Programs overview](https://www.tencent.com/products/weixin-mini-programs/) provides official product context.
 
 ## What launch content should be ready before you share the QR code?
 

@@ -13,7 +13,7 @@
 | `wechat-marketing/index.html` | WeChat Marketing 独立 SEO 落地页（配专属分享图 `assets/og-wechat.png`） |
 | `insights/index.html` | 生成的英文文章列表页，支持按主题分类即时筛选（`insights/assets/filter.js`） |
 | `insights/*/index.html` | 生成的文章详情页，正文直接包含在 HTML 中 |
-| `content/insights/*.md` | 文章源文件：JSON 元数据 + Markdown 正文（当前共 15 篇） |
+| `content/insights/*.md` | 文章源文件：JSON 元数据 + Markdown 正文（当前共 17 篇） |
 | `content/worksheets/*.txt` | 可复制、下载与单独打印的空白工作表源文件（当前共 5 份） |
 | `templates/insights.mjs` / `insights/assets/` | 列表与文章模板、共用样式、原创 SVG 封面及 OG PNG |
 | `scripts/build-insights.mjs` / `scripts/render-og-images.mjs` / `scripts/check-site.mjs` | 生成页面、内链、OG 图与 sitemap；检查站内链接、FAQ 结构化数据与 SEO 配置 |
@@ -128,7 +128,7 @@
 4. 执行 `npm run build`：生成列表、文章、三张原有页面中 `INSIGHTS:START/END` 内的推荐区块，以及 sitemap。生成区块和文章 HTML 不要手动维护；首页其他内容不会被构建器重写。
 5. 执行 `npm run check`，然后在静态服务器上复查手机与桌面效果。将源文件与生成的 HTML、sitemap 一起提交，GitHub Pages 本身无需安装 Node.js 或执行构建。
 
-当前共 15 篇：涵盖双平台选型、内容本地化、微信启动清单、Rednote 关键词研究、Rednote 达人合作简报、WeChat 首月内容计划、Rednote 费用构成、90 天 Rednote 试运营、代理商评估、Rednote 账号开设与认证、Rednote 酒旅营销、Rednote 蒲公英 KOL/KOC 种草、Rednote 聚光广告、海外主体微信公众号注册认证、微信服务号与小程序选型。概念样例不是客户成果，平台规则和开户路径须在实质更新时重新核验。修改日期应反映内容更新，不应每次构建自动刷新。延后首次上线时，核对文章的发布日期后再构建。
+当前共 17 篇：涵盖双平台选型、内容本地化、微信启动清单、Rednote 关键词研究、Rednote 达人合作简报、WeChat 首月内容计划、Rednote 费用构成、90 天 Rednote 试运营、代理商评估、Rednote 账号开设与认证、Rednote 酒旅营销、Rednote 蒲公英 KOL/KOC 种草、Rednote 聚光广告、海外主体微信公众号注册认证、微信服务号与小程序选型、微信视频号（WeChat Channels）营销指南、WeChat 营销费用与预算拆解。概念样例不是客户成果，平台规则和开户路径须在实质更新时重新核验。修改日期应反映内容更新，不应每次构建自动刷新。延后首次上线时，核对文章的发布日期后再构建。
 
 文章正文可包含受信任的 HTML，构建器不接收访客内容。作者、来源及服务 CTA 随正文一起静态输出；新页面共用 Umami，并跟踪服务／联系入口点击（不等同于提交成功）。
 
@@ -177,7 +177,7 @@ npm run preview
 
 - 达人合作简报、微信首月日历、代理商评估、Rednote 预算与报价对比、90 天 Rednote 试运营共五篇文章提供完整空白工作表，可复制、下载 `.txt` 或单独打印。源文件位于 `content/worksheets/`，通过文章 JSON 元数据的 `worksheet.file` / `worksheet.title` 关联；构建时生成 `insights/assets/downloads/` 文件和页面预览，请勿直接编辑生成文件。
 - 下载使用原生链接，不挂接会接管跳转的统计事件；关闭 JavaScript 时仍能查看和下载。复制失败时选中文本供手动复制。打印按钮只输出工作表，普通浏览器打印仍可输出文章。
-- 全部 15 篇文章及两张核心服务页的咨询入口均携带预设主题。`templates/contact-topics.mjs` 统一维护主题、按钮文案与提示，构建时更新首页 `CONTACT_TOPICS` 区块。`assets/contact.js` 仅接受预设主题，在邮件草稿中加入主题和对应页面／指南链接，切换主题不会覆盖访客填写的内容；提交表单后除唤起 `mailto:` 外，还会原地展开可一键复制完整草稿或跳转预填 WhatsApp 的兜底卡片，防止网页版邮箱访客流失。
+- 全部 17 篇文章及两张核心服务页的咨询入口均携带预设主题。`templates/contact-topics.mjs` 统一维护主题、按钮文案与提示，构建时更新首页 `CONTACT_TOPICS` 区块。`assets/contact.js` 仅接受预设主题，在邮件草稿中加入主题和对应页面／指南链接，切换主题不会覆盖访客填写的内容；提交表单后除唤起 `mailto:` 外，还会原地展开可一键复制完整草稿或跳转预填 WhatsApp 的兜底卡片，防止网页版邮箱访客流失。
 - 检查命令为 `npm run build`、`npm run check`、`npm test`。检查覆盖模板源文件／页面／下载一致性、主题链接，以及邮件草稿、复制失败回退和打印清理逻辑。浏览器另行核对实际布局与交互。
 
 ## 搜索主题、阅读路径与加载优化（2026-10-06）

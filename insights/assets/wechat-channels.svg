@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 600 315" role="img" aria-labelledby="title desc">
+  <title id="title">WeChat Channels</title>
+  <desc id="desc">A vertical video frame with a play button sends social chat bubbles outward beside the words “WeChat Channels.”</desc>
+  <style>
+    svg { --paper: #D9E8DE; --ink: #17363A; --accent: #E58A59; --mint: #83B598; --cream: #FAF5E8; }
+  </style>
+  <rect width="600" height="315" fill="var(--paper)"/>
+  <g fill="var(--ink)" font-family="Georgia, 'Times New Roman', serif" font-size="48" letter-spacing="-1.5">
+    <text x="33" y="148">WeChat</text>
+    <text x="33" y="198" font-style="italic">Channels</text>
+  </g>
+  <g transform="translate(296 -14) scale(1.08)" stroke="var(--ink)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-7 136 164)">
+      <rect x="78" y="64" width="108" height="190" rx="16" fill="var(--mint)" stroke-width="3.2"/>
+      <rect x="72" y="58" width="108" height="190" rx="16" fill="var(--cream)"/>
+      <path d="M111 71h30m-21 164h14" fill="none"/>
+      <rect x="84" y="83" width="84" height="136" rx="8" fill="#EBF2EC"/>
+      <circle cx="126" cy="145" r="24" fill="var(--accent)"/>
+      <polygon points="120,134 120,156 138,145" fill="var(--cream)"/>
+      <path d="M96 196h44m-44 10h26" fill="none"/>
+    </g>
+    <g transform="rotate(9 216 106)">
+      <path d="M182 78h54q14 0 14 14v26q0 14-14 14h-26l-17 15 2-15h-13q-14 0-14-14V92q0-14 14-14z" fill="var(--mint)"/>
+      <path d="M209 112c-7-5-13-10-13-16 0-4 3-7 7-7 3 0 5 2 6 4 1-2 3-4 6-4 4 0 7 3 7 7 0 6-6 11-13 16z" fill="var(--accent)"/>
+    </g>
+    <g transform="rotate(6 218 206)">
+      <rect x="180" y="182" width="76" height="48" rx="10" fill="var(--cream)"/>
+      <path d="M193 198h36m-36 11h22" fill="none"/>
+      <circle cx="241" cy="204" r="6" fill="var(--accent)"/>
+    </g>
+  </g>
+</svg>

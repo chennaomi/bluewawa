@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 600 315" role="img" aria-labelledby="title desc">
+  <title id="title">WeChat budget</title>
+  <desc id="desc">Layered scope cards and an itemized ledger with a coin badge beside the words “WeChat budget.”</desc>
+  <style>
+    svg { --paper: #DCE6EE; --ink: #182E52; --accent: #E59856; --mint: #89B8A0; --cream: #FDF9F0; }
+  </style>
+  <rect width="600" height="315" fill="var(--paper)"/>
+  <g fill="var(--ink)" font-family="Georgia, 'Times New Roman', serif" font-size="50" letter-spacing="-1.5">
+    <text x="33" y="148">WeChat</text>
+    <text x="33" y="200" font-style="italic">budget</text>
+  </g>
+  <g transform="translate(294 -15) scale(1.08)" stroke="var(--ink)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-8 134 156)">
+      <rect x="54" y="84" width="144" height="156" rx="10" fill="var(--mint)"/>
+      <rect x="66" y="70" width="144" height="156" rx="10" fill="#EDF3F7"/>
+      <rect x="78" y="56" width="144" height="156" rx="10" fill="var(--cream)"/>
+      <path d="M96 84h72M96 104h106M96 126h64m18 0h24M96 148h56m26 0h24M96 170h68m14 0h24" fill="none"/>
+      <line x1="96" y1="186" x2="202" y2="186" stroke-dasharray="3 4"/>
+    </g>
+    <g transform="translate(208 206)">
+      <circle cx="0" cy="0" r="34" fill="var(--accent)"/>
+      <circle cx="0" cy="0" r="26" fill="#F6CA83"/>
+      <path d="M-8-10h16m-14 8h12m-6-13v26" fill="none" stroke-width="2.6"/>
+    </g>
+    <g transform="translate(86 226) rotate(5)">
+      <rect x="0" y="0" width="84" height="30" rx="15" fill="var(--mint)"/>
+      <circle cx="17" cy="15" r="6" fill="var(--cream)"/>
+      <path d="M31 15h38" fill="none"/>
+    </g>
+  </g>
+</svg>

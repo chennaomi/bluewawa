@@ -123,4 +123,4 @@ To get a reliable, itemized quote—whether from [Bluewawa’s Rednote marketing
 - Internal review contacts and expected turnaround times
 - Budget ceiling, currency and the decision you need the first period to inform
 
-Actual agency retainers, production rates and creator fees require a scoped proposal and current third-party quotes, as pricing varies by category, format and campaign goals. Ask for a proposal that states currency, quantities, pass-through lines, exclusions and payment milestones so you can decide what to fund first and what to defer.
+Actual agency retainers, production rates and creator fees require a scoped proposal and current third-party quotes, as pricing varies by category, format and campaign goals. Ask for a proposal that states currency, quantities, pass-through lines, exclusions and payment milestones so you can decide what to fund first and what to defer—and if your roadmap also includes an Official Account, H5 form or Mini Program, compare our companion breakdown of [WeChat marketing costs](/insights/wechat-marketing-costs/).
