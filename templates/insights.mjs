@@ -130,14 +130,21 @@ export function articlePage(article, articles) {
   <main id="main-content">
     <div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/insights/">Insights</a><span aria-hidden="true">/</span><span>${escape(article.category)}</span></nav></div>
     <article>
-      <header class="article-header shell"><p class="eyebrow">${escape(article.category)} / A Bluewawa field guide</p><h1>${escape(article.title)}</h1><p class="article-deck">${escape(article.summary)}</p><div class="article-meta"><a href="/#about" rel="author">By Bluewawa Media</a><span>Published <time datetime="${article.datePublished}">${dateLabel(article.datePublished)}</time></span>${article.dateModified !== article.datePublished ? `<span>Updated <time datetime="${article.dateModified}">${dateLabel(article.dateModified)}</time></span>` : ''}<span>${article.readingTime} min read</span></div></header>
+      <header class="article-header shell">
+        <div class="article-intro">
+          <p class="eyebrow">${escape(article.category)} / A Bluewawa field guide</p>
+          <h1>${escape(article.title)}</h1>
+          <p class="article-deck">${escape(article.summary)}</p>
+          <div class="article-meta"><a href="/#about" rel="author">By Bluewawa Media</a><span>Published <time datetime="${article.datePublished}">${dateLabel(article.datePublished)}</time></span>${article.dateModified !== article.datePublished ? `<span>Updated <time datetime="${article.dateModified}">${dateLabel(article.dateModified)}</time></span>` : ''}<span>${article.readingTime} min read</span></div>
+        </div>
+        <figure class="article-cover"><img src="${article.coverSrc}" alt="${escape(article.coverAlt)}" width="1200" height="630"></figure>
+      </header>
       <div class="article-layout shell">
         <aside class="desktop-toc"><nav aria-label="On this page"><p class="eyebrow">In this guide</p>${toc}</nav><a class="toc-back" href="/insights/">← All insights</a></aside>
         <div class="reading-column">
           <aside class="short-answer" aria-label="In brief"><span class="eyebrow">The short answer</span><p>${escape(article.takeaway)}</p></aside>
 ${article.worksheet ? '<a class="worksheet-jump" href="#worksheet">Use the blank worksheet ↓ <span>Copy, download or print · No signup</span></a>' : ''}
           <details class="mobile-toc"><summary>In this guide</summary><nav aria-label="Article contents">${toc}</nav></details>
-          <figure class="article-cover"><img src="${article.coverSrc}" alt="${escape(article.coverAlt)}" width="1200" height="630"></figure>
           <div class="prose">${article.html}</div>
 ${worksheetPanel(article)}
           <aside class="author-note" aria-label="About the author"><span class="author-monogram" aria-hidden="true">B.</span><div><h2>Bluewawa Media</h2><p>China-based social media localization for global brands. These guides explain our planning approach; concept examples are labelled where used.</p><a href="/#about">About our work ↗</a></div></aside>
