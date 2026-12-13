@@ -25,7 +25,7 @@ export function redirectPage(article) {
 }
 const schemaScript = schema => `<script type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}</script>`;
 
-function head({title, description, path, schema, worksheet = false, filter = false, image = `${origin}/og-image.png`, imageAlt = 'Bluewawa Media — Turn Blue into Wow'}) {
+function head({title, description, path, schema, worksheet = false, diagram = false, filter = false, image = `${origin}/og-image.png`, imageAlt = 'Bluewawa Media — Turn Blue into Wow'}) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -57,7 +57,7 @@ function head({title, description, path, schema, worksheet = false, filter = fal
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/insights/assets/insights.css">
-${worksheet ? '<script defer src="/insights/assets/worksheet.js"></script>' : ''}${filter ? '<script defer src="/insights/assets/filter.js"></script>' : ''}
+${worksheet ? '<script defer src="/insights/assets/worksheet.js"></script>' : ''}${diagram ? '<script defer src="/insights/assets/diagram.js"></script>' : ''}${filter ? '<script defer src="/insights/assets/filter.js"></script>' : ''}
   ${schemaScript(schema)}
 </head>
 <body>
@@ -126,7 +126,7 @@ export function articlePage(article, articles) {
   ]};
   const toc = `<ol>${article.headings.filter(heading=>heading.depth===2).map(heading=>`<li><a href="#${heading.id}">${escape(heading.text)}</a></li>`).join('')}${article.worksheet ? '<li><a href="#worksheet">Use the blank worksheet</a></li>' : ''}</ol>`;
   const related = article.relatedGuides.map(item => ({...item, article: articles.find(other => other.slug === item.slug)}));
-  return head({title:article.title,description:article.description,path,schema,worksheet:!!article.worksheet,image:ogImage,imageAlt:article.coverAlt}) + header(article) + `
+  return head({title:article.title,description:article.description,path,schema,worksheet:!!article.worksheet,diagram:article.html.includes('class="article-diagram"'),image:ogImage,imageAlt:article.coverAlt}) + header(article) + `
   <main id="main-content">
     <div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/insights/">Insights</a><span aria-hidden="true">/</span><span>${escape(article.category)}</span></nav></div>
     <article>

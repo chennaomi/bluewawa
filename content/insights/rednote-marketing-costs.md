@@ -53,7 +53,33 @@ If a launch quote bundles verification, a shop deposit or an advertising balance
 
 **Total planned budget = sum of individual cost lines + agreed reserve.** Enter each charge once under the category it pays for. Use separate columns for the recipient and payment route. For example, a creator fee belongs under creator collaborations even when the agency pays the creator on your behalf.
 
-<figure class="article-diagram"><img src="/insights/assets/diagrams/rednote-budget-flow.svg" alt="Diagram separating five Rednote marketing cost layers into three payment recipients: official Rednote pass-through fees, creator payouts via Pugongying, and agency service or production work, plus outside-retainer operational items." width="1408" height="792" loading="lazy"><figcaption>Separate every budget line by both the work performed and who ultimately receives the funds.</figcaption></figure>
+<figure class="budget-diagram">
+  <div class="budget-panel">
+    <div class="budget-title">Rednote budget by work and recipient</div>
+    <div class="budget-columns">
+      <div>
+        <div class="budget-label">What you’re paying for</div>
+        <ol>
+          <li>Setup, research &amp; verification</li>
+          <li>Ongoing editorial work &amp; comments</li>
+          <li>Chinese copy, covers &amp; video</li>
+          <li>KOL / KOC seeding via Pugongying</li>
+          <li>Paid search &amp; feed ads via Juguang</li>
+        </ol>
+      </div>
+      <div>
+        <div class="budget-label">Who receives the payment</div>
+        <dl>
+          <div><dt>Rednote</dt><dd>RMB 600 annual review, shop deposit, Pugongying fee and Juguang ad balance</dd></div>
+          <div><dt>Creators</dt><dd>Quoted KOL or KOC post fee, ad reuse period and rights to raw footage</dd></div>
+          <div><dt>Agency or studio</dt><dd>Strategy, localized notes, bilingual review and campaign operations</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="budget-extras"><strong>Price separately</strong> Document translation, original shoots, sample shipping and duties, currency conversion and taxes.</div>
+  </div>
+  <figcaption>Separate every budget line by both the work performed and who ultimately receives the funds. <a href="/insights/assets/diagrams/rednote-budget-flow.svg" target="_blank" rel="noopener noreferrer">Open original diagram ↗</a></figcaption>
+</figure>
 
 | Budget category | What it covers | What to clarify in a proposal |
 | --- | --- | --- |

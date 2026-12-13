@@ -50,7 +50,33 @@ If an agency bundles Tencent’s USD 99 verification fee, domain hosting or init
 
 **Total WeChat budget = recurring operations + one-time builds + pass-through platform/media funds + agreed contingency.** Enter each cost line once under the workstream it funds, and record both **who receives the payment** and **whether the charge repeats monthly, annually or once**.
 
-<figure class="article-diagram"><img src="/insights/assets/diagrams/wechat-budget-layers.svg" alt="Diagram mapping five modular WeChat budget layers—verification, Official Account operations, Channels video, H5 or Mini Program software, and WeChat Ads—into platform pass-through fees, agency editorial retainers, and developer build plus hosting buckets." width="1408" height="792" loading="lazy"><figcaption>Price editorial retainers, one-time software development and pass-through platform balances in separate columns so nothing hides inside a bundle.</figcaption></figure>
+<figure class="budget-diagram">
+  <div class="budget-panel">
+    <div class="budget-title">WeChat budget by work and recipient</div>
+    <div class="budget-columns">
+      <div>
+        <div class="budget-label">What you’re paying for</div>
+        <ol>
+          <li>Account setup &amp; annual verification</li>
+          <li>Official Account articles &amp; replies</li>
+          <li>WeChat Channels video &amp; livestreams</li>
+          <li>Mobile H5 or Mini Program development</li>
+          <li>WeChat Ads &amp; creator promotion</li>
+        </ol>
+      </div>
+      <div>
+        <div class="budget-label">Who receives the payment</div>
+        <dl>
+          <div><dt>Tencent &amp; payment acquirers</dt><dd>Verification review and annual renewal (USD 99 or RMB 300), ad spend and WeChat Pay fees</dd></div>
+          <div><dt>Agency &amp; video production team</dt><dd>Strategy, Chinese articles, Channels editing, bilingual review and replies</dd></div>
+          <div><dt>Developers &amp; hosting providers</dt><dd>H5 or Mini Program build, API integration, SSL, servers and bug fixes</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="budget-extras"><strong>Price separately</strong> Document translation, on-location filming, font and music licences, currency conversion and taxes.</div>
+  </div>
+  <figcaption>Price editorial retainers, one-time software development and pass-through platform balances in separate columns so nothing hides inside a bundle. <a href="/insights/assets/diagrams/wechat-budget-layers.svg" target="_blank" rel="noopener noreferrer">Open original diagram ↗</a></figcaption>
+</figure>
 
 | Budget layer | What work it covers | What to require in writing before approving |
 | --- | --- | --- |
