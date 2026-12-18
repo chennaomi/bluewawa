@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 600 315" role="img" aria-labelledby="title desc">
+  <title id="title">Rednote to WeChat</title>
+  <desc id="desc">A bookmarked note card bridges through a golden search lens to a green service card beside the words “Rednote to WeChat.”</desc>
+  <style>
+    svg { --paper: #182E5C; --ink: #FAF4E6; --coral: #E86E58; --gold: #F6C851; --mint: #86C3A1; --dark: #102042; }
+  </style>
+  <rect width="600" height="315" fill="var(--paper)"/>
+  <g fill="var(--ink)" font-family="Georgia, 'Times New Roman', serif" font-size="47" letter-spacing="-1.5">
+    <text x="33" y="148">Rednote</text>
+    <text x="33" y="198" font-style="italic" fill="var(--gold)">to WeChat</text>
+  </g>
+  <g transform="translate(292 -10) scale(1.05)" stroke="var(--dark)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-10 92 152)">
+      <rect x="46" y="78" width="94" height="132" rx="10" fill="var(--ink)"/>
+      <rect x="57" y="90" width="72" height="58" rx="6" fill="var(--coral)"/>
+      <path d="M112 78v26l-8-6-8 6V78z" fill="var(--gold)"/>
+      <path d="M58 164h56M58 178h40" fill="none"/>
+    </g>
+    <path d="M130 156c20-16 38-16 58 0" fill="none" stroke="var(--gold)" stroke-width="2.8" stroke-dasharray="5 5"/>
+    <g transform="translate(158 148)">
+      <circle cx="0" cy="0" r="21" fill="var(--gold)"/>
+      <circle cx="0" cy="0" r="12" fill="var(--paper)"/>
+      <line x1="14" y1="14" x2="24" y2="24" stroke="var(--gold)" stroke-width="5"/>
+    </g>
+    <g transform="rotate(8 242 174)">
+      <rect x="194" y="106" width="96" height="136" rx="12" fill="var(--mint)"/>
+      <rect x="206" y="122" width="72" height="44" rx="6" fill="var(--ink)"/>
+      <polyline points="231,144 239,152 255,135" fill="none" stroke="#1F7A4C" stroke-width="2.8"/>
+      <path d="M208 184h64M208 198h44" fill="none"/>
+      <rect x="208" y="212" width="68" height="14" rx="7" fill="var(--ink)"/>
+    </g>
+  </g>
+</svg>

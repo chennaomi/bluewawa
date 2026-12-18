@@ -17,7 +17,7 @@
   "serviceLabel": "Explore Rednote marketing services",
   "relatedGuides": [
     {"slug": "rednote-marketing-costs", "reason": "Plan your launch budget"},
-    {"slug": "rednote-content-localization", "reason": "Prepare your first brand note"}
+    {"slug": "rednote-beauty-skincare-marketing", "reason": "Launching beauty or skincare? Check Rednote claim rules"}
   ]
 }
 ---
@@ -69,7 +69,7 @@ Yes, if your priority is direct in-app checkout and your entity, product categor
 
 Compare how two illustrative overseas launches use different starting setups:
 
-- **Scenario A — Overseas skincare or design brand testing product-market fit:** Launches a verified Professional Account first, publishes localized ingredient and routine notes, and runs a focused wave of KOC product reviews through [Pugongying creator seeding](/insights/rednote-kol-koc-seeding/) while directing buyers to an existing cross-border retail channel or enquiry route. Once comment questions and saves confirm which SKU drives repeat demand, the team scopes store admission, bonded or direct-mail logistics, and category deposits.
+- **Scenario A — Overseas skincare or design brand testing product-market fit:** Launches a verified Professional Account first, publishes localized ingredient and routine notes (following the claim boundaries in our [Rednote beauty and skincare guide](/insights/rednote-beauty-skincare-marketing/)), and runs a focused wave of KOC product reviews through [Pugongying creator seeding](/insights/rednote-kol-koc-seeding/) while directing buyers to an existing cross-border retail channel or enquiry route. Once comment questions and saves confirm which SKU drives repeat demand, the team scopes store admission, bonded or direct-mail logistics, and category deposits.
 - **Scenario B — UK multi-brand beauty retailer ready for direct fulfilment:** Looks up the multi-brand store type in the merchant portal first, verifies that it accepts a UK legal entity, checks brand authorization letters down to each SKU, and confirms category deposits and settlement currencies before committing to a campaign calendar. Have the **seller’s exact legal name, trademark certificates and first product list** ready when checking the portal. [Rednote merchant onboarding and category fees](https://zhaoshang.xiaohongshu.com/merchant/login)
 
 ## How does an overseas company open a Juguang advertising account?

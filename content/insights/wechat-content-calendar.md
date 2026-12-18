@@ -6,7 +6,7 @@
   "category": "WeChat",
   "categoryId": "wechat",
   "datePublished": "2026-09-14",
-  "dateModified": "2026-12-09",
+  "dateModified": "2026-12-18",
   "summary": "Build a manageable editorial month around introduction, evaluation, practical questions and follow-up. Includes a concept calendar and an approval workflow.",
   "takeaway": "Structure your first month on WeChat around four editorial jobs—introduce the offer, help buyers evaluate it, answer recurring practical questions, and explain how to enquire—with named fact owners, bilingual review checkpoints and a tested contact route behind every post.",
   "cover": "content-calendar",
@@ -40,7 +40,7 @@ If account ownership, menu links or enquiry handling are still unsettled, work t
 
 Focus the entire opening month on **one target audience and one customer journey**—from understanding your offer to evaluating fit and sending a qualified enquiry.
 
-Account for how readers will discover each article: existing contacts clicking a menu or shared link need reassurance and practical detail, while search visitors need specific, self-contained answers. Tencent’s [Weixin Search](https://www.tencent.com/products/weixin-search/) rewards clear titles and accurate, maintained information, so write evergreen pieces that remain useful well past broadcast day.
+Account for how readers will discover each article: because WeChat now groups routine Service Account broadcasts inside a folded feed rather than pinning every push at the top of personal chats, existing contacts rely heavily on your bottom menu and shared links, while search visitors arrive looking for self-contained answers. Tencent’s [Weixin Search](https://www.tencent.com/products/weixin-search/) rewards clear titles and accurate, maintained information, so write evergreen pieces that remain useful well past broadcast day.
 
 ## What four editorial jobs structure a strong first month?
 

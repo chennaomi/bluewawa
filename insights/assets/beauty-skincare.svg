@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 600 315" role="img" aria-labelledby="title desc">
+  <title id="title">Beauty &amp; skincare</title>
+  <desc id="desc">A glass serum dropper bottle, botanical leaf and ingredient check tag appear beside the words “Beauty &amp; skincare.”</desc>
+  <style>
+    svg { --paper: #F4E2DD; --ink: #2C212E; --accent: #DF7258; --sage: #8EB49C; --gold: #F1C46B; --cream: #FFFBF7; }
+  </style>
+  <rect width="600" height="315" fill="var(--paper)"/>
+  <g fill="var(--ink)" font-family="Georgia, 'Times New Roman', serif" font-size="47" letter-spacing="-1.5">
+    <text x="33" y="148">Beauty &amp;</text>
+    <text x="33" y="198" font-style="italic">skincare</text>
+  </g>
+  <g transform="translate(296 -12) scale(1.06)" stroke="var(--ink)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Botanical leaf sprig behind bottle -->
+    <g transform="rotate(-18 96 150)">
+      <path d="M84 226c2-46 10-86 24-126" fill="none"/>
+      <path d="M94 176c-22-6-28-28-14-42 18 4 24 22 14 42z" fill="var(--sage)"/>
+      <path d="M100 148c20-8 26-28 12-42-18 4-22 22-12 42z" fill="var(--sage)"/>
+    </g>
+    <!-- Serum dropper bottle -->
+    <g transform="rotate(-6 146 154)">
+      <rect x="135" y="54" width="22" height="26" rx="9" fill="var(--accent)"/>
+      <rect x="128" y="78" width="36" height="14" rx="3" fill="var(--gold)"/>
+      <path d="M128 92h36l14 22v106a14 14 0 0 1-14 14h-36a14 14 0 0 1-14-14V114z" fill="var(--cream)"/>
+      <rect x="122" y="132" width="48" height="68" rx="4" fill="#FBECE7"/>
+      <path d="M132 152h28M132 166h20M132 180h24" fill="none"/>
+    </g>
+    <!-- Compliant claim check card -->
+    <g transform="rotate(9 224 196)">
+      <rect x="180" y="162" width="84" height="68" rx="10" fill="var(--sage)"/>
+      <rect x="175" y="157" width="84" height="68" rx="10" fill="var(--cream)"/>
+      <circle cx="200" cy="184" r="11" fill="var(--gold)"/>
+      <polyline points="195,184 199,188 206,179" fill="none" stroke-width="2.4"/>
+      <path d="M218 180h28M218 190h18M190 208h54" fill="none"/>
+    </g>
+  </g>
+</svg>

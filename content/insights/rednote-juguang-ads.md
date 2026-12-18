@@ -6,7 +6,7 @@
   "category": "Rednote",
   "categoryId": "rednote",
   "datePublished": "2026-12-09",
-  "dateModified": "2026-12-09",
+  "dateModified": "2026-12-18",
   "summary": "Understand how overseas companies qualify for Juguang, choose between feed and search ads, select notes worth boosting and keep ad spend auditable.",
   "takeaway": "Overseas brands can advertise on Rednote (Xiaohongshu) through Juguang after securing an invitation from Rednote’s sales or operations team and passing industry verification. Pair a verified Professional Account (RMB 600) with notes that already answer real buyer questions, choose feed ads for discovery or search ads for active intent, and set hard spend caps before funding the account.",
   "cover": "juguang-ads",
@@ -52,10 +52,10 @@ For most overseas brands with a modest first budget, starting with **search ads 
 
 Boost notes that already prove clear buyer relevance—through saves, specific comment questions or tested click-throughs—rather than paying to force a translated brand slogan into the feed. On Rednote, ads appear as ordinary notes, so creative quality directly shapes both click cost and comment sentiment.
 
-For a first brand campaign, start with these two sources.
+For a first brand campaign, start with these two sources:
 
 - **Owned brand notes:** Published from your verified Professional Account. Make sure the cover reads cleanly on mobile and the caption answers practical buyer questions (price range, location, usage, how to enquire) using our [Rednote content localization guide](/insights/rednote-content-localization/).
-- **Commissioned creator notes.** When your brand hires a creator directly, place the order through Pugongying, agree on the paid usage period, and confirm that the note is available to select in Juguang before allocating spend. [Rednote KOL and KOC seeding guide](/insights/rednote-kol-koc-seeding/)
+- **Commissioned creator notes:** When your brand hires a creator directly, place the order through Pugongying, agree on the paid usage period, and confirm that the note is available to select in Juguang before allocating spend—see our [Rednote KOL and KOC seeding guide](/insights/rednote-kol-koc-seeding/).
 
 If a creator network (MCN) will run the ads, check whose account will deliver them and which objective it will use. Juguang lists a separate authorization route for an MCN promoting its own signed creators’ notes under the product-seeding objective. [Juguang’s guide to eligible note types](https://ad.xiaohongshu.com/next_help/docs/c3be420200079575d791733c505f9fb5)
 

@@ -9,7 +9,7 @@
   "category": "Rednote",
   "categoryId": "rednote",
   "datePublished": "2026-09-09",
-  "dateModified": "2026-12-09",
+  "dateModified": "2026-12-18",
   "summary": "Follow an English hospitality brief through audience framing, headline choices, cover hierarchy and a Chinese note. Includes a clearly labelled concept example.",
   "takeaway": "Localize the reader’s decision as well as the language: start from one specific use case, choose a clear Chinese headline and mobile-first cover hierarchy, add verified practical details, and run a structured bilingual review before publishing on Rednote (Xiaohongshu).",
   "cover": "localization",
@@ -63,9 +63,9 @@ It is accurate, but flat in a Rednote feed. Stronger editorial alternatives test
 
 | Chinese headline option | Editorial job | What the note must back up |
 | --- | --- | --- |
-| 这个周末，把时间交给海 | Set a calm mood in one short line | Visuals and copy that make the stay concrete |
-| 两天一夜，给自己一个海边假期 | Make trip length and use case immediate | A realistic itinerary for the audience |
-| 想慢下来？从一个海边周末开始 | Speak directly to the reader’s motivation | A conversational brand tone approved by the client |
+| <span lang="zh-CN">这个周末，把时间交给海</span> | Set a calm mood in one short line | Visuals and copy that make the stay concrete |
+| <span lang="zh-CN">两天一夜，给自己一个海边假期</span> | Make trip length and use case immediate | A realistic itinerary for the audience |
+| <span lang="zh-CN">想慢下来？从一个海边周末开始</span> | Speak directly to the reader’s motivation | A conversational brand tone approved by the client |
 
 Pair a mood-setting headline with a practical subheading so the cover creates intrigue while immediately explaining what the post delivers.
 
@@ -73,9 +73,9 @@ Pair a mood-setting headline with a practical subheading so the cover creates in
 
 Give the cover three clear reading levels that remain legible at mobile feed size:
 
-1. **Main hook:** 这个周末，把时间交给海 — “This weekend, leave your time to the sea.”
-2. **Practical anchor:** 两天一夜慢下来 — a slower two-day, one-night break.
-3. **Quick visual cues:** 看海 · 散步 · 好好睡一觉 — sea views, walking and rest.
+1. **Main hook:** <span lang="zh-CN">这个周末，把时间交给海</span> — “This weekend, leave your time to the sea.”
+2. **Practical anchor:** <span lang="zh-CN">两天一夜慢下来</span> — a slower two-day, one-night break.
+3. **Quick visual cues:** <span lang="zh-CN">看海 · 散步 · 好好睡一觉</span> — sea views, walking and rest.
 
 Always preview covers at mobile thumbnail size to confirm the main line reads cleanly without zooming, and use authorized photos of the real product or property rather than generic stand-ins. Keep editable source files so copy can be updated after review. You can [view this full visual concept on our homepage](/#sample-work).
 
@@ -104,7 +104,7 @@ Assign one final approver and separate factual sign-off from visual taste across
 - **Facts:** Are locations, product specs, prices and conditions accurate and current?
 - **Language:** Does the Chinese read naturally, and does the English reviewer understand the exact meaning?
 - **Assets:** Are photos, fonts, illustrations and third-party elements licensed for use?
-- **Platform setup:** Do the content and contact route comply with your account type and current rules? (See our [Rednote account setup guide](/insights/rednote-account-setup/) and Rednote’s [professional-account learning centre](https://xue.xiaohongshu.com/pro/home).)
+- **Platform setup:** Do the content and contact route comply with your account type and current rules? (See our [Rednote account setup guide](/insights/rednote-account-setup/) and Rednote’s [Zhongcaoxue official marketing learning centre](https://xue.xiaohongshu.com/pro/home).)
 - **Commercial context:** Are creator disclosures and promotional labels handled properly?
 - **Response ownership:** Who answers comments and messages, in which language, and with what approved answers?
 

@@ -64,7 +64,7 @@ Overseas marketing teams rarely have a full-time video crew on the ground in mai
 | 2. Annotated photo-card sequence | 4–8 vertical stills with concise caption overlays | Compare specifications, seasonal itineraries or booth highlights when video footage is limited | Keep mobile safe zones clear above the bottom caption, account handle and linked article bar |
 | 3. Milestone Q&amp;A livestream | 45–60 minutes, scheduled 7–14 days ahead | University open days, trade-show floor walkthroughs, hospitality previews or specialist briefings | Pair an English-speaking host or expert with a bilingual moderator who summarizes key facts and answers Chinese chat questions live |
 
-Consider a **concept sequence for an overseas university preparing an autumn admissions briefing** (the same structure works for a B2B equipment supplier previewing a Shanghai exhibition booth):
+Consider a **concept sequence for an overseas university preparing an autumn admissions briefing** (for the full student-and-parent recruitment model, see our [Rednote &amp; WeChat guide for universities](/insights/china-social-media-for-universities/); the same livestream structure works for a B2B equipment supplier previewing a Shanghai exhibition booth):
 
 - **Two weeks out:** Publish an Official Account guide covering programme dates, entry requirements and tuition facts, embedding a **one-tap Channels livestream reservation card** inside the article.
 - **One week out:** Post two 45-second Channels clips—one campus tour segment and one common scholarship FAQ—each carrying the **extended Official Account article link** directly beneath the video caption.

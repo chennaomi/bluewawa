@@ -6,7 +6,7 @@
   "category": "Rednote",
   "categoryId": "rednote",
   "datePublished": "2026-09-14",
-  "dateModified": "2026-12-09",
+  "dateModified": "2026-12-18",
   "summary": "Turn a broad product category into useful Chinese content questions. Use a research worksheet to separate observed evidence from ideas that still need testing.",
   "takeaway": "Start with the buyer decision you want to support, collect Chinese search phrases directly from Rednote’s in-app search and comments, group terms by intent, and turn each prioritized cluster into a single content brief backed by verified product facts.",
   "cover": "keyword-research",
@@ -44,10 +44,10 @@ Have a native Chinese editor generate candidate phrases across four angles: cate
 
 | Concept seed phrase | English meaning | Reader intent | Fact needed before publishing |
 | --- | --- | --- | --- |
-| 海边民宿 | Coastal guesthouse | Explore accommodation types | The property fits this category |
-| 两天一夜海边游 | Two-day, one-night coastal trip | Plan a short itinerary | The trip rhythm is realistic for the audience |
-| 海景房怎么选 | How to choose a sea-view room | Compare room options | Accurate room photos and view descriptions |
-| 海边民宿交通 | Getting to a coastal guesthouse | Check practical access | Current transport routes and location details |
+| <span lang="zh-CN">海边民宿</span> | Coastal guesthouse | Explore accommodation types | The property fits this category |
+| <span lang="zh-CN">两天一夜海边游</span> | Two-day, one-night coastal trip | Plan a short itinerary | The trip rhythm is realistic for the audience |
+| <span lang="zh-CN">海景房怎么选</span> | How to choose a sea-view room | Compare room options | Accurate room photos and view descriptions |
+| <span lang="zh-CN">海边民宿交通</span> | Getting to a coastal guesthouse | Check practical access | Current transport routes and location details |
 
 Assign each intent its own post rather than cramming four unrelated phrases into one headline. Add destination names only where relevant, and verify colloquial wording against live Rednote posts rather than relying on dictionary translations.
 
@@ -79,7 +79,7 @@ A completed brief for the room-comparison cluster looks like this:
 
 - **Reader question:** What should I check before choosing a sea-view room?
 - **Content angle:** Explain view orientation, floor position and what to ask before booking.
-- **Working Chinese title:** 海景房怎么选？先看这三个细节 — “Choosing a sea-view room? Check these three details first.”
+- **Working Chinese title:** <span lang="zh-CN">海景房怎么选？先看这三个细节</span> — “Choosing a sea-view room? Check these three details first.”
 - **Required assets:** Confirmed photos and descriptions of each real room type.
 - **Next step:** Direct readers to an approved enquiry route for dates and room availability.
 

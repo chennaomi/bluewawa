@@ -6,7 +6,7 @@
   "category": "WeChat",
   "categoryId": "wechat",
   "datePublished": "2026-12-01",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-18",
   "summary": "Find out which account your company can open, which documents need a signature and when Tencent’s review period starts.",
   "takeaway": "A company incorporated outside mainland China can apply in its own legal name for a WeChat Service Account if its country or region appears on Tencent’s registration portal. Submit signed corporate and operator documents, pay the non-refundable USD 99 review fee, and use the 7–15 working day review window to prepare your menu, launch guides and enquiry workflow.",
   "cover": "wechat-verification",
@@ -28,7 +28,7 @@ Yes, provided the company’s place of incorporation appears in the region selec
 
 ### How do Service Accounts, Subscription Accounts and Mini Programs differ for overseas applicants?
 
-Tencent groups publishing and service profiles under *Official Accounts*, while a *Mini Program* is a separate in-app software product with its own registration and development scope. [Tencent’s Official Accounts overview](https://www.tencent.com/zh-cn/products/official-accounts/) · [Tencent’s Mini Programs overview](https://www.tencent.com/products/weixin-mini-programs/)
+Tencent groups publishing and service profiles under *Official Accounts*, while a *Mini Program* is a separate in-app software product with its own registration and development scope. [Tencent’s Official Accounts overview](https://www.tencent.com/products/official-accounts/) · [Tencent’s Mini Programs overview](https://www.tencent.com/products/weixin-mini-programs/)
 
 | WeChat product | What a follower or customer can do | Availability for an overseas legal entity |
 | --- | --- | --- |
@@ -42,7 +42,7 @@ Completing the USD 99 verification activates core publishing and menu functions,
 
 | Capability | Included with verified Service Account? | Operational note to confirm early |
 | --- | --- | --- |
-| Brand articles &amp; Weixin Search indexing | Yes | Standard Service Account broadcast quota applies; evergreen menu links remain accessible anytime |
+| Brand articles &amp; Weixin Search indexing | Yes | Up to 4 broadcast slots per follower per month (delivered inside WeChat’s folded *Service Accounts* feed); evergreen menu &amp; search links stay accessible anytime |
 | Custom bottom menu &amp; auto-replies | Yes | Menu items can open published articles, tested mobile H5 pages or linked Mini Programs |
 | Follower message replies | Yes | Staff can reply within platform customer-service interaction windows after a user messages or interacts |
 | Mini Program software features | Separate setup &amp; verification | Compare whether an H5 page suffices first in [WeChat Service Account vs Mini Program](/insights/wechat-service-account-vs-mini-program/) |
@@ -61,13 +61,13 @@ Assemble both corporate incorporation proof and personal identity verification f
 | Contact person’s phone statement (or corporate alternative) | Recent mobile bill showing the contact’s name and number, **or** a sealed company office telephone bill / bank statement | Employees on corporate pooled mobile plans lack personal-name bills—use the sealed company telephone or bank statement option upfront |
 | Trademark certificate &amp; authorization (if applicable) | Trademark registration certificate plus signed authorization letter if owned by a parent or sister entity | Requesting a brand account name owned by Group HQ while registering an operating subsidiary without a signed authorization chain |
 
-Consider two common corporate setups: a European university recruiting international students or a hospitality group operating as “Harbour House” under a separate management company. In both cases, register the legal entity named on the certificate, then attach the trademark certificate or group authorization letter supporting the public-facing account name so the reviewer does not have to return the file for clarification.
+Consider two common corporate setups: a [European university recruiting international students](/insights/china-social-media-for-universities/) or a hospitality group operating as “Harbour House” under a separate management company. In both cases, register the legal entity named on the certificate, then attach the trademark certificate or group authorization letter supporting the public-facing account name so the reviewer does not have to return the file for clarification.
 
 ## How do you register, submit verification and protect admin control?
 
 1. **Confirm country eligibility and admin governance.** Open the [Weixin Official Accounts Platform](https://mp.weixin.qq.com/), click **Register now**, and check that your company’s registration country appears in the selector. Before binding a personal WeChat QR code as the primary administrator, ensure that person is a trusted company representative—never bind primary legal admin control to an external vendor’s personal account.
 2. **Create the Service Account shell.** Enter the corporate details and proposed account profile carefully. Agree internally who receives verification phone calls or emails from the review team across time zones. [Tencent’s registration walkthrough](https://kf.qq.com/faq/180312zQjeYV180312FNNbmA.html)
-3. **Upload the verification file and pay the review fee.** Sign in to the dashboard, open **Weixin Verification**, upload your scanned evidence pack, and pay the **USD 99** application fee. Verification is required before an overseas Service Account can publish and operate normally.
+3. **Upload the verification file and pay the review fee.** Sign in to the dashboard, open **Weixin Verification**, upload your scanned evidence pack, and pay the **USD 99** application fee (payable via WeChat Pay or major international credit cards including Visa, MasterCard, American Express and UnionPay). Verification is required before an overseas Service Account can publish and operate normally.
 4. **Monitor status and respond promptly.** Check **Settings → Weixin Verification → View** during the review window. If the third-party verification reviewer requests a clearer scan or supplemental authorization letter, respond within the stated window so the application does not close as incomplete. [Tencent’s verification and status FAQ](https://kf.qq.com/faq/190723aQvMR31907233IF7FV.html)
 
 <figure class="article-diagram"><img src="/insights/assets/diagrams/wechat-registration-timeline.svg" alt="Two-track timeline showing four WeChat overseas Service Account registration stages alongside three parallel editorial, menu, and enquiry preparation tasks during Tencent's 7 to 15 working day verification review." width="1408" height="792" loading="lazy"><figcaption>Run editorial drafting, menu mapping and enquiry testing in parallel while Tencent reviews your verification file.</figcaption></figure>

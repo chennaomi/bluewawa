@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" width="1408" height="792" viewBox="0 0 1408 792" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Three compliant pathways moving buyers from Rednote discovery to WeChat conversion</title>
+  <desc id="svg-desc">Diagram connecting Rednote search discovery to WeChat Service Account and WeCom conversion through three compliant bridges: official Rednote DM and Juguang lead tools, cross-platform Chinese brand-name search recall in Weixin Search, and post-enquiry or post-booking WeChat onboarding.</desc>
+  <defs>
+    <filter id="card-shadow" filterUnits="userSpaceOnUse" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#182E66" flood-opacity="0.06" />
+    </filter>
+    <clipPath id="clip-left"><rect x="72" y="206" width="346" height="432" rx="14" /></clipPath>
+    <clipPath id="clip-right"><rect x="990" y="206" width="346" height="432" rx="14" /></clipPath>
+  </defs>
+
+  <rect width="1408" height="792" fill="#FAF6EE" />
+
+  <g id="header">
+    <text x="72" y="90" font-family="Georgia, 'Playfair Display', serif" font-size="38" font-weight="700" fill="#182E66">Bridge Rednote Discovery to WeChat Compliantly</text>
+    <text x="72" y="126" font-family="'Inter', -apple-system, sans-serif" font-size="18.8" font-weight="400" fill="#3E4C63">Avoid off-platform diversion penalties by combining native lead tools, brand-search recall and post-enquiry handoffs</text>
+    <line x1="72" y1="154" x2="1336" y2="154" stroke="#D8D0C2" stroke-width="1.2" />
+  </g>
+
+  <!-- Left column: Rednote Discovery -->
+  <g id="rednote-column">
+    <rect x="72" y="206" width="346" height="432" rx="14" fill="#FFFDF8" filter="url(#card-shadow)" />
+    <g clip-path="url(#clip-left)"><rect x="72" y="206" width="346" height="13" fill="#D9384A" /></g>
+    <rect x="72" y="206" width="346" height="432" rx="14" fill="none" stroke="#D9384A" stroke-width="2" />
+    <text x="100" y="254" font-family="'Inter', sans-serif" font-size="12.5" font-weight="700" fill="#D9384A" letter-spacing="0.8">STAGE 1 · PUBLIC DISCOVERY</text>
+    <text x="100" y="288" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#182E66">Rednote (Xiaohongshu)</text>
+    <line x1="100" y1="308" x2="390" y2="308" stroke="#E5DEC9" stroke-width="1.2" />
+    <text x="100" y="340" font-family="'Inter', sans-serif" font-size="15.5" fill="#232B3D">
+      <tspan x="100" dy="0">• Verified Professional Account</tspan>
+      <tspan x="112" dy="22">(RMB 600/yr) &amp; clear Chinese</tspan>
+      <tspan x="112" dy="22">brand name</tspan>
+      <tspan x="100" dy="28">• Search-led buyer Q&amp;A notes</tspan>
+      <tspan x="112" dy="22">&amp; Pugongying KOC proof</tspan>
+      <tspan x="100" dy="28">• Helpful public comment replies</tspan>
+    </text>
+    <rect x="98" y="494" width="294" height="116" rx="10" fill="#FDF2F2" stroke="#D9384A" stroke-width="1.5" />
+    <text x="114" y="522" font-family="'Inter', sans-serif" font-size="12.5" font-weight="700" fill="#B42334" letter-spacing="0.6">NEVER POST OR DM:</text>
+    <text x="114" y="546" font-family="'Inter', sans-serif" font-size="14" fill="#3D1D22">
+      <tspan x="114" dy="0">Raw WeChat IDs, QR codes, URLs</tspan>
+      <tspan x="114" dy="21">or coded homophones (&quot;+V&quot; or</tspan>
+      <tspan x="114" dy="21">&quot;威信&quot;) - triggers reach penalties</tspan>
+    </text>
+  </g>
+
+  <!-- Middle column: 3 Compliant Bridges -->
+  <g id="compliant-bridges">
+    <text x="704" y="192" font-family="'Inter', sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#182E66" text-anchor="middle">THREE COMPLIANT BRIDGES</text>
+
+    <!-- Bridge A -->
+    <rect x="468" y="212" width="472" height="128" rx="12" fill="#FFFFFF" stroke="#BD5A3D" stroke-width="2" filter="url(#card-shadow)" />
+    <rect x="492" y="232" width="102" height="24" rx="12" fill="#BD5A3D" />
+    <text x="543" y="248" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.7">ROUTE A</text>
+    <text x="608" y="250" font-family="Georgia, serif" font-size="19" font-weight="700" fill="#182E66">Native Rednote Lead Tools</text>
+    <text x="492" y="282" font-family="'Inter', sans-serif" font-size="14.5" fill="#2E3748">
+      <tspan x="492" dy="0">Use Professional Account DM triage &amp; eligible Juguang</tspan>
+      <tspan x="492" dy="21">lead forms or authorized business cards inside Rednote.</tspan>
+    </text>
+
+    <!-- Bridge B -->
+    <rect x="468" y="358" width="472" height="128" rx="12" fill="#182E66" filter="url(#card-shadow)" />
+    <rect x="492" y="378" width="102" height="24" rx="12" fill="#FFCE06" />
+    <text x="543" y="394" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#182E66" text-anchor="middle" letter-spacing="0.7">ROUTE B</text>
+    <text x="608" y="396" font-family="Georgia, serif" font-size="19" font-weight="700" fill="#FFFFFF">Branded Weixin Search Recall</text>
+    <text x="492" y="428" font-family="'Inter', sans-serif" font-size="14.5" fill="#DCE4F5">
+      <tspan x="492" dy="0">Match your exact Chinese brand name across both apps so</tspan>
+      <tspan x="492" dy="21">buyers searching in WeChat land on your official profile.</tspan>
+    </text>
+
+    <!-- Bridge C -->
+    <rect x="468" y="504" width="472" height="128" rx="12" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2" filter="url(#card-shadow)" />
+    <rect x="492" y="524" width="102" height="24" rx="12" fill="#1F7A4C" />
+    <text x="543" y="540" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.7">ROUTE C</text>
+    <text x="608" y="542" font-family="Georgia, serif" font-size="19" font-weight="700" fill="#182E66">Post-Enquiry &amp; Offline QR</text>
+    <text x="492" y="574" font-family="'Inter', sans-serif" font-size="14.5" fill="#2E3748">
+      <tspan x="492" dy="0">Invite confirmed enquiries, event RSVPs, hotel guests or</tspan>
+      <tspan x="492" dy="21">parcel recipients to scan into WeChat for ongoing care.</tspan>
+    </text>
+
+    <!-- Arrows Left -> Middle -> Right -->
+    <g stroke="#182E66" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="424" y1="276" x2="460" y2="276" /><polyline points="453,270 461,276 453,282" />
+      <line x1="424" y1="422" x2="460" y2="422" /><polyline points="453,416 461,422 453,428" />
+      <line x1="424" y1="568" x2="460" y2="568" /><polyline points="453,562 461,568 453,574" />
+      <line x1="946" y1="276" x2="982" y2="276" /><polyline points="975,270 983,276 975,282" />
+      <line x1="946" y1="422" x2="982" y2="422" /><polyline points="975,416 983,422 975,428" />
+      <line x1="946" y1="568" x2="982" y2="568" /><polyline points="975,562 983,568 975,574" />
+    </g>
+  </g>
+
+  <!-- Right column: WeChat Conversion & Retention -->
+  <g id="wechat-column">
+    <rect x="990" y="206" width="346" height="432" rx="14" fill="#FFFDF8" filter="url(#card-shadow)" />
+    <g clip-path="url(#clip-right)"><rect x="990" y="206" width="346" height="13" fill="#1F7A4C" /></g>
+    <rect x="990" y="206" width="346" height="432" rx="14" fill="none" stroke="#1F7A4C" stroke-width="2" />
+    <text x="1018" y="254" font-family="'Inter', sans-serif" font-size="12.5" font-weight="700" fill="#1F7A4C" letter-spacing="0.8">STAGE 2 · OWNED CONVERSION</text>
+    <text x="1018" y="288" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#182E66">WeChat Ecosystem</text>
+    <line x1="1018" y1="308" x2="1308" y2="308" stroke="#E5DEC9" stroke-width="1.2" />
+    <text x="1018" y="340" font-family="'Inter', sans-serif" font-size="15.5" fill="#232B3D">
+      <tspan x="1018" dy="0">• Verified Service Account hub</tspan>
+      <tspan x="1030" dy="22">(USD 99/yr overseas) &amp; menu</tspan>
+      <tspan x="1018" dy="28">• Evergreen specs, pricing &amp;</tspan>
+      <tspan x="1030" dy="22">Chinese decision guides</tspan>
+      <tspan x="1018" dy="28">• Mobile H5 form or Mini Program</tspan>
+      <tspan x="1018" dy="28">• WeCom 1-to-1 advisor follow-up</tspan>
+    </text>
+    <rect x="1016" y="508" width="294" height="102" rx="10" fill="#EDF6F1" stroke="#1F7A4C" stroke-width="1.5" />
+    <text x="1032" y="535" font-family="'Inter', sans-serif" font-size="12.5" font-weight="700" fill="#165B38" letter-spacing="0.6">CROSS-APP ATTRIBUTION:</text>
+    <text x="1032" y="559" font-family="'Inter', sans-serif" font-size="14" fill="#1E352A">
+      <tspan x="1032" dy="0">Track Weixin Search brand lift +</tspan>
+      <tspan x="1032" dy="21">one &quot;Where did you find us?&quot; field</tspan>
+    </text>
+  </g>
+
+  <!-- Footer rule -->
+  <g id="footer-bar">
+    <rect x="72" y="676" width="1264" height="54" rx="10" fill="none" stroke="#8C877E" stroke-width="1.4" stroke-dasharray="6 5" />
+    <text x="704" y="709" font-family="'Inter', sans-serif" font-size="15.4" text-anchor="middle">
+      <tspan font-weight="700" fill="#182E66" letter-spacing="0.4">PREREQUISITE FOR SEAMLESS RECALL:</tspan>
+      <tspan dx="6" font-weight="400" fill="#1E2430">Lock one identical Chinese brand name before verifying your Rednote and WeChat accounts</tspan>
+    </text>
+  </g>
+</svg>

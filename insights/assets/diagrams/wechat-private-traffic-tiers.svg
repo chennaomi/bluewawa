@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" width="1408" height="792" viewBox="0 0 1408 792" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Choosing the right WeChat private-traffic and WeCom operating layer</title>
+  <desc id="svg-desc">Three-tier architecture comparing Service Account 48-hour inbox replies, WeCom 1-to-1 advisor follow-up with WeChat Customer Service, and curated WeCom customer groups.</desc>
+  <defs>
+    <filter id="card-shadow" filterUnits="userSpaceOnUse" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#182E66" flood-opacity="0.06" />
+    </filter>
+    <clipPath id="clip-t1"><rect x="72" y="324" width="388" height="332" rx="14" /></clipPath>
+    <clipPath id="clip-t3"><rect x="948" y="324" width="388" height="332" rx="14" /></clipPath>
+  </defs>
+
+  <rect width="1408" height="792" fill="#FAF6EE" />
+
+  <g id="header">
+    <text x="72" y="90" font-family="Georgia, 'Playfair Display', serif" font-size="38" font-weight="700" fill="#182E66">Choose the Lightest Private-Traffic Layer That Fits</text>
+    <text x="72" y="126" font-family="'Inter', -apple-system, sans-serif" font-size="19" font-weight="400" fill="#3E4C63">Upgrade from Service Account replies to WeCom 1-to-1 advisors or groups only when follow-up requires it</text>
+    <line x1="72" y1="154" x2="1336" y2="154" stroke="#D8D0C2" stroke-width="1.2" />
+  </g>
+
+  <!-- Decision root -->
+  <g id="decision-root">
+    <g fill="none" stroke="#182E66" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="704" y1="234" x2="704" y2="314" />
+      <path d="M 704 258 Q 704 274 688 274 L 282 274 Q 266 274 266 290 L 266 314" />
+      <path d="M 704 258 Q 704 274 720 274 L 1126 274 Q 1142 274 1142 290 L 1142 314" />
+      <polyline points="258,306 266,316 274,306" />
+      <polyline points="696,306 704,316 712,306" />
+      <polyline points="1134,306 1142,316 1150,306" />
+    </g>
+    <rect x="334" y="176" width="740" height="58" rx="29" fill="#182E66" filter="url(#card-shadow)" />
+    <text x="704" y="212" font-family="'Inter', sans-serif" font-size="20" font-weight="700" fill="#FFCE06" text-anchor="middle">How long does a buyer need human follow-up after first contact?</text>
+  </g>
+
+  <!-- Tier 1 -->
+  <g id="tier-1">
+    <rect x="72" y="324" width="388" height="332" rx="14" fill="#FFFDF8" filter="url(#card-shadow)" />
+    <g clip-path="url(#clip-t1)"><rect x="72" y="324" width="388" height="13" fill="#1F7A4C" /></g>
+    <rect x="72" y="324" width="388" height="332" rx="14" fill="none" stroke="#1F7A4C" stroke-width="2" />
+    <g transform="translate(266, 396)">
+      <path d="M-36-24h56q10 0 10 10v24q0 10-10 10H-6l-14 12 2-12h-18q-10 0-10-10v-24q0-10 10-10z" fill="#EDF6F1" stroke="#182E66" stroke-width="2.3" stroke-linejoin="round" />
+      <text x="-8" y="3" font-family="'Inter', sans-serif" font-size="14" font-weight="700" fill="#1F7A4C" text-anchor="middle">48h</text>
+      <circle cx="28" cy="14" r="13" fill="#FFCE06" stroke="#182E66" stroke-width="2" />
+      <polyline points="23,14 27,18 34,10" fill="none" stroke="#182E66" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <text x="102" y="468" font-family="'Inter', sans-serif" font-size="13" font-weight="700" fill="#1F7A4C" letter-spacing="0.6">TIER 1 · FAST SINGLE-STEP Q&amp;A</text>
+    <text x="102" y="499" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#182E66">Service Account + H5</text>
+    <line x1="102" y1="518" x2="430" y2="518" stroke="#E5DEC9" stroke-width="1.2" />
+    <text x="102" y="546" font-family="'Inter', sans-serif" font-size="15.5" fill="#232B3D">
+      <tspan x="102" dy="0">• User message opens a 48-hour</tspan>
+      <tspan x="114" dy="23">reply window (up to 5 replies)</tspan>
+      <tspan x="102" dy="27">• H5 form routes complex leads</tspan>
+      <tspan x="114" dy="23">to email or booking desk</tspan>
+    </text>
+  </g>
+
+  <!-- Tier 2 -->
+  <g id="tier-2">
+    <rect x="510" y="324" width="388" height="332" rx="14" fill="#FFFDF8" stroke="#BD5A3D" stroke-width="3" filter="url(#card-shadow)" />
+    <g transform="translate(704, 396)">
+      <rect x="-34" y="-30" width="68" height="62" rx="8" fill="#FDF2EE" stroke="#182E66" stroke-width="2.3" />
+      <circle cx="-10" cy="-6" r="9" fill="#BD5A3D" />
+      <path d="M-24 18c2-8 8-11 14-11s12 3 14 11" fill="#BD5A3D" />
+      <line x1="10" y1="-10" x2="24" y2="-10" stroke="#182E66" stroke-width="2.2" stroke-linecap="round" />
+      <line x1="10" y1="2" x2="22" y2="2" stroke="#182E66" stroke-width="2.2" stroke-linecap="round" />
+      <line x1="10" y1="14" x2="24" y2="14" stroke="#1F7A4C" stroke-width="2.2" stroke-linecap="round" />
+    </g>
+    <text x="540" y="468" font-family="'Inter', sans-serif" font-size="13" font-weight="700" fill="#BD5A3D" letter-spacing="0.6">TIER 2 · MULTI-WEEK DECISIONS</text>
+    <text x="540" y="499" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#182E66">WeCom 1-to-1 Advisor</text>
+    <line x1="540" y1="518" x2="868" y2="518" stroke="#E5DEC9" stroke-width="1.2" />
+    <text x="540" y="546" font-family="'Inter', sans-serif" font-size="15.5" fill="#232B3D">
+      <tspan x="540" dy="0">• WeChat Customer Service links</tspan>
+      <tspan x="552" dy="23">across articles, video &amp; H5</tspan>
+      <tspan x="540" dy="27">• Ongoing 1-to-1 WeChat chat;</tspan>
+      <tspan x="552" dy="23">company retains contact list</tspan>
+    </text>
+  </g>
+
+  <!-- Tier 3 -->
+  <g id="tier-3">
+    <rect x="948" y="324" width="388" height="332" rx="14" fill="#FFFDF8" filter="url(#card-shadow)" />
+    <g clip-path="url(#clip-t3)"><rect x="948" y="324" width="388" height="13" fill="#182E66" /></g>
+    <rect x="948" y="324" width="388" height="332" rx="14" fill="none" stroke="#182E66" stroke-width="2" />
+    <g transform="translate(1142, 396)">
+      <circle cx="-18" cy="-4" r="12" fill="#EEF2FA" stroke="#182E66" stroke-width="2.2" />
+      <circle cx="18" cy="-4" r="12" fill="#EEF2FA" stroke="#182E66" stroke-width="2.2" />
+      <circle cx="0" cy="8" r="14" fill="#FFCE06" stroke="#182E66" stroke-width="2.3" />
+      <text x="0" y="13" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#182E66" text-anchor="middle">VIP</text>
+    </g>
+    <text x="978" y="468" font-family="'Inter', sans-serif" font-size="13" font-weight="700" fill="#182E66" letter-spacing="0.6">TIER 3 · SHARED COHORT VALUE</text>
+    <text x="978" y="499" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#182E66">Curated WeCom Groups</text>
+    <line x1="978" y1="518" x2="1306" y2="518" stroke="#E5DEC9" stroke-width="1.2" />
+    <text x="978" y="546" font-family="'Inter', sans-serif" font-size="15.5" fill="#232B3D">
+      <tspan x="978" dy="0">• Purpose-bound cohorts (event</tspan>
+      <tspan x="990" dy="23">guests, student intakes, VIPs)</tspan>
+      <tspan x="978" dy="27">• Named moderator &amp; calendar;</tspan>
+      <tspan x="990" dy="23">never dump cold unvetted leads</tspan>
+    </text>
+  </g>
+
+  <!-- Governance bar -->
+  <g id="governance-bar">
+    <rect x="72" y="684" width="1264" height="52" rx="10" fill="none" stroke="#8C877E" stroke-width="1.4" stroke-dasharray="6 5" />
+    <text x="704" y="716" font-family="'Inter', sans-serif" font-size="15.3" text-anchor="middle">
+      <tspan font-weight="700" fill="#182E66" letter-spacing="0.4">GOVERNANCE RULE:</tspan>
+      <tspan dx="6" font-weight="400" fill="#1E2430">Never keep brand leads on staff personal WeChat accounts · Check overseas WeCom limits early · Respect opt-outs</tspan>
+    </text>
+  </g>
+</svg>

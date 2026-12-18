@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 600 315" role="img" aria-labelledby="title desc">
+  <title id="title">Student recruitment</title>
+  <desc id="desc">A graduation cap rests above an open campus guide with a gold ribbon seal beside the words “Student recruitment.”</desc>
+  <style>
+    svg { --paper: #F2E5D5; --ink: #192D4E; --accent: #CA5E43; --gold: #ECB956; --mint: #8EB6A0; --cream: #FFFDF7; }
+  </style>
+  <rect width="600" height="315" fill="var(--paper)"/>
+  <g fill="var(--ink)" font-family="Georgia, 'Times New Roman', serif" font-size="45" letter-spacing="-1.5">
+    <text x="33" y="148">Student</text>
+    <text x="33" y="196" font-style="italic">recruitment</text>
+  </g>
+  <g transform="translate(294 -10) scale(1.06)" stroke="var(--ink)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Open campus prospectus book -->
+    <g transform="rotate(5 156 196)">
+      <path d="M58 148c32-8 62-4 92 10v82c-30-14-60-18-92-10z" fill="var(--mint)"/>
+      <path d="M242 148c-32-8-62-4-92 10v82c30-14 60-18 92-10z" fill="var(--mint)"/>
+      <path d="M64 142c30-8 58-4 86 10v78c-28-14-56-18-86-10z" fill="var(--cream)"/>
+      <path d="M236 142c-30-8-58-4-86 10v78c28-14 56-18 86-10z" fill="var(--cream)"/>
+      <path d="M80 164h48M80 178h52M80 192h36M170 164h48M170 178h44" fill="none"/>
+      <path d="M188 202v36l10-8 10 8v-36z" fill="var(--accent)"/>
+      <circle cx="198" cy="200" r="11" fill="var(--gold)"/>
+    </g>
+    <!-- Graduation mortarboard cap -->
+    <g transform="rotate(-8 148 92)">
+      <path d="M108 98v24c0 12 20 20 44 20s44-8 44-20V98z" fill="var(--accent)"/>
+      <polygon points="68,90 152,58 236,90 152,122" fill="var(--ink)"/>
+      <circle cx="152" cy="90" r="4.5" fill="var(--gold)"/>
+      <path d="M152 90l58 22v28" fill="none" stroke="var(--gold)" stroke-width="2.8"/>
+      <circle cx="210" cy="142" r="5" fill="var(--gold)"/>
+    </g>
+  </g>
+</svg>

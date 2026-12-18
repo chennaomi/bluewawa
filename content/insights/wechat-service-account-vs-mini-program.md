@@ -17,7 +17,7 @@
   "serviceLabel": "Explore WeChat marketing services",
   "relatedGuides": [
     {"slug": "wechat-official-account-registration", "reason": "Check the overseas Service Account registration route"},
-    {"slug": "wechat-launch-checklist", "reason": "Test the customer journey before launch"}
+    {"slug": "wechat-private-traffic-crm", "reason": "Next: choose between 48-hour Service Account replies and WeCom"}
   ]
 }
 ---

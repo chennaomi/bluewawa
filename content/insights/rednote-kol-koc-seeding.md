@@ -58,7 +58,7 @@ Confirm your verified brand profile prerequisites first in our [Rednote account 
 
 Assign different creators **distinct buyer questions** rather than paying ten accounts to repeat the same translated brand slogan. Readers researching a foreign brand on Rednote compare multiple notes side by side; identical talking points immediately signal scripted advertising and depress saves.
 
-Consider an **illustrative seeding wave for an overseas sensitive-skin body-care brand** testing demand before opening a domestic storefront:
+Consider an **illustrative seeding wave for an overseas sensitive-skin body-care brand** testing demand before opening a domestic storefront (for cosmetics claim guardrails, see our [Rednote beauty and skincare brand guide](/insights/rednote-beauty-skincare-marketing/)):
 
 - **Angle 1 — Daily problem & climate context (KOC cluster):** Dry winter indoor heating or post-swim skin tightness, showing real texture, absorption speed and scent notes in ordinary bathroom lighting.
 - **Angle 2 — Formulation & suitability Q&A (Mid-tier skincare specialist):** Explaining key ingredients in compliant everyday Chinese—avoiding restricted medical or absolute efficacy claims—and clarifying who the formula suits and who should skip it.

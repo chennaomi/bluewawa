@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" width="1408" height="792" viewBox="0 0 1408 792" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Compliant Rednote claim reframing and Pugongying seeding workflow for overseas beauty brands</title>
+  <desc id="svg-desc">Three-column diagram showing prohibited medical and special-cosmetic claims on the left, compliant sensory and climate-routine Rednote angles in the center, and a buffered cross-border Pugongying seeding workflow on the right.</desc>
+  <defs>
+    <filter id="card-shadow" filterUnits="userSpaceOnUse" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#182E66" flood-opacity="0.06" />
+    </filter>
+    <clipPath id="clip-col1"><rect x="72" y="206" width="376" height="434" rx="14" /></clipPath>
+    <clipPath id="clip-col3"><rect x="960" y="206" width="376" height="434" rx="14" /></clipPath>
+  </defs>
+
+  <rect width="1408" height="792" fill="#FAF6EE" />
+
+  <g id="header">
+    <text x="72" y="90" font-family="Georgia, 'Playfair Display', serif" font-size="37" font-weight="700" fill="#182E66">Reframe Global Beauty Claims Before Seeding on Rednote</text>
+    <text x="72" y="126" font-family="'Inter', -apple-system, sans-serif" font-size="18.8" font-weight="400" fill="#3E4C63">Replace prohibited medical or uncertified efficacy language with everyday routine scenarios and buffered KOC testing</text>
+    <line x1="72" y1="154" x2="1336" y2="154" stroke="#D8D0C2" stroke-width="1.2" />
+  </g>
+
+  <!-- Column 1: High-risk claims to strip -->
+  <g id="col-avoid">
+    <rect x="72" y="206" width="376" height="434" rx="14" fill="#FFFDFB" filter="url(#card-shadow)" />
+    <g clip-path="url(#clip-col1)"><rect x="72" y="206" width="376" height="13" fill="#C93B4B" /></g>
+    <rect x="72" y="206" width="376" height="434" rx="14" fill="none" stroke="#C93B4B" stroke-width="2" />
+    <text x="100" y="254" font-family="'Inter', sans-serif" font-size="12.5" font-weight="700" fill="#C93B4B" letter-spacing="0.8">01 · STRIP FROM GLOBAL BRIEF</text>
+    <text x="100" y="288" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#182E66">High-Risk Claims</text>
+    <line x1="100" y1="308" x2="420" y2="308" stroke="#EADFD8" />
+    <text x="100" y="340" font-family="'Inter', sans-serif" font-size="15.2" fill="#2A1E22">
+      <tspan x="100" dy="0" font-weight="700" fill="#B42334">✕ &quot;Cosmeceutical&quot; (药妆 / 医美级)</tspan>
+      <tspan x="116" dy="22">Banned across cosmetics copy</tspan>
+      <tspan x="100" dy="30" font-weight="700" fill="#B42334">✕ Medical &amp; disease vocabulary</tspan>
+      <tspan x="116" dy="22">Eczema, dermatitis, 抗炎 / 消炎,</tspan>
+      <tspan x="116" dy="21">prescription or &quot;cell regeneration&quot;</tspan>
+      <tspan x="100" dy="30" font-weight="700" fill="#B42334">✕ Unregistered special efficacy</tspan>
+      <tspan x="116" dy="22">Whitening, spot-fading, SPF or</tspan>
+      <tspan x="116" dy="21">anti-hair-loss without NMPA cert</tspan>
+      <tspan x="100" dy="30" font-weight="700" fill="#B42334">✕ Absolute superlatives</tspan>
+      <tspan x="116" dy="22">&quot;#1&quot;, &quot;100% effective&quot;, &quot;instant&quot;</tspan>
+    </text>
+  </g>
+
+  <!-- Column 2: Compliant Rednote Angles -->
+  <g id="col-angles">
+    <text x="704" y="192" font-family="'Inter', sans-serif" font-size="12.8" font-weight="700" letter-spacing="1.1" fill="#182E66" text-anchor="middle">02 · REFRAME INTO COMPLIANT ANGLES</text>
+
+    <rect x="492" y="212" width="424" height="130" rx="12" fill="#FFFFFF" stroke="#182E66" stroke-width="2" filter="url(#card-shadow)" />
+    <rect x="516" y="232" width="98" height="23" rx="11.5" fill="#182E66" />
+    <text x="565" y="248" font-family="'Inter', sans-serif" font-size="10.8" font-weight="700" fill="#FFCE06" text-anchor="middle" letter-spacing="0.7">ANGLE A</text>
+    <text x="626" y="250" font-family="Georgia, serif" font-size="18.5" font-weight="700" fill="#182E66">Texture &amp; Layering Fit</text>
+    <text x="516" y="281" font-family="'Inter', sans-serif" font-size="14.5" fill="#2E3748">
+      <tspan x="516" dy="0">Show real finish, absorption speed, scent notes</tspan>
+      <tspan x="516" dy="21">&amp; whether it pills under morning sunscreen/makeup.</tspan>
+    </text>
+
+    <rect x="492" y="358" width="424" height="130" rx="12" fill="#182E66" filter="url(#card-shadow)" />
+    <rect x="516" y="378" width="98" height="23" rx="11.5" fill="#FFCE06" />
+    <text x="565" y="394" font-family="'Inter', sans-serif" font-size="10.8" font-weight="700" fill="#182E66" text-anchor="middle" letter-spacing="0.7">ANGLE B</text>
+    <text x="626" y="396" font-family="Georgia, serif" font-size="18.5" font-weight="700" fill="#FFFFFF">Climate &amp; Moment Routine</text>
+    <text x="516" y="427" font-family="'Inter', sans-serif" font-size="14.5" fill="#DCE4F5">
+      <tspan x="516" dy="0">Anchor to dry winter indoor heating, humid summer</tspan>
+      <tspan x="516" dy="21">commutes, long-haul flights or gym-bag travel sizes.</tspan>
+    </text>
+
+    <rect x="492" y="504" width="424" height="130" rx="12" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2" filter="url(#card-shadow)" />
+    <rect x="516" y="524" width="98" height="23" rx="11.5" fill="#1F7A4C" />
+    <text x="565" y="540" font-family="'Inter', sans-serif" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.7">ANGLE C</text>
+    <text x="626" y="542" font-family="Georgia, serif" font-size="18.5" font-weight="700" fill="#182E66">Honest Suitability Q&amp;A</text>
+    <text x="516" y="573" font-family="'Inter', sans-serif" font-size="14.5" fill="#2E3748">
+      <tspan x="516" dy="0">Explain hero ingredients in plain Chinese and state</tspan>
+      <tspan x="516" dy="21">clearly which skin/hair types fit vs should skip.</tspan>
+    </text>
+
+    <!-- Arrows -->
+    <g stroke="#182E66" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="454" y1="423" x2="484" y2="423" /><polyline points="477,417 485,423 477,429" />
+      <line x1="922" y1="423" x2="952" y2="423" /><polyline points="945,417 953,423 945,429" />
+    </g>
+  </g>
+
+  <!-- Column 3: Cross-Border Seeding Execution -->
+  <g id="col-execution">
+    <rect x="960" y="206" width="376" height="434" rx="14" fill="#FFFDF8" filter="url(#card-shadow)" />
+    <g clip-path="url(#clip-col3)"><rect x="960" y="206" width="376" height="13" fill="#BD5A3D" /></g>
+    <rect x="960" y="206" width="376" height="434" rx="14" fill="none" stroke="#BD5A3D" stroke-width="2" />
+    <text x="988" y="254" font-family="'Inter', sans-serif" font-size="12.5" font-weight="700" fill="#BD5A3D" letter-spacing="0.8">03 · RUN VIA PUGONGYING</text>
+    <text x="988" y="288" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#182E66">Cross-Border Execution</text>
+    <line x1="988" y1="308" x2="1308" y2="308" stroke="#E5DEC9" />
+    <text x="988" y="340" font-family="'Inter', sans-serif" font-size="15.2" fill="#232B3D">
+      <tspan x="988" dy="0">1. Verify Professional Account</tspan>
+      <tspan x="1004" dy="22">(RMB 600/yr) &amp; brand trademark</tspan>
+      <tspan x="988" dy="30">2. Customs-clear bulk samples</tspan>
+      <tspan x="1004" dy="22">first + insert bilingual fact card</tspan>
+      <tspan x="988" dy="30">3. Allow 7-14 days real testing</tspan>
+      <tspan x="1004" dy="22">after parcel sign-off</tspan>
+      <tspan x="988" dy="30">4. Place disclosed Pugongying</tspan>
+      <tspan x="1004" dy="22">orders &amp; pre-audit draft claims</tspan>
+      <tspan x="988" dy="30">5. Clarify legitimate purchase</tspan>
+      <tspan x="1004" dy="22">channel without off-app links</tspan>
+    </text>
+  </g>
+
+  <!-- Footer bar -->
+  <g id="footer-bar">
+    <rect x="72" y="676" width="1264" height="54" rx="10" fill="none" stroke="#8C877E" stroke-width="1.4" stroke-dasharray="6 5" />
+    <text x="704" y="709" font-family="'Inter', sans-serif" font-size="15.2" text-anchor="middle">
+      <tspan font-weight="700" fill="#182E66" letter-spacing="0.4">EVIDENCE &amp; DISCLOSURE RULE:</tspan>
+      <tspan dx="6" font-weight="400" fill="#1E2430">Back any numeric claim with third-party testing proof, state &quot;results vary&quot; &amp; never bypass Pugongying disclosure</tspan>
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" width="1408" height="792" viewBox="0 0 1408 792" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Dual-audience student and parent recruitment journey across Rednote and WeChat</title>
+  <desc id="svg-desc">Two-track recruitment matrix across shortlisting, application open days, and offer conversion showing students researching campus reality on Rednote while parents verify official details, livestreams, and WeCom advisors on WeChat.</desc>
+  <defs>
+    <filter id="card-shadow" filterUnits="userSpaceOnUse" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#182E66" flood-opacity="0.06" />
+    </filter>
+  </defs>
+
+  <rect width="1408" height="792" fill="#FAF6EE" />
+
+  <g id="header">
+    <text x="72" y="88" font-family="Georgia, 'Playfair Display', serif" font-size="37" font-weight="700" fill="#182E66">Serve Students on Rednote &amp; Parents on WeChat</text>
+    <text x="72" y="124" font-family="'Inter', -apple-system, sans-serif" font-size="18.8" font-weight="400" fill="#3E4C63">Coordinate both decision-makers across the 12-to-18-month international admissions cycle</text>
+    <line x1="72" y1="150" x2="1336" y2="150" stroke="#D8D0C2" stroke-width="1.2" />
+  </g>
+
+  <!-- Stage column headers -->
+  <g id="stage-headers" font-family="'Inter', sans-serif" font-size="13" font-weight="700" letter-spacing="0.9">
+    <rect x="292" y="168" width="328" height="36" rx="18" fill="#182E66" />
+    <text x="456" y="191" fill="#FFCE06" text-anchor="middle">01 · SHORTLISTING (12-18 MO)</text>
+
+    <rect x="644" y="168" width="328" height="36" rx="18" fill="#182E66" />
+    <text x="808" y="191" fill="#FFCE06" text-anchor="middle">02 · APPLICATION &amp; OPEN DAYS</text>
+
+    <rect x="996" y="168" width="340" height="36" rx="18" fill="#182E66" />
+    <text x="1166" y="191" fill="#FFCE06" text-anchor="middle">03 · OFFER &amp; PRE-DEPARTURE</text>
+  </g>
+
+  <!-- Track 1: Students on Rednote -->
+  <g id="track-student">
+    <rect x="72" y="224" width="198" height="204" rx="14" fill="#D9384A" filter="url(#card-shadow)" />
+    <text x="96" y="274" font-family="'Inter', sans-serif" font-size="12" font-weight="700" fill="#FFE3E6" letter-spacing="0.8">DECISION MAKER A</text>
+    <text x="96" y="308" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#FFFFFF">Students</text>
+    <text x="96" y="336" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#FFCE06">on Rednote</text>
+    <text x="96" y="372" font-family="'Inter', sans-serif" font-size="13.5" fill="#FFF5F6">
+      <tspan x="96" dy="0">Peer reality, course</tspan>
+      <tspan x="96" dy="19">fit &amp; daily life</tspan>
+    </text>
+
+    <!-- Cell 1A -->
+    <rect x="292" y="224" width="328" height="204" rx="14" fill="#FFFDF8" stroke="#D9384A" stroke-width="1.8" filter="url(#card-shadow)" />
+    <text x="316" y="260" font-family="Georgia, serif" font-size="19" font-weight="700" fill="#182E66">Campus &amp; Course Fit</text>
+    <line x1="316" y1="276" x2="596" y2="276" stroke="#EADFD8" />
+    <text x="316" y="304" font-family="'Inter', sans-serif" font-size="14.8" fill="#232B3D">
+      <tspan x="316" dy="0">• Real studio, lab &amp; seminar</tspan>
+      <tspan x="328" dy="21">workload explainers</tspan>
+      <tspan x="316" dy="25">• Walkability, dorm layouts &amp;</tspan>
+      <tspan x="328" dy="21">monthly living-cost notes</tspan>
+      <tspan x="316" dy="25">• Graduate career support facts</tspan>
+    </text>
+
+    <!-- Cell 2A -->
+    <rect x="644" y="224" width="328" height="204" rx="14" fill="#FFFDF8" stroke="#D9384A" stroke-width="1.8" filter="url(#card-shadow)" />
+    <text x="668" y="260" font-family="Georgia, serif" font-size="19" font-weight="700" fill="#182E66">Application Clarity</text>
+    <line x1="668" y1="276" x2="948" y2="276" stroke="#EADFD8" />
+    <text x="668" y="304" font-family="'Inter', sans-serif" font-size="14.8" fill="#232B3D">
+      <tspan x="668" dy="0">• Portfolio, personal statement</tspan>
+      <tspan x="680" dy="21">&amp; language-score checklists</tspan>
+      <tspan x="668" dy="25">• Current student ambassador</tspan>
+      <tspan x="680" dy="21">notes (via clear guidelines)</tspan>
+      <tspan x="668" dy="25">• Direct comment &amp; DM Q&amp;A</tspan>
+    </text>
+
+    <!-- Cell 3A -->
+    <rect x="996" y="224" width="340" height="204" rx="14" fill="#FFFDF8" stroke="#D9384A" stroke-width="1.8" filter="url(#card-shadow)" />
+    <text x="1020" y="260" font-family="Georgia, serif" font-size="19" font-weight="700" fill="#182E66">Arrival &amp; Belonging</text>
+    <line x1="1020" y1="276" x2="1312" y2="276" stroke="#EADFD8" />
+    <text x="1020" y="304" font-family="'Inter', sans-serif" font-size="14.8" fill="#232B3D">
+      <tspan x="1020" dy="0">• Airport-to-campus transit</tspan>
+      <tspan x="1032" dy="21">&amp; first-week setup guides</tspan>
+      <tspan x="1020" dy="25">• What to pack vs buy locally</tspan>
+      <tspan x="1020" dy="25">• Orientation week &amp; student</tspan>
+      <tspan x="1032" dy="21">society previews</tspan>
+    </text>
+  </g>
+
+  <!-- Track 2: Parents & Applicants on WeChat -->
+  <g id="track-parent">
+    <rect x="72" y="450" width="198" height="204" rx="14" fill="#1F7A4C" filter="url(#card-shadow)" />
+    <text x="96" y="500" font-family="'Inter', sans-serif" font-size="12" font-weight="700" fill="#DDF3E6" letter-spacing="0.8">DECISION MAKER B</text>
+    <text x="96" y="534" font-family="Georgia, serif" font-size="23" font-weight="700" fill="#FFFFFF">Parents</text>
+    <text x="96" y="562" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#FFCE06">on WeChat</text>
+    <text x="96" y="598" font-family="'Inter', sans-serif" font-size="13.5" fill="#EFFAF3">
+      <tspan x="96" dy="0">Official authority,</tspan>
+      <tspan x="96" dy="19">fees, safety &amp; 1-to-1</tspan>
+    </text>
+
+    <!-- Cell 1B -->
+    <rect x="292" y="450" width="328" height="204" rx="14" fill="#FFFDF8" stroke="#1F7A4C" stroke-width="1.8" filter="url(#card-shadow)" />
+    <text x="316" y="486" font-family="Georgia, serif" font-size="19" font-weight="700" fill="#182E66">Official Verification</text>
+    <line x1="316" y1="502" x2="596" y2="502" stroke="#DCE8E0" />
+    <text x="316" y="530" font-family="'Inter', sans-serif" font-size="14.8" fill="#232B3D">
+      <tspan x="316" dy="0">• Verified Service Account found</tspan>
+      <tspan x="328" dy="21">via Weixin Search brand query</tspan>
+      <tspan x="316" dy="25">• Degree accreditation, campus</tspan>
+      <tspan x="328" dy="21">safety &amp; official tuition tables</tspan>
+      <tspan x="316" dy="25">• Chinese digital prospectus menu</tspan>
+    </text>
+
+    <!-- Cell 2B -->
+    <rect x="644" y="450" width="328" height="204" rx="14" fill="#FFFDF8" stroke="#1F7A4C" stroke-width="1.8" filter="url(#card-shadow)" />
+    <text x="668" y="486" font-family="Georgia, serif" font-size="19" font-weight="700" fill="#182E66">Open Days &amp; Enquiry</text>
+    <line x1="668" y1="502" x2="948" y2="502" stroke="#DCE8E0" />
+    <text x="668" y="530" font-family="'Inter', sans-serif" font-size="14.8" fill="#232B3D">
+      <tspan x="668" dy="0">• Bilingual WeChat Channels</tspan>
+      <tspan x="680" dy="21">open-day livestream + RSVP card</tspan>
+      <tspan x="668" dy="25">• Mobile H5 enquiry form routed</tspan>
+      <tspan x="680" dy="21">to admissions CRM</tspan>
+      <tspan x="668" dy="25">• Scholarship deadline reminders</tspan>
+    </text>
+
+    <!-- Cell 3B -->
+    <rect x="996" y="450" width="340" height="204" rx="14" fill="#FFFDF8" stroke="#1F7A4C" stroke-width="1.8" filter="url(#card-shadow)" />
+    <text x="1020" y="486" font-family="Georgia, serif" font-size="19" font-weight="700" fill="#182E66">Offer Yield &amp; Cohort Care</text>
+    <line x1="1020" y1="502" x2="1312" y2="502" stroke="#DCE8E0" />
+    <text x="1020" y="530" font-family="'Inter', sans-serif" font-size="14.8" fill="#232B3D">
+      <tspan x="1020" dy="0">• WeCom 1-to-1 advisor for</tspan>
+      <tspan x="1032" dy="21">deposit, housing &amp; visa steps</tspan>
+      <tspan x="1020" dy="25">• Verified incoming-intake WeCom</tspan>
+      <tspan x="1032" dy="21">group for confirmed offer-holders</tspan>
+      <tspan x="1020" dy="25">• Parent pre-departure briefing</tspan>
+    </text>
+  </g>
+
+  <!-- Compliance bar -->
+  <g id="compliance-bar">
+    <rect x="72" y="680" width="1264" height="54" rx="10" fill="none" stroke="#8C877E" stroke-width="1.4" stroke-dasharray="6 5" />
+    <text x="704" y="713" font-family="'Inter', sans-serif" font-size="15.2" text-anchor="middle">
+      <tspan font-weight="700" fill="#182E66" letter-spacing="0.4">CHINA AD LAW ART. 24 RULE:</tspan>
+      <tspan dx="6" font-weight="400" fill="#1E2430">Never imply guaranteed admission, exam passes or job outcomes - state objective entry criteria &amp; verified support</tspan>
+    </text>
+  </g>
+</svg>

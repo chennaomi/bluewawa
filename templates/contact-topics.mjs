@@ -96,6 +96,26 @@ export const contactTopics = {
     label: 'WeChat budget and scope',
     cta: 'Discuss your WeChat budget',
     prompt: 'Share your registration country, existing WeChat setup, intended customer task and budget constraints.'
+  },
+  'wechat-private-traffic-crm': {
+    label: 'WeChat private traffic and WeCom follow-up',
+    cta: 'Discuss your WeChat follow-up plan',
+    prompt: 'Share how customers currently enquire, how long decisions take and which CRM holds your records.'
+  },
+  'rednote-to-wechat-funnel': {
+    label: 'Rednote to WeChat conversion funnel',
+    cta: 'Discuss your two-platform funnel',
+    prompt: 'Share your category, existing Rednote or WeChat accounts and how Chinese buyers enquire today.'
+  },
+  'china-social-media-for-universities': {
+    label: 'University and international student recruitment',
+    cta: 'Discuss your student recruitment plan',
+    prompt: 'Share your institution, key programmes, target intake timeline and existing Rednote or WeChat channels.'
+  },
+  'rednote-beauty-skincare-marketing': {
+    label: 'Rednote beauty and skincare marketing',
+    cta: 'Discuss your beauty or skincare launch',
+    prompt: 'Share your hero SKU category, claim sheet, current China sales route and available product samples.'
   }
 };
 

@@ -87,7 +87,7 @@ For a hospitality brand, a connected workflow might divide responsibilities clea
 3. **WeChat** gives interested guests a structured menu, arrival guide and Chinese-speaking reservations contact.
 4. **Enquiry tracking** logs which questions convert into qualified bookings.
 
-Validate the actual cross-platform handoff permitted for your account setup before building a campaign around it. Even when topics overlap, format, depth, publishing rhythm and follow-up differ between the two platforms.
+Validate the actual cross-platform handoff permitted for your account setup before building a campaign around it—map native lead tools, branded search recall and post-enquiry onboarding in our [Rednote (Xiaohongshu) to WeChat conversion funnel guide](/insights/rednote-to-wechat-funnel/). Even when topics overlap, format, depth, publishing rhythm and follow-up differ between the two platforms.
 
 ## How should you scope your first pilot?
 

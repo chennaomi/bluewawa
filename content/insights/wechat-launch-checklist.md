@@ -90,7 +90,7 @@ Check every menu button against five pass criteria before launch:
 
 Define the exact fields you need, how enquiries reach staff and what response window customers can expect before publishing any contact route.
 
-For a stay or service enquiry, keep form fields lean (dates, group size, preferred contact method, optional notes) and separate three clear statuses: **received**, **checking availability** and **confirmed**—never display “confirmed” when you have only logged a message. Agree how your team handles time-zone gaps and staff absences so replies stay prompt and clear in Chinese.
+For a stay or service enquiry, keep form fields lean (dates, group size, preferred contact method, optional notes) and separate three clear statuses: **received**, **checking availability** and **confirmed**—never display “confirmed” when you have only logged a message. Agree how your team handles time-zone gaps and staff absences so replies stay prompt and clear in Chinese, and compare when to stay within the Service Account’s 48-hour reply window versus adding 1-to-1 corporate advisors in our [WeChat private traffic and WeCom guide](/insights/wechat-private-traffic-crm/).
 
 ## What should you test on a real phone before going live?
 

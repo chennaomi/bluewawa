@@ -6,7 +6,7 @@
   "category": "Rednote",
   "categoryId": "rednote",
   "datePublished": "2026-12-01",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-18",
   "summary": "A guest has one afternoon and a flight tomorrow. Show them what they can make, what it costs and whether they can take it home.",
   "takeaway": "To market an overseas hotel or local experience on Rednote (Xiaohongshu), build each note around one logistical question travellers must settle before booking—such as checkout-to-flight timing, early-arrival luggage storage or family room layouts. State verified local prices and reservation steps clearly, and log saves, date enquiries and confirmed bookings separately.",
   "cover": "travel-experience",
@@ -72,7 +72,7 @@ Replace wide, empty architectural lobby shots with **three decision-support imag
 2. **Before-and-after or comparison detail:** For the tile studio, a freshly painted tile beside its fired glaze labelled in Chinese; for rooms, a clear daylight comparison between courtyard-quiet vs street-balcony categories.
 3. **Wayfinding and street-sign match:** The hotel or studio entrance from the pavement, showing a recognizable landmark and **the venue’s name in its local alphabet alongside the Chinese explanation** so travellers can match your Rednote post directly to Google Maps or the sign above the door.
 
-Always date-stamp seasonal hours and local-currency rates inside the caption (for example, “Verified for Summer 2026 schedule”) so reservations staff know exactly which line to update when schedules shift.
+Always date-stamp seasonal hours and local-currency rates inside the caption (for example, “Verified for Summer 2027 schedule”) so reservations staff know exactly which line to update when schedules shift.
 
 ## How can a hotel track booking enquiries without Chinese OTA integration?
 
