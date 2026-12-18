@@ -11,7 +11,7 @@
 | `404.html` | 品牌化 404 页面（`noindex`，提供返回首页、两张服务页与 Insights 的快捷路径） |
 | `rednote-marketing/index.html` | Rednote Marketing 独立 SEO 落地页（配专属分享图 `assets/og-rednote.png`） |
 | `wechat-marketing/index.html` | WeChat Marketing 独立 SEO 落地页（配专属分享图 `assets/og-wechat.png`） |
-| `insights/index.html` | 生成的英文文章列表页，支持按主题分类即时筛选（`insights/assets/filter.js`） |
+| `insights/index.html` | 生成的英文文章列表页，支持关键词即时搜索、按主题分类筛选（`insights/assets/filter.js`）与回到顶部（`insights/assets/back-to-top.js`） |
 | `insights/*/index.html` | 生成的文章详情页，正文直接包含在 HTML 中 |
 | `content/insights/*.md` | 文章源文件：JSON 元数据 + Markdown 正文（当前共 21 篇） |
 | `content/worksheets/*.txt` | 可复制、下载与单独打印的空白工作表源文件（当前共 5 份） |

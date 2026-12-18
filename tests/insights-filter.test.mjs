@@ -8,12 +8,19 @@ import { contactTopics } from '../templates/contact-topics.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const filterScript = fs.readFileSync(path.join(root, 'insights', 'assets', 'filter.js'), 'utf8');
+const backToTopScript = fs.readFileSync(path.join(root, 'insights', 'assets', 'back-to-top.js'), 'utf8');
 
 function makeClassList(initial = []) {
   const set = new Set(initial);
   return {
     add: name => set.add(name),
     remove: name => set.delete(name),
+    toggle: (name, force) => {
+      const next = force === undefined ? !set.has(name) : Boolean(force);
+      if (next) set.add(name);
+      else set.delete(name);
+      return next;
+    },
     contains: name => set.has(name)
   };
 }
@@ -31,13 +38,35 @@ function makeTab({ filter, label = '', heading }) {
   };
 }
 
-function makeCard(slug, category, featured = false) {
+function makeCard(slug, category, featured = false, searchTerms = '') {
   return {
     id: `guide-${slug}`,
-    dataset: { category },
+    dataset: { category, search: `${slug.replace(/-/g, ' ')} ${category} ${searchTerms}`.toLowerCase().trim() },
     hidden: false,
     parentElement: null,
     classList: makeClassList(featured ? ['guide-card', 'featured-guide'] : ['guide-card'])
+  };
+}
+
+function makeControl() {
+  const listeners = {};
+  return {
+    hidden: true,
+    value: '',
+    focused: false,
+    listeners,
+    addEventListener: (name, fn) => { listeners[name] = fn; },
+    focus() { this.focused = true; },
+    type(nextValue) {
+      this.value = nextValue;
+      listeners.input?.({});
+    },
+    pressKey(key) {
+      let prevented = false;
+      listeners.keydown?.({ key, preventDefault() { prevented = true; } });
+      return prevented;
+    },
+    click() { listeners.click?.({ preventDefault() {} }); }
   };
 }
 
@@ -48,12 +77,12 @@ function filterFixture(search = '') {
     makeTab({ filter: 'rednote', label: 'Rednote', heading: 'Rednote guides.' }),
     makeTab({ filter: 'wechat', label: 'WeChat', heading: 'WeChat guides.' })
   ];
-  const featuredCard = makeCard('rednote-vs-wechat', 'china-market-planning', true);
+  const featuredCard = makeCard('rednote-vs-wechat', 'china-market-planning', true, 'choose platform comparison');
   const gridCards = [
-    makeCard('evaluate-china-social-media-agency', 'china-market-planning'),
-    makeCard('rednote-juguang-ads', 'rednote'),
-    makeCard('rednote-account-setup', 'rednote'),
-    makeCard('wechat-service-account-vs-mini-program', 'wechat')
+    makeCard('evaluate-china-social-media-agency', 'china-market-planning', false, 'agency evaluation worksheet'),
+    makeCard('rednote-juguang-ads', 'rednote', false, 'paid search feed advertising rmb 600'),
+    makeCard('rednote-account-setup', 'rednote', false, 'professional account verification rmb 600'),
+    makeCard('wechat-service-account-vs-mini-program', 'wechat', false, 'booking h5 software usd 99')
   ];
   const allCards = [featuredCard, ...gridCards];
 
@@ -72,6 +101,7 @@ function filterFixture(search = '') {
   featuredCard.parentElement = featuredSection;
 
   const guideGrid = {
+    hidden: false,
     children: [...gridCards],
     get firstElementChild() { return this.children[0] || null; },
     prepend(node) {
@@ -87,6 +117,14 @@ function filterFixture(search = '') {
   const heading = { textContent: 'Build your next move.' };
   const status = { textContent: '5 guides · Strategy, budgets & delivery' };
   const nav = { querySelectorAll: () => tabs };
+  const searchForm = makeControl();
+  const searchInput = makeControl();
+  searchInput.hidden = false;
+  const searchClear = makeControl();
+  const emptyState = makeControl();
+  const resetButton = makeControl();
+  resetButton.hidden = false;
+
   const windowListeners = {};
   const location = {
     search,
@@ -104,7 +142,12 @@ function filterFixture(search = '') {
     querySelector: selector => ({
       '[data-topic-filter]': nav,
       '.featured-section': featuredSection,
-      '.guide-grid': guideGrid
+      '.guide-grid': guideGrid,
+      '[data-guide-search]': searchForm,
+      '[data-search-input]': searchInput,
+      '[data-search-clear]': searchClear,
+      '[data-search-empty]': emptyState,
+      '[data-search-reset]': resetButton
     })[selector] || null,
     querySelectorAll: selector => selector === '.guide-card[data-category]' ? allCards : [],
     getElementById: id => ({ 'guides-title': heading, 'guides-status': status })[id] || null
@@ -116,7 +159,7 @@ function filterFixture(search = '') {
   };
 
   vm.runInNewContext(filterScript, { document, window, URL, URLSearchParams });
-  return { tabs, featuredSection, featuredCard, guideGrid, allCards, heading, status, history, location, windowListeners };
+  return { tabs, featuredSection, featuredCard, guideGrid, allCards, heading, status, history, location, windowListeners, searchForm, searchInput, searchClear, emptyState, resetButton };
 }
 
 test('category tabs filter cards, relocate matching featured guide and restore all view', () => {
@@ -177,6 +220,88 @@ test('initial ?category query filters immediately while unknown values fall back
     assert.equal(fallback.featuredSection.hidden, false);
     assert.equal(fallback.heading.textContent, 'Build your next move.');
     assert.equal(fallback.allCards.every(c => !c.hidden), true);
+  }
+});
+
+test('instant search combines with category tabs, syncs ?q= URL, handles empty state and resets cleanly', () => {
+  const fixture = filterFixture('?q=wechat');
+  assert.equal(fixture.searchForm.hidden, false);
+  assert.equal(fixture.searchInput.value, 'wechat');
+  assert.equal(fixture.searchClear.hidden, false);
+  assert.equal(fixture.featuredSection.hidden, true);
+  assert.deepEqual(
+    fixture.allCards.filter(c => !c.hidden).map(c => c.id),
+    ['guide-rednote-vs-wechat', 'guide-wechat-service-account-vs-mini-program']
+  );
+  assert.equal(fixture.status.textContent, 'Showing 2 guides matching “wechat”');
+
+  // Combine with Rednote category + multi-word token search
+  const [, , rednoteTab] = fixture.tabs;
+  rednoteTab.click();
+  fixture.searchInput.type('rmb 600 ads');
+  assert.equal(fixture.history.lastUrl, '/insights/?category=rednote&q=rmb+600+ads');
+  assert.deepEqual(
+    fixture.allCards.filter(c => !c.hidden).map(c => c.id),
+    ['guide-rednote-juguang-ads']
+  );
+  assert.equal(fixture.status.textContent, 'Showing 1 Rednote guide matching “rmb 600 ads”');
+
+  // Zero-match query reveals empty state and hides grid
+  fixture.searchInput.type('nonexistent-keyword');
+  assert.equal(fixture.emptyState.hidden, false);
+  assert.equal(fixture.guideGrid.hidden, true);
+  assert.equal(fixture.status.textContent, 'No Rednote guides match “nonexistent-keyword”');
+
+  // Escape key clears query while preserving active category tab
+  assert.equal(fixture.searchInput.pressKey('Escape'), true);
+  assert.equal(fixture.searchInput.value, '');
+  assert.equal(fixture.searchClear.hidden, true);
+  assert.equal(fixture.emptyState.hidden, true);
+  assert.equal(fixture.guideGrid.hidden, false);
+  assert.equal(fixture.history.lastUrl, '/insights/?category=rednote');
+
+  // Empty-state reset button restores All guides and featured card
+  fixture.searchInput.type('nonexistent-keyword');
+  fixture.resetButton.click();
+  assert.equal(fixture.featuredSection.hidden, false);
+  assert.equal(fixture.featuredCard.parentElement, fixture.featuredSection);
+  assert.equal(fixture.featuredCard.classList.contains('featured-guide'), true);
+  assert.equal(fixture.history.lastUrl, '/insights/');
+  assert.equal(fixture.allCards.every(c => !c.hidden), true);
+});
+
+test('back-to-top button toggles visibility on scroll and respects reduced motion', () => {
+  for (const reduced of [false, true]) {
+    const buttonListeners = {};
+    const windowListeners = {};
+    const button = {
+      classList: makeClassList(),
+      addEventListener: (name, fn) => { buttonListeners[name] = fn; }
+    };
+    let logoFocused = null;
+    const logo = { focus: opts => { logoFocused = opts; } };
+    let lastScroll = null;
+    const window = {
+      scrollY: 120,
+      matchMedia: () => ({ matches: reduced }),
+      addEventListener: (name, fn) => { windowListeners[name] = fn; },
+      scrollTo: opts => { lastScroll = opts; }
+    };
+    const document = {
+      querySelector: selector => ({ '[data-back-to-top]': button, '.logo': logo })[selector] || null
+    };
+
+    vm.runInNewContext(backToTopScript, { document, window });
+    assert.equal(button.classList.contains('is-visible'), false);
+
+    window.scrollY = 640;
+    windowListeners.scroll();
+    assert.equal(button.classList.contains('is-visible'), true);
+
+    buttonListeners.click();
+    assert.equal(lastScroll?.top, 0);
+    assert.equal(lastScroll?.behavior, reduced ? 'auto' : 'smooth');
+    assert.equal(logoFocused?.preventScroll, true);
   }
 });
 
